@@ -1,0 +1,45 @@
+id	claim	kind	source	match	how
+# The numbers in README.md. The chapters' numbers are in sources/. An estimate here is a number I measured whose log isn't public yet.
+yolox	3.36 ms	measured	results/2026-12-27-board/time_model.raw.log	invoke mean 3.36 p50 3.34 p90 3.41 ms	L571
+yoloxbox	95%	measured	results/2026-12-27-coco/scores.log	yolox_w8a8_htp finds 4029 of 4230 boxes of yolox_float_cpu with the same class (95.2%), 14	L35
+mppose	2.04 ms	estimate	-	-	measured on this board, log not published yet, run M
+mppx	0.26 px	estimate	-	-	measured on this board, log not published yet
+mpfr	120 frames	estimate	-	-	measured on this board, log not published yet
+mpdet	7.78 ms	estimate	-	-	measured on this board, log not published yet
+pose	15.0 ms	estimate	-	-	measured on this board, log not published yet, run M
+posep	4 people	estimate	-	-	measured on this board, log not published yet
+seg	22.7 ms	estimate	-	-	measured on this board, log not published yet, run L
+segcpu	160 ms	estimate	-	-	measured on this board, log not published yet
+segthr	8 threads	estimate	-	-	measured on this board, log not published yet
+selfie	0.0006	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L223-L229	-	-
+selfiemax	0.24	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L223-L229	-	-
+selfiet	1.06 ms	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L218	-	-
+selfien	5 frames	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L218-L222	-	-
+far	4 m	external	https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Selfie%20Segmentation.pdf	-	Google's model card, read 2026-12-26
+depth	44.7 ms	estimate	-	-	measured on this board, log not published yet, 3 Nov 2026
+depthd	61.8 ms	external	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L2	-	-
+facea	0.681	external	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L226-L229	-	-
+faceb	0.925	external	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L226-L229	-	-
+facet	4.24 ms	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L113	-	-
+facepx	0.4 px	external	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L446	-	-
+dm	14.6 ms	external	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L7	-	-
+dmmean	0.58%	external	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/w8a8_qio_htp.json#L5-L6	-	-
+dmmax	3.09%	external	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/w8a8_qio_htp.json#L5-L6	-	-
+dmn	50 frames	external	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/w8a8_qio_htp.json#L1-L12	-	-
+fifty	50 boxes	external	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/board_facts.log#L4-L7	-	-
+muse	2.84 tokens	external	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L253-L256	-	-
+photo	212 s	external	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/results/inspect_low_bentpin.log#L28	-	-
+y11	3.83 ms	estimate	-	-	measured on this board, log not published yet, 3 Nov 2026
+y11d	6.00 ms	external	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L6	-	-
+y26box	99%	measured	results/2026-12-27-coco/scores.log	yolo26n_float_htp finds 3408 of 3427 boxes of yolo26n_float_cpu with the same class (99.4%	L40
+y26	7.75 ms	measured	results/2026-12-27-board/time_model.raw.log	invoke mean 7.75 p50 7.76 p90 7.78 ms	L169
+metric	50.1 ms	external	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L15	-	-
+m2f	275 ms	estimate	-	-	measured on this board, log not published yet
+flat	0.50	measured	results/2026-12-27-board/flat_scores.raw.log	FAIL  output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.24%  correlation	L28
+m1a	1.4 times	derived	-	-	default over mode 1 in the tables of docs/02-will-my-model-run.md: 33 of the 39 builds with both times are between 1.35 and 1.85
+m1b	1.8 times	derived	-	-	default over mode 1 in the tables of docs/02-will-my-model-run.md: 33 of the 39 builds with both times are between 1.35 and 1.85
+bl	0.40	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L182	-	-
+lm	0.75	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L155	-	-
+ir	0.67	external	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L203	-	-
+dms	0.57	external	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L10	-	-
+musegb	16.76 GB	external	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/results/readme_walkthrough.log#L16	-	16,756,681,056 bytes

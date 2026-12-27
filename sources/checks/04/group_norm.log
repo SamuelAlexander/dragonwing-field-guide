@@ -1,0 +1,5 @@
+# group_norm.py, PyTorch 2.15.0, a Mac's CPU, 26 Dec 2026, random numbers
+values up to 0.0004658: largest difference from torch.nn.GroupNorm 2.4e-07
+values up to 4.827: largest difference from torch.nn.GroupNorm 1.9e-06
+values up to 2031: largest difference from torch.nn.GroupNorm 1.9e-06
+the same values in 16 bits: largest 2031, squares that become infinite 52%

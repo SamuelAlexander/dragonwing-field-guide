@@ -1,0 +1,157 @@
+$ python3 compare.py yolox_w8a8.tflite in/u8/bus.npy in/u8/highway300.npy in/u8/highway308.npy in/u8/highway316.npy in/u8/highway324.npy in/u8/highway332.npy in/u8/highway340.npy in/u8/highway348.npy in/u8/highway356.npy in/u8/highway364.npy in/u8/highway372.npy in/u8/highway380.npy in/u8/highway388.npy in/u8/highway396.npy in/u8/highway404.npy in/u8/highway412.npy in/u8/highway420.npy in/u8/highway428.npy in/u8/highway436.npy in/u8/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (265 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (463542 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22758 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (94977 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41934 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11472 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14141 us)
+Starting stage: Completion
+Completed stage: Completion (598 us)
+pass  boxes  CPU -145.717 to 799.235  NPU -141.301 to 790.404  off by over 5%: 0.13%  correlation 0.99951  worst input in/u8/highway444.npy
+FAIL  scores  CPU 0.000 to 0.934  NPU 0.000 to 0.942  off by over 5%: 0.11%  correlation 0.99245  worst input in/u8/highway332.npy
+pass  class_idx  2 of 278 class numbers differ, where the score is over 0.4
+1 of 3 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py yolox_float.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy in/f32/highway364.npy in/f32/highway372.npy in/f32/highway380.npy in/f32/highway388.npy in/f32/highway396.npy in/f32/highway404.npy in/f32/highway412.npy in/f32/highway420.npy in/f32/highway428.npy in/f32/highway436.npy in/f32/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (266 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (425245 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (18839 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [#####################################             ]  75% [###############################################   ]  95% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (1149415 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (48543 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11230 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=17297408
+fill_bytes=17881088
+write_total_bytes=17416192
+read_total_bytes=41396224
+
+Completed stage: Finalizing Graph Sequence (18473 us)
+Starting stage: Completion
+Completed stage: Completion (441 us)
+FAIL  boxes  CPU -151.715 to 804.491  NPU -298.000 to 1008.000  off by over 5%: 19.13%  correlation 0.96348  worst input in/f32/highway372.npy
+FAIL  scores  CPU 0.000 to 0.942  NPU 0.000 to 1.000  off by over 5%: 10.11%  correlation 0.01496  worst input in/f32/highway356.npy
+FAIL  class_idx  241 of 287 class numbers differ, where the score is over 0.4
+3 of 3 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py yolo26n_float.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy in/f32/highway364.npy in/f32/highway372.npy in/f32/highway380.npy in/f32/highway388.npy in/f32/highway396.npy in/f32/highway404.npy in/f32/highway412.npy in/f32/highway420.npy in/f32/highway428.npy in/f32/highway436.npy in/f32/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (304 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (393328 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17772 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (881487 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45127 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10538 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10969 us)
+Starting stage: Completion
+Completed stage: Completion (384 us)
+pass  boxes  CPU -21.403 to 837.959  NPU -22.000 to 839.000  off by over 5%: 0.00%  correlation 0.99999  worst input in/f32/highway444.npy
+pass  scores  CPU 0.000 to 0.896  NPU 0.000 to 0.892  off by over 5%: 0.01%  correlation 0.99929  worst input in/f32/bus.npy
+pass  class_idx  0 of 305 class numbers differ, where the score is over 0.4
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 compare.py heads_float.tflite in/heads/bus.npy in/heads/highway300.npy in/heads/highway348.npy in/heads/highway396.npy in/heads/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (260 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (372822 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (14385 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (69698 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (36298 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (7991 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=135168
+read_total_bytes=23377920
+
+Completed stage: Finalizing Graph Sequence (12034 us)
+Starting stage: Completion
+Completed stage: Completion (329 us)
+FAIL  output_0  CPU -1.903 to 3.731  NPU -41.125 to 45.844  off by over 5%: 71.01%  correlation -0.16061  worst input in/heads/highway444.npy
+1 of 1 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py face_attrib_net.tflite in/faces/portrait-10001467.npy in/faces/portrait-20193054.npy in/faces/portrait-3827677.npy in/faces/portrait-6248029.npy in/faces/portrait-6471976.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (290 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (648010 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (13298 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98859 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (10178 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (8571 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=23496704
+
+Completed stage: Finalizing Graph Sequence (10891 us)
+Starting stage: Completion
+Completed stage: Completion (326 us)
+FAIL  probability  CPU 0.000 to 1.000  NPU 0.000 to 0.999  off by over 5%: 48.00%  correlation 0.42491  worst input in/faces/portrait-6248029.npy
+1 of 1 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1

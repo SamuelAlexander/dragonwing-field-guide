@@ -1,0 +1,428 @@
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (246 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1706 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (350 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (642 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (66 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (29 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=49152
+read_total_bytes=12288
+
+Completed stage: Finalizing Graph Sequence (88 us)
+Starting stage: Completion
+Completed stage: Completion (7 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (203 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (4304 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (254 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (1168 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (183 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (43 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=65536
+read_total_bytes=18432
+
+Completed stage: Finalizing Graph Sequence (123 us)
+Starting stage: Completion
+Completed stage: Completion (22 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (217 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1247 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (65 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (450 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (52 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (21 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=16384
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (61 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (210 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1000 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (60 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (369 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (29 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (17 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (60 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (180 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1072 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (60 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (383 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (29 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (16 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (59 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (181 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1473 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (119 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (564 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (53 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (23 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=49152
+read_total_bytes=12288
+
+Completed stage: Finalizing Graph Sequence (79 us)
+Starting stage: Completion
+Completed stage: Completion (7 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (264 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (4150 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (240 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (1110 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (142 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (38 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=65536
+read_total_bytes=18432
+
+Completed stage: Finalizing Graph Sequence (121 us)
+Starting stage: Completion
+Completed stage: Completion (14 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (187 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1150 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (65 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (422 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (36 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (17 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=16384
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (61 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (223 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1137 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (61 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (386 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (28 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (15 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (60 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (194 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1029 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (63 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (387 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (40 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (16 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (70 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (216 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (465141 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22645 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (94662 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41717 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11309 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14250 us)
+Starting stage: Completion
+Completed stage: Completion (568 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (293 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (434002 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (18679 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [#####################################             ]  75% [###############################################   ]  95% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (1125026 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (47740 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11354 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=13305856
+fill_bytes=13889536
+write_total_bytes=13424640
+read_total_bytes=37402624
+
+Completed stage: Finalizing Graph Sequence (19726 us)
+Starting stage: Completion
+Completed stage: Completion (458 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (264 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (385528 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17123 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (849805 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (44335 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10154 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14063616
+fill_bytes=18911232
+write_total_bytes=14182400
+read_total_bytes=29667328
+
+Completed stage: Finalizing Graph Sequence (9719 us)
+Starting stage: Completion
+Completed stage: Completion (372 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (211 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (498991 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24606 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (100534 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (50468 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13629 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13702 us)
+Starting stage: Completion
+Completed stage: Completion (665 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (221 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (495840 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24436 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98633 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (29318 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12536 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13518 us)
+Starting stage: Completion
+Completed stage: Completion (695 us)
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (239 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (503056 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24449 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99063 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (29796 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12297 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13288 us)
+Starting stage: Completion
+Completed stage: Completion (685 us)
+# CPU
+bytes: in one block False. 0 -> [0.0], 1 -> [1.0], 2 -> [2.0], 128 -> [128.0], 255 -> [255.0]; 1 of 256 byte values come out as 1
+picture_cast: in one block False. 181 different values, 0.0580 to 1.5661
+class_cast: in one block False. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+class_int: in one block False. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+class_bytes: in one block False. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+# NPU, mode not set
+bytes: in one block True. 0 -> [0.0], 1 -> [1.0], 2 -> [1.0], 128 -> [1.0], 255 -> [1.0]; 255 of 256 byte values come out as 1
+picture_cast: in one block True. 2 different values, 0.0000 to 0.0083
+class_cast: in one block True. classes [1, 1, 1, 1, 1, 1, 1, 1] ..., 1 different
+class_int: in one block True. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+class_bytes: in one block True. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+# NPU, mode 1
+bytes: in one block True. 0 -> [0.0], 1 -> [1.0], 2 -> [1.0], 128 -> [1.0], 255 -> [1.0]; 255 of 256 byte values come out as 1
+picture_cast: in one block True. 2 different values, 0.0000 to 0.0083
+class_cast: in one block True. classes [1, 1, 1, 1, 1, 1, 1, 1] ..., 1 different
+class_int: in one block True. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+class_bytes: in one block True. classes [1, 2, 3, 4, 5, 6, 7, 8] ..., 79 different
+# whole_graph on the bigger files, on the NPU
+yolox_w8a8: in one block True
+yolox_float: in one block True
+yolo26n_float: in one block True
+yolo26n_old_w8a8: in one block True
+yolo26n_join_w8a8: in one block True
+yolo26n_sigmoid_w8a8: in one block True
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

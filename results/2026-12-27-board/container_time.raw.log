@@ -1,0 +1,135 @@
+## round 1
+$ python3 time_model.py yolox_w8a8.tflite htp
+yolox_w8a8.tflite htp mode default governor performance
+load 1044 ms, first invoke 7.7 ms
+invoke mean 5.71 p50 5.74 p90 5.79 ms
+with tensor copies 5.83 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_w8a8.tflite htp 1
+yolox_w8a8.tflite htp mode 1 governor performance
+load 1054 ms, first invoke 4.7 ms
+invoke mean 4.36 p50 4.29 p90 4.61 ms
+with tensor copies 4.47 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_float.tflite htp
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+yolox_float.tflite htp mode default governor performance
+load 2254 ms, first invoke 17.1 ms
+invoke mean 16.16 p50 16.13 p90 16.89 ms
+with tensor copies 16.58 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_float.tflite htp 1
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+yolox_float.tflite htp mode 1 governor performance
+load 2244 ms, first invoke 12.8 ms
+invoke mean 12.05 p50 12.10 p90 12.72 ms
+with tensor copies 12.48 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+## round 2
+$ python3 time_model.py yolox_w8a8.tflite htp
+yolox_w8a8.tflite htp mode default governor performance
+load 1051 ms, first invoke 6.3 ms
+invoke mean 5.66 p50 5.72 p90 5.88 ms
+with tensor copies 5.77 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_w8a8.tflite htp 1
+yolox_w8a8.tflite htp mode 1 governor performance
+load 1049 ms, first invoke 5.4 ms
+invoke mean 3.78 p50 3.76 p90 3.80 ms
+with tensor copies 3.88 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_float.tflite htp
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+yolox_float.tflite htp mode default governor performance
+load 2253 ms, first invoke 17.3 ms
+invoke mean 16.35 p50 16.23 p90 16.90 ms
+with tensor copies 16.77 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_float.tflite htp 1
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+yolox_float.tflite htp mode 1 governor performance
+load 2274 ms, first invoke 12.9 ms
+invoke mean 11.99 p50 12.14 p90 12.33 ms
+with tensor copies 12.42 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+## round 3
+$ python3 time_model.py yolox_w8a8.tflite htp
+yolox_w8a8.tflite htp mode default governor performance
+load 1056 ms, first invoke 7.3 ms
+invoke mean 5.92 p50 5.74 p90 6.47 ms
+with tensor copies 6.04 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_w8a8.tflite htp 1
+yolox_w8a8.tflite htp mode 1 governor performance
+load 1054 ms, first invoke 5.3 ms
+invoke mean 4.31 p50 4.25 p90 4.60 ms
+with tensor copies 4.43 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_float.tflite htp
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+yolox_float.tflite htp mode default governor performance
+load 2253 ms, first invoke 17.9 ms
+invoke mean 16.30 p50 16.17 p90 16.88 ms
+with tensor copies 16.72 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+$ python3 time_model.py yolox_float.tflite htp 1
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+yolox_float.tflite htp mode 1 governor performance
+load 2263 ms, first invoke 12.3 ms
+invoke mean 12.30 p50 12.17 p90 12.87 ms
+with tensor copies 12.73 ms
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc

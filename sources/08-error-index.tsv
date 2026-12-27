@@ -1,0 +1,97 @@
+statement	number	source	date
+QAIRT inside the IMSDK 2.1 container	2.50.0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L21	2026-12-24
+QAIRT on the board itself	2.46.0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L22	2026-12-24
+String: std::invalid_argument / what():  stoi, option log_level "error"	exit status 134	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/delegate_stoi.log#L1-L4	2026-12-10
+String: std::invalid_argument: stoi, option --perf burst		https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/README.md?plain=1#L24	2026-12-24
+Strings: Failed to modify graph with delegate! / Failed to create engine!	8th stream	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/s8/run_8.log#L8-L10	2026-12-09
+An 8th stream on the same core fails	2 of 2 runs	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L95-L97	2026-12-09
+String: Transport layer setup failed: 14001, same failure	14001	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/s8/run_8.log#L26-L38	2026-12-09
+Starting 8 or more in the same instant sometimes fails to load the delegate	8 or more	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L105-L108	2026-12-09
+Strings: qnn_graph_execute failed. Error 6001 / Failed to prepare graph ... Error 1003 / Error Creating map -12; cause and fix	6001, 1003, -12	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L139-L149	2026-12-10
+Error 6001 once with a freshly written graph cache, not repeated	1 run	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L110-L112	2026-12-10
+The 1003 message ends in "through transport layer"		from my notes, no public log	2026-12-10
+LiteRT version of the V-JEPA runs	2.1.6	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/README.md?plain=1#L124	2026-12-10
+String: ValueError: Cannot set tensor: Dimension mismatch		https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L513	2026-07-31
+String: Cannot set tensor: Dimension mismatch, layouts differ between float and 8-bit		https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L486	2026-12-10
+String: Starting stage: / Completed stage:	227 us	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench/float_htp_perf-default.log#L2-L25	2026-12-10
+String: dummy call to rpcmem_init, harmless		https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L320	2026-07-31
+String: dummy call to rpcmem_init, full line		https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench/float_htp_perf-default.log#L1	2026-12-10
+String: Failed to set powerConfig with error 0x32ce, beside Replacing 317 out of 317	0x32ce; 317 of 317	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/app/speed.txt#L5-L8	2026-12-24
+The faster mode works in spite of the message (times are in chapter 5)		https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/app/speed.txt#L5-L20	2026-12-24
+String: Unsupported input/output datatypes requested for the HTP Op 'GatherNd'		https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/board/m5/fall_app.log#L12	2026-12-10
+GatherNd lines are noise and stop with a graph cache		https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L420	2026-12-10
+Strings: DspTransport call failed / Failed to delete context 1 / Failed to cleanup device tranport	200 frames done	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-live-brio-grid.log#L18-L64	2026-12-10
+Every frame had completed before the message		https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L58-L59	2026-12-10
+Later runs with a clean shutdown print no <E> line (grep -c "<E>" on each log)	0 in 9 logs	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/tree/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-rerun-2026-12-24	2026-12-24
+String: Something went wrong (an exception was thrown); QAIHM_CLI_VERBOSE_EXCEPTIONS=1	0.58.0	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L149	2026-08-02
+The line in the source of 0.59.0 (read)	0.59.0	https://github.com/qualcomm/ai-hub-models/blob/v0.59.0/cli/qai_hub_models_cli/cli.py#L542	read 2026-12-26
+String: Model cannot be published: no release assets available, with fix	0.58.0	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L149-L152	2026-08-02
+The same string on 0.59.0	0.59.0	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L399-L404	2026-12-10
+String: ValueError: QAIRT version 2.38 is not supported by AI Hub.	2.38	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L143-L148	2026-07
+2.38: an Intel Python makes pip go back to an old qai-hub-models	0.39.1	from my notes, no public log	2026-07-22
+String: QAIRT version 2.45 is not supported by AI Hub Workbench; fix --profile-options	2.45; 0.59.0	measured, not published yet	2026-12-26
+String: OSError: [Errno 22]; always_answer_prompts(True)	22; 0.58.0	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L155-L162	2026-08-02
+The words "Invalid argument" after Errno 22		from my notes, no public log	2026-08-02
+The question "requires external repo ... Ok to clone?" (read)	0.58.0	https://github.com/qualcomm/ai-hub-models/blob/v0.58.0/src/qai_hub_models/utils/external_repo.py#L593	read 2026-12-26
+String: qai_hub.client.UserError: Model file has not yet been uploaded.		https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/aihub/compile_qnrf_960x544_float.log#L29	2026-12-10
+Retry every 10 seconds for two minutes	12 tries, 10 s	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/scripts/aihub_compile.py#L115-L125	2026-12-10
+String: PROVISIONING_DEVICE, the compile is done		https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L490	2026-12-10
+String: QuantizeLinear layer 'QcQuantizeOp_images_q' cannot have output dtype 'uint16'.	w8a16	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/yolo26_w8a16.log#L5	2026-12-10
+String: No module named 'cv2' during an export	0.70.0; since 0.64.0	from my notes, no public log	2026-12-26
+String: The process ended because it exceeded the maximum execution time.		measured, not published yet	2026-12-24
+String: streaming stopped, reason not-linked (-1), sRGB clip	-1	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/README.md?plain=1#L132-L133	2026-12-24
+not-linked: progressive-high		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/README.md?plain=1#L171	2026-12-09
+String: streaming stopped, reason not-negotiated (-4), after the encoder refused the format, 13 streams	-4; 13	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench-2026-12-15/s13_split/run_13.log#L28-L46	2026-12-15
+not-negotiated: clip made from JPEG frames		https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L227	2026-12-10
+not-negotiated: full range, no color tags		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/README.md?plain=1#L275	2026-12-09
+String: Buffer pool activation failed, bt709 files		https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/README.md?plain=1#L178	2026-12-24
+Buffer pool activation failed in GStreamer (read)		https://github.com/GStreamer/gstreamer/blob/3e29c9a77650d5d1b860d5538aa9d41883f9f258/subprojects/gst-plugins-good/sys/v4l2/gstv4l2videodec.c#L573-L575	read 2026-12-26
+String: does not have FD memory, bare fakesink		https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/board/readme_runs/README.md?plain=1#L13-L16	2026-12-09
+does not have FD memory, tee after qtivoverlay		https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L113-L118	2026-12-07
+Whole line: Buffer %p does not have FD memory! (read)		https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-base/gst/video/gles-video-converter.cc#L569	read 2026-12-26
+does not have FD memory from jpegdec into qtimlvconverter		from my notes, no public log	2026-12
+String: Unsupported format I420		from my notes, no public log; cure in https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L396-L407	2026-12
+Unsupported format %s! (read)		https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-base/gst/video/gles-video-converter.cc#L302	read 2026-12-26
+String: Failed to submit request to converter		https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L137	2026-12-07
+String: Buffer 0xffff0c005140 not writable, skipping!		https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/pipeline_1080p.log#L30	2026-12-09
+Lines with "not writable, skipping!" in that run (grep -c)	2,601 lines	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/pipeline_1080p.log	2026-12-09
+Frames in that run	3,056	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/pipeline_1080p.log#L2633	2026-12-09
+qtivoverlay returns without drawing when the buffer is not writable (read)		https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-voverlay/overlay.c#L2436-L2439	read 2026-12-26
+String: stack smashing detected	9 outputs, limit 8	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/README.md?plain=1#L131	2026-12-24
+GST_ML_MAX_TENSORS (read)	8	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-base/gst/ml/ml-type.h#L42	read 2026-12-26
+String: Could not serialize list/array value of type 'GstStructure'; labels that start with a digit		from my notes, no public log; cure in https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/scripts/board/imsdk_source.py#L38-L51	2026-12-24
+Could not serialize list/array value of type '%s' (read)		https://github.com/GStreamer/gstreamer/blob/3e29c9a77650d5d1b860d5538aa9d41883f9f258/subprojects/gstreamer/gst/gstvalue.c#L420	read 2026-12-26
+String: gst_mosquitto_handler_init		https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L350	2026-12-07
+String: gst_mosquitto_handler_init		https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L416	2026-12-09
+The assertion NULL != mosquitto_handler->lib_handle (read)		https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-msgbroker/protocol/mqtt/mqtt.c#L266	read 2026-12-26
+Mounting the board's libmosquitto.so.1		https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/start_container.sh#L38-L45	2026-12-07
+String: Failed to link static elements at index 13 and 14	13, 14	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/README.md?plain=1#L352	2026-12-10
+String: buffer size 3133440 is smaller then negotiated size 7077888	3133440, 7077888	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L105-L108	2026-12-09
+The same line in GStreamer, blames the driver (read)		https://github.com/GStreamer/gstreamer/blob/3e29c9a77650d5d1b860d5538aa9d41883f9f258/subprojects/gst-plugins-good/sys/v4l2/gstv4l2allocator.c#L342-L344	read 2026-12-26
+String: eos sent too early: bug in decoder -- please file a bug	8 frames 281-291	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench-2026-12-15/s13_split/run_7.log#L76	2026-12-15
+13 streams: all stopped early	13	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L49	2026-12-15
+String: HTTP 429, curl error 22	429; 22	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L158	2026-12-07
+HTTP 429		https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/README.md?plain=1#L156	2026-12-10
+error 429, too many requests		https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/README.md?plain=1#L104	2026-12-24
+String: Permission denied, container writes as root		https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L418	2026-12-09
+A correct password is refused after qcom-adreno1; check with gdm-password		from my notes, no public log	2026-07
+String: Could not find the Qt platform plugin "wayland"	exit 134	from my notes, no public log	2026-11
+Could not find the Qt platform plugin, wording (read)		https://github.com/qt/qtbase/blob/466c39658ace54a0b1787e4fc78406cb72212efa/src/gui/kernel/qguiapplication.cpp#L1361-L1363	read 2026-12-26
+Strings: Could not load the Qt platform plugin "xcb" / could not connect to display		https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L520	2026-07-13
+The headless OpenCV can't open windows		https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L194	2026-12-10
+String: The function is not implemented. Rebuild the library with ... (read)	5.0.0	https://github.com/opencv/opencv/blob/5.0.0/modules/highgui/src/window.cpp#L1190-L1195	read 2026-12-26
+String: terminate called without an active exception		from my notes, no public log; cure in https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/scripts/live.py#L201-L206	2026-12-26
+String: this custom template is not supported, try using --jinja		https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L351	2026-08
+String: terminate called after throwing an instance of 'std::runtime_error'		https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L378	2026-08
+HTTP 400 on a prompt longer than the context	400	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L382	2026-08
+request (%d tokens) exceeds the available context size (read)	dd1ea52	https://github.com/ggml-org/llama.cpp/blob/dd1ea524333b1e697489067d7a4c39c60d32beee/tools/server/server-context.cpp#L3206-L3209	read 2026-12-26
+Empty content: max_tokens spent on reasoning		https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L372	2026-08
+String: cmake: command not found		https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L384	2026-08
+The example log: the cause stands above the last line		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/s8/run_8.log#L7-L38	2026-12-09
+not-linked: the clip isn't H.264		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/README.md?plain=1#L474	2026-12-09
+not-negotiated: sRGB transfer with no matrix, tags rewritten without re-encoding		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/README.md?plain=1#L475	2026-12-09
+not-linked: 10-bit clips	10 bits	measured, not published yet	2026-12
+ffprobe doesn't show progressive-high		chapter 5b, Why does the decoder refuse my clip?	2026-12-26
+YOLOX input size and precision in the stream runs	640x640, w8a8	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/README.md?plain=1#L61 and #L8	2026-12-09
+The picture tool of llama.cpp has --jinja off by default (read)	dd1ea52	https://github.com/ggml-org/llama.cpp/blob/dd1ea524333b1e697489067d7a4c39c60d32beee/common/arg.cpp#L1338-L1339	read 2026-12-26
+cmake: the install line		https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L295	2026-08

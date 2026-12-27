@@ -1,0 +1,11 @@
+# internal working files
+AGENTS.md
+CLAUDE.md
+PLAN.md
+NOTES.md
+HANDOFF.md
+SHOTLIST.md
+.claude/
+media/
+__pycache__/
+.DS_Store

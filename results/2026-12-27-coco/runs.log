@@ -1,0 +1,95 @@
+1000 pictures, gray, black, stretch OpenCV 5.0.0
+$ python3 detect.py m/yolox_w8a8.tflite htp t/gray.npy out/yolox_w8a8_htp.npz 
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+m/yolox_w8a8.tflite htp t/gray.npy : 1000 pictures, 189833 candidates over 0.01, input uint8, 3.37 ms a picture in invoke (CPU clock not pinned, not a benchmark), 4 s in all
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolox_w8a8.tflite cpu t/gray.npy out/yolox_w8a8_cpu.npz 
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+m/yolox_w8a8.tflite cpu t/gray.npy : 1000 pictures, 189147 candidates over 0.01, input uint8, 35.70 ms a picture in invoke (CPU clock not pinned, not a benchmark), 37 s in all
+exit 0
+$ python3 detect.py m/yolox_float.tflite cpu t/gray.npy out/yolox_float_cpu.npz 
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+m/yolox_float.tflite cpu t/gray.npy : 1000 pictures, 187839 candidates over 0.01, input float32, 122.41 ms a picture in invoke (CPU clock not pinned, not a benchmark), 127 s in all
+exit 0
+$ python3 detect.py m/yolo26n_float.tflite htp t/gray.npy out/yolo26n_float_htp.npz 
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+m/yolo26n_float.tflite htp t/gray.npy : 1000 pictures, 196808 candidates over 0.01, input float32, 7.46 ms a picture in invoke (CPU clock not pinned, not a benchmark), 13 s in all
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolo26n_sigmoid_w8a8.tflite htp t/gray.npy out/yolo26n_sigmoid_w8a8_htp.npz 
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+m/yolo26n_sigmoid_w8a8.tflite htp t/gray.npy : 1000 pictures, 153913 candidates over 0.01, input float32, 3.67 ms a picture in invoke (CPU clock not pinned, not a benchmark), 9 s in all
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolo26n_float.tflite cpu t/gray.npy out/yolo26n_float_cpu.npz 
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+m/yolo26n_float.tflite cpu t/gray.npy : 1000 pictures, 166321 candidates over 0.01, input float32, 37.16 ms a picture in invoke (CPU clock not pinned, not a benchmark), 42 s in all
+exit 0
+$ python3 detect.py m/yolo26n_sigmoid_w8a8.tflite cpu t/gray.npy out/yolo26n_sigmoid_w8a8_cpu.npz 
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+m/yolo26n_sigmoid_w8a8.tflite cpu t/gray.npy : 1000 pictures, 183938 candidates over 0.01, input float32, 19.90 ms a picture in invoke (CPU clock not pinned, not a benchmark), 25 s in all
+exit 0
+$ python3 detect.py m/yolox_w8a8.tflite htp t/black.npy out/yolox_w8a8_htp_black.npz 
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+m/yolox_w8a8.tflite htp t/black.npy : 1000 pictures, 188561 candidates over 0.01, input uint8, 3.38 ms a picture in invoke (CPU clock not pinned, not a benchmark), 4 s in all
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolox_w8a8.tflite htp t/stretch.npy out/yolox_w8a8_htp_stretch.npz 
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+m/yolox_w8a8.tflite htp t/stretch.npy : 1000 pictures, 196549 candidates over 0.01, input uint8, 3.36 ms a picture in invoke (CPU clock not pinned, not a benchmark), 4 s in all
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolox_w8a8.tflite htp t/gray.npy out/yolox_w8a8_htp_bgr.npz --bgr
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+m/yolox_w8a8.tflite htp t/gray.npy --bgr: 1000 pictures, 207822 candidates over 0.01, input uint8, 3.38 ms a picture in invoke (CPU clock not pinned, not a benchmark), 6 s in all
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolox_float.tflite cpu t/gray.npy out/yolox_float_cpu_bgr.npz --bgr
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+m/yolox_float.tflite cpu t/gray.npy --bgr: 1000 pictures, 205834 candidates over 0.01, input float32, 122.86 ms a picture in invoke (CPU clock not pinned, not a benchmark), 130 s in all
+exit 0
+finished

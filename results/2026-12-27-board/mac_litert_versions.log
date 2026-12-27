@@ -1,0 +1,24 @@
+# yolo26n_sigmoid_w8a8.tflite on a Mac's CPU, bus.jpg, 27 Dec 2026: LiteRT version, kernels, the eight highest scores, how many over 0.4. AUTO is what you get without asking.
+2.1.1 yolo26n_sigmoid_w8a8.tflite AUTO [0.789 0.727 0.66  0.66  0.66  0.582 0.582 0.582] 24
+2.1.1 yolo26n_sigmoid_w8a8.tflite BUILTIN_WITHOUT_DEFAULT_DELEGATES [0.91  0.91  0.91  0.879 0.879 0.879 0.879 0.879] 47
+2.1.1 yolo26n_sigmoid_w8a8.tflite BUILTIN_REF [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 47
+2.1.6 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.91  0.91  0.879 0.879 0.879 0.879] 50
+2.1.6 yolo26n_sigmoid_w8a8.tflite BUILTIN_WITHOUT_DEFAULT_DELEGATES [0.91  0.91  0.91  0.879 0.879 0.879 0.879 0.879] 47
+2.1.6 yolo26n_sigmoid_w8a8.tflite BUILTIN_REF [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 47
+2.4.1 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.91  0.91  0.879 0.879 0.879 0.879] 50
+2.4.1 yolo26n_sigmoid_w8a8.tflite BUILTIN_WITHOUT_DEFAULT_DELEGATES [0.91  0.91  0.91  0.879 0.879 0.879 0.879 0.879] 47
+2.4.1 yolo26n_sigmoid_w8a8.tflite BUILTIN_REF [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 47
+2.5.0 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 49
+2.5.0 yolo26n_sigmoid_w8a8.tflite BUILTIN_WITHOUT_DEFAULT_DELEGATES [0.91  0.91  0.91  0.879 0.879 0.879 0.879 0.879] 47
+2.5.0 yolo26n_sigmoid_w8a8.tflite BUILTIN_REF [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 47
+
+# The same command on 2.1.1 four more times: the default kernels give another answer every time
+2.1.1 yolo26n_sigmoid_w8a8.tflite AUTO [0.66  0.582 0.582 0.582 0.582 0.582 0.582 0.582] 23
+2.1.1 yolo26n_sigmoid_w8a8.tflite AUTO [0.582 0.582 0.582 0.582 0.582 0.582 0.582 0.5  ] 22
+2.1.1 yolo26n_sigmoid_w8a8.tflite AUTO [0.66  0.66  0.66  0.582 0.582 0.582 0.582 0.582] 23
+2.1.1 yolo26n_sigmoid_w8a8.tflite AUTO [0.582 0.582 0.582 0.582 0.582 0.582 0.582 0.582] 20
+# and 2.5.0
+2.5.0 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 49
+2.5.0 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 49
+2.5.0 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 49
+2.5.0 yolo26n_sigmoid_w8a8.tflite AUTO [0.91  0.91  0.879 0.879 0.879 0.879 0.879 0.879] 49

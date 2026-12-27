@@ -1,0 +1,41 @@
+# ranges.py scales on the two new YOLO26n files, on a Mac's CPU
+# scales yolo26n_join_w8a8.tflite sha256 ea2f353998b5ca88 pictures ['bus.jpg']
+CONCATENATION
+  in   [1, 6400, 80] int8: step 0.3050, can hold -77.7718 to 0.0000, seen -25.0090 to -2.7449
+  in   [1, 1600, 80] int8: step 0.3050, can hold -77.7718 to 0.0000, seen -28.3638 to 0.0000
+  in   [1, 400, 80] int8: step 0.3050, can hold -77.7718 to 0.0000, seen -51.2379 to 0.0000
+  out  [1, 8400, 80] int8: step 0.3050, can hold -77.7718 to 0.0000, seen -51.2379 to 0.0000
+LOGISTIC
+  in   [1, 20, 20, 16] int8: step 0.0897, can hold -6.8169 to 16.0557, seen -6.2787 to 8.9696
+  out  [1, 20, 20, 16] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.9961
+CONCATENATION
+  in   [1, 6400, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen -0.4299 to 9.9586
+  in   [1, 1600, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen 0.1433 to 10.5318
+  in   [1, 400, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen 0.2149 to 13.3976
+  out  [1, 8400, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen -0.4299 to 13.3976
+OUTPUTS, and the 8-bit tensor behind each
+  output_0 [1, 8400, 4] float32: seen -13.2231 to 806.6088, 223 different values
+  from [1, 8400, 4] int8: step 3.3058, can hold -36.3635 to 806.6087, seen -13.2231 to 806.6087
+  output_1 [1, 8400] float32: seen 0.0000 to 0.5000, 16 different values
+  from [1, 8400] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.5000
+  output_2 [1, 8400] uint8: seen 0.0000 to 74.0000, 12 different values
+# scales yolo26n_sigmoid_w8a8.tflite sha256 2deb446703fee6da pictures ['bus.jpg']
+CONCATENATION
+  in   [1, 6400, 80] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.0586
+  in   [1, 1600, 80] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.5000
+  in   [1, 400, 80] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.8789
+  out  [1, 8400, 80] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.8789
+LOGISTIC
+  in   [1, 20, 20, 16] int8: step 0.0897, can hold -6.8169 to 16.0557, seen -6.2787 to 8.9696
+  out  [1, 20, 20, 16] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.9961
+CONCATENATION
+  in   [1, 6400, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen -0.4299 to 9.9586
+  in   [1, 1600, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen 0.1433 to 10.5318
+  in   [1, 400, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen 0.2149 to 13.3976
+  out  [1, 8400, 4] int8: step 0.0716, can hold -0.4299 to 17.8396, seen -0.4299 to 13.3976
+OUTPUTS, and the 8-bit tensor behind each
+  output_0 [1, 8400, 4] float32: seen -13.2231 to 806.6088, 223 different values
+  from [1, 8400, 4] int8: step 3.3058, can hold -36.3635 to 806.6087, seen -13.2231 to 806.6087
+  output_1 [1, 8400] float32: seen 0.0000 to 0.8789, 33 different values
+  from [1, 8400] int8: step 0.0039, can hold 0.0000 to 0.9961, seen 0.0000 to 0.8789
+  output_2 [1, 8400] uint8: seen 0.0000 to 58.0000, 10 different values

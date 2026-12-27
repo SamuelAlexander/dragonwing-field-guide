@@ -1,0 +1,96 @@
+$ python3 compare.py yolo26n_old_w8a8.tflite in/bus_nchw/bus.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (244 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (497357 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24996 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (106909 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51581 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13662 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13981 us)
+Starting stage: Completion
+Completed stage: Completion (714 us)
+FAIL  output_0  CPU -19.866 to 811.198  NPU -13.244 to 821.131  off by over 5%: 2.24%  correlation 0.99469  worst input in/bus_nchw/bus.npy
+FAIL  output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.24%  correlation 0.96321  worst input in/bus_nchw/bus.npy
+pass  output_2  0 of 49 class numbers differ, where the score is over 0.4
+2 of 3 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py yolo26n_join_w8a8.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy in/f32/highway364.npy in/f32/highway372.npy in/f32/highway380.npy in/f32/highway388.npy in/f32/highway396.npy in/f32/highway404.npy in/f32/highway412.npy in/f32/highway420.npy in/f32/highway428.npy in/f32/highway436.npy in/f32/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (249 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (494100 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24781 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98965 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30256 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12216 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13262 us)
+Starting stage: Completion
+Completed stage: Completion (681 us)
+FAIL  output_0  CPU -23.140 to 806.609  NPU -29.752 to 806.609  off by over 5%: 1.13%  correlation 0.99573  worst input in/f32/highway444.npy
+FAIL  output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.31%  correlation 0.91221  worst input in/f32/highway332.npy
+FAIL  output_2  38 of 249 class numbers differ, where the score is over 0.4
+3 of 3 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py yolo26n_sigmoid_w8a8.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy in/f32/highway364.npy in/f32/highway372.npy in/f32/highway380.npy in/f32/highway388.npy in/f32/highway396.npy in/f32/highway404.npy in/f32/highway412.npy in/f32/highway420.npy in/f32/highway428.npy in/f32/highway436.npy in/f32/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (261 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (501077 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24663 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99029 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30647 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12117 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13247 us)
+Starting stage: Completion
+Completed stage: Completion (721 us)
+FAIL  output_0  CPU -23.140 to 806.609  NPU -29.752 to 806.609  off by over 5%: 1.13%  correlation 0.99573  worst input in/f32/highway444.npy
+FAIL  output_1  CPU 0.000 to 0.910  NPU 0.000 to 0.910  off by over 5%: 0.28%  correlation 0.89633  worst input in/f32/highway332.npy
+FAIL  output_2  40 of 253 class numbers differ, where the score is over 0.4
+3 of 3 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1

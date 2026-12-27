@@ -1,0 +1,24 @@
+statement	number	source	date
+YOLOX w8a8, AI Hub v0.70.0, 640x640: NPU, mode 1, invoke only, middle of three rounds	3.36 ms	results/2026-12-27-board/time_model.raw.log#L571	2026-12-27
+YOLOX: license	Apache-2.0	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/README.md?plain=1#L285	2026-12-24
+MediaPipe pose landmarks, lite: time in mode 1; distance to the CPU, median of 120 frames	2.04 ms; 0.26 px of 256	measured, not published yet	2026-12-25
+MediaPipe pose: 33 points; license	33; Apache-2.0	https://storage.googleapis.com/mediapipe-assets/Model%20Card%20BlazePose%20GHUM%203D.pdf	read 2026-12-26
+YOLO26s pose: people and visible points, NPU against CPU, a single picture	4 people, the same points	measured, not published yet	2026-07-22
+YOLO26s segment: masks, NPU against CPU, a single picture	5	measured, not published yet	2026-07-22
+YOLO26 and YOLOv11: license	AGPL-3.0	https://github.com/ultralytics/ultralytics/blob/main/LICENSE	read 2026-12-26
+Ultralytics' other license, for closed products	-	https://www.ultralytics.com/license	read 2026-12-26
+MediaPipe selfie mask: mean and largest difference to the CPU, 5 inputs	0.00059 and 0.238 on a scale of 0 to 1	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L223-L229	2026-12-26
+MediaPipe selfie mask: license; out of scope beyond	Apache-2.0; 14 feet or 4 m	https://storage.googleapis.com/mediapipe-assets/Model%20Card%20MediaPipe%20Selfie%20Segmentation.pdf	read 2026-12-26
+Depth models against measured depth, 24 indoor pictures, rank correlation; Depth Anything V2-S float is the highest	0.929	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/accuracy.log#L29-L44	2026-12-24
+Depth Anything V2-S: license	Apache-2.0	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L502	2026-12-24
+face_det_lite: box against the CPU's	0.4 px	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L446	by 2026-08-03
+face_det_lite: license	BSD-3-Clause	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/models/SOURCES.md?plain=1#L10	2026-12-26
+DM-Count, 8-bit in and out: count error on the NPU, 50 frames	0.58 % mean, 3.09 % worst	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/w8a8_qio_htp.json#L5-L6	2026-12-10
+DM-Count: code MIT, weights from a research dataset	-	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L118	2026-12-24
+Mask2Former: license of Meta's weights	CC BY-NC 4.0	https://github.com/facebookresearch/Mask2Former/blob/main/MODEL_ZOO.md#license	read 2026-12-26
+Muse Glimmer 30B: license	Apache-2.0	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L428	2026-08
+YOLOX w8a8 on the NPU against the float file on the CPU, 1,000 COCO pictures: boxes from 0.4 found with the same class	4,029 of 4,230 (95.2 %)	results/2026-12-27-coco/scores.log#L35	2026-12-27
+YOLOX, COCO mAP on the same pictures: float on the CPU, w8a8 on the NPU, difference and its 95% interval	37.6; 34.3; 3.26 (2.79 to 3.74)	results/2026-12-27-coco/scores.log#L46	2026-12-27
+YOLOX w8a8 on the NPU, BGR input instead of RGB, mAP and difference	38.3; 3.95 (3.21 to 5.10)	results/2026-12-27-coco/scores.log#L49	2026-12-27
+YOLO26n float on the NPU, the same pictures: mAP; boxes of the CPU found	42.4; 3,408 of 3,427 (99.4 %)	results/2026-12-27-coco/scores.log#L14 ; results/2026-12-27-coco/scores.log#L40	2026-12-27
+YOLO26n float: time in mode 1	7.75 ms	results/2026-12-27-board/time_model.raw.log#L169	2026-12-27

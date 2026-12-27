@@ -1,0 +1,66 @@
+COCO val2017, 1000 pictures, 7108 objects without the crowd regions
+
+# COCO view                     mAP   AP50   AP75  small medium  large  AR100  person
+yolox_float_cpu                37.6   53.5   41.3   20.4   41.8   53.6   50.5    51.2
+yolox_w8a8_cpu                 34.4   52.5   37.0   14.6   38.4   52.6   47.2    46.2
+yolox_w8a8_htp                 34.3   52.7   36.8   15.9   38.0   52.2   47.1    46.2
+yolox_w8a8_htp250              34.3   52.7   36.8   15.9   38.0   52.2   47.1    46.2
+yolox_float_htp250             37.6   53.5   41.1   20.0   41.9   53.4   50.4    51.1
+yolox_w8a8_htp_black           34.3   52.5   36.7   15.1   38.3   52.2   47.1    46.4
+yolox_w8a8_htp_stretch         31.5   49.0   34.4   14.8   37.2   46.5   45.5    43.3
+yolox_float_cpu_bgr            42.0   60.2   45.9   23.3   47.4   59.3   55.5    54.5
+yolox_w8a8_htp_bgr             38.3   58.4   41.1   17.1   43.8   58.0   51.9    49.5
+yolo26n_float_cpu              42.3   57.8   45.3   20.6   46.3   62.7   54.3    53.3
+yolo26n_float_htp              42.4   58.0   45.3   20.9   46.6   62.9   55.0    53.3
+yolo26n_sigmoid_w8a8_cpu       30.5   47.3   33.5    9.4   34.8   52.3   42.7    38.9
+yolo26n_sigmoid_w8a8_htp       30.7   47.9   33.7    9.4   33.6   53.1   43.1    38.4
+
+# app view, from 0.4          boxes  recall  precision  recall small  medium  large
+yolox_float_cpu                4230    47.1       82.2          24.6    59.0   72.1
+yolox_w8a8_cpu                 4181    46.4       81.8          23.9    57.9   71.5
+yolox_w8a8_htp                 4189    46.2       81.7          23.7    57.8   71.3
+yolox_w8a8_htp250              4189    46.2       81.7          23.7    57.8   71.3
+yolox_float_htp250             4206    47.0       82.5          24.4    58.9   72.1
+yolox_w8a8_htp_black           4197    46.3       81.5          23.7    58.1   71.3
+yolox_w8a8_htp_stretch         3979    43.5       80.9          23.0    53.5   67.2
+yolox_float_cpu_bgr            4955    53.5       81.1          30.4    66.1   78.3
+yolox_w8a8_htp_bgr             4919    52.6       80.3          29.4    65.3   77.6
+yolo26n_float_cpu              3427    41.9       88.4          15.8    51.9   75.4
+yolo26n_float_htp              3459    42.2       88.4          15.9    52.5   75.9
+yolo26n_sigmoid_w8a8_cpu       3535    38.6       81.0          11.0    50.5   72.5
+yolo26n_sigmoid_w8a8_htp       3251    36.8       82.5           9.6    46.7   72.8
+
+# agreement, boxes from 0.4, IoU 0.5
+yolox_w8a8_cpu finds 4041 of 4230 boxes of yolox_float_cpu with the same class (95.5%), 11 with another class, 129 extra (3.0%); of its 3684 boxes from 0.5: 3652 (99.1%)
+yolox_w8a8_htp finds 4029 of 4230 boxes of yolox_float_cpu with the same class (95.2%), 14 with another class, 146 extra (3.5%); of its 3684 boxes from 0.5: 3643 (98.9%)
+yolox_w8a8_htp finds 4030 of 4181 boxes of yolox_w8a8_cpu with the same class (96.4%), 11 with another class, 148 extra (3.5%); of its 3587 boxes from 0.5: 3565 (99.4%)
+yolox_float_htp250 finds 4193 of 4230 boxes of yolox_float_cpu with the same class (99.1%), 1 with another class, 12 extra (0.3%); of its 3684 boxes from 0.5: 3682 (99.9%)
+yolox_w8a8_htp250 finds 4029 of 4230 boxes of yolox_float_cpu with the same class (95.2%), 14 with another class, 146 extra (3.5%); of its 3684 boxes from 0.5: 3643 (98.9%)
+yolox_w8a8_htp250 finds 4189 of 4189 boxes of yolox_w8a8_htp with the same class (100.0%), 0 with another class, 0 extra (0.0%); of its 3587 boxes from 0.5: 3587 (100.0%)
+yolo26n_float_htp finds 3408 of 3427 boxes of yolo26n_float_cpu with the same class (99.4%), 1 with another class, 50 extra (1.5%); of its 2837 boxes from 0.5: 2836 (100.0%)
+yolo26n_sigmoid_w8a8_cpu finds 2893 of 3427 boxes of yolo26n_float_cpu with the same class (84.4%), 37 with another class, 605 extra (17.7%); of its 2837 boxes from 0.5: 2600 (91.6%)
+yolo26n_sigmoid_w8a8_htp finds 2831 of 3427 boxes of yolo26n_float_cpu with the same class (82.6%), 17 with another class, 403 extra (11.8%); of its 2837 boxes from 0.5: 2608 (91.9%)
+yolo26n_sigmoid_w8a8_htp finds 2931 of 3535 boxes of yolo26n_sigmoid_w8a8_cpu with the same class (82.9%), 36 with another class, 284 extra (8.0%); of its 2971 boxes from 0.5: 2683 (90.3%)
+
+# mAP lost, with the 95% interval from 500 draws of the pictures
+yolox_float_cpu minus yolox_w8a8_htp: 3.26 points (2.79 to 3.74)
+yolox_w8a8_cpu minus yolox_w8a8_htp: 0.06 points (-0.21 to 0.33)
+yolox_float_cpu minus yolox_float_htp250: 0.03 points (-0.08 to 0.17)
+yolox_w8a8_htp_bgr minus yolox_w8a8_htp: 3.95 points (3.21 to 5.10)
+yolox_float_cpu_bgr minus yolox_float_cpu: 4.40 points (3.55 to 5.55)
+yolox_float_cpu_bgr minus yolox_w8a8_htp_bgr: 3.71 points (3.12 to 4.16)
+yolox_w8a8_htp minus yolox_w8a8_htp_stretch: 2.87 points (1.89 to 3.49)
+yolo26n_float_cpu minus yolo26n_float_htp: -0.10 points (-0.26 to 0.13)
+yolo26n_float_cpu minus yolo26n_sigmoid_w8a8_htp: 11.59 points (10.41 to 12.61)
+yolo26n_float_htp minus yolox_w8a8_htp: 8.05 points (6.98 to 9.23)
+yolo26n_float_htp minus yolox_w8a8_htp_bgr: 4.10 points (2.99 to 5.11)
+
+# the marks of MARKS.md, YOLOX w8a8 on the NPU
+pass  0 the test itself: float on the CPU gets 36 to 42 mAP: 37.6
+pass  1 mAP: at most 3.5 points under float: 3.26
+pass  2 recall from 0.4: at most 3 points under float: 0.97
+pass  2 precision from 0.4: at most 3 points under float: 0.57
+pass  3 boxes of float found, same class: 90% or more: 95.2%
+pass  3 extra boxes: 10% or fewer: 3.5%
+pass  4 mAP against the same file on the CPU: at most 1 point under: 0.06
+pass  4 boxes of the same file on the CPU found, same class: 90% or more: 96.4%

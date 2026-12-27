@@ -1,0 +1,1512 @@
+## round 1, hottest zone 51200 millidegrees C, 26 Dec 2026 17:21
+$ python3 time_model.py yolox_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolox_w8a8.tflite cpu mode default governor performance
+load 32 ms, first invoke 47.1 ms
+invoke mean 34.70 p50 34.56 p90 35.22 ms
+with tensor copies 34.84 ms
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (242 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (461936 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23249 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (96002 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (42128 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11370 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14124 us)
+Starting stage: Completion
+Completed stage: Completion (755 us)
+yolox_w8a8.tflite htp mode default governor performance
+load 1146 ms, first invoke 6.4 ms
+invoke mean 5.42 p50 5.38 p90 5.57 ms
+with tensor copies 5.53 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (272 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (456428 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22966 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (95133 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (42107 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11306 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14231 us)
+Starting stage: Completion
+Completed stage: Completion (741 us)
+yolox_w8a8.tflite htp mode 1 governor performance
+load 1144 ms, first invoke 4.1 ms
+invoke mean 3.36 p50 3.35 p90 3.40 ms
+with tensor copies 3.47 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (282 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (442153 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (21707 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (92418 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41302 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11176 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (13528 us)
+Starting stage: Completion
+Completed stage: Completion (557 us)
+yolox_w8a8.tflite htp mode 2 governor performance
+load 1112 ms, first invoke 3.5 ms
+invoke mean 3.01 p50 3.01 p90 3.04 ms
+with tensor copies 3.11 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_float.tflite cpu mode default governor performance
+load 33 ms, first invoke 56.7 ms
+invoke mean 35.05 p50 34.75 p90 36.04 ms
+with tensor copies 35.50 ms
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (284 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (386908 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17088 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (875760 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45321 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10389 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10739 us)
+Starting stage: Completion
+Completed stage: Completion (359 us)
+yolo26n_float.tflite htp mode default governor performance
+load 1775 ms, first invoke 12.2 ms
+invoke mean 11.41 p50 11.37 p90 11.58 ms
+with tensor copies 11.83 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (299 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (386110 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17116 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (873074 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45154 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10342 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10826 us)
+Starting stage: Completion
+Completed stage: Completion (370 us)
+yolo26n_float.tflite htp mode 1 governor performance
+load 1772 ms, first invoke 8.0 ms
+invoke mean 7.75 p50 7.76 p90 7.78 ms
+with tensor copies 8.16 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (283 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (380618 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17004 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (874365 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45380 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10385 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10828 us)
+Starting stage: Completion
+Completed stage: Completion (331 us)
+yolo26n_float.tflite htp mode 2 governor performance
+load 1758 ms, first invoke 7.4 ms
+invoke mean 6.85 p50 6.85 p90 6.88 ms
+with tensor copies 7.23 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_old_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 17.2 ms
+invoke mean 13.80 p50 13.82 p90 14.53 ms
+with tensor copies 14.24 ms
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (256 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (499028 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24813 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (101378 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51449 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13712 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13540 us)
+Starting stage: Completion
+Completed stage: Completion (715 us)
+yolo26n_old_w8a8.tflite htp mode default governor performance
+load 1218 ms, first invoke 7.1 ms
+invoke mean 6.33 p50 6.30 p90 6.43 ms
+with tensor copies 6.75 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (251 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (490399 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24268 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99879 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51326 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13424 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13468 us)
+Starting stage: Completion
+Completed stage: Completion (671 us)
+yolo26n_old_w8a8.tflite htp mode 1 governor performance
+load 1202 ms, first invoke 4.6 ms
+invoke mean 4.12 p50 4.11 p90 4.16 ms
+with tensor copies 4.53 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (238 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (479104 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23593 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (97357 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (50786 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13111 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (12935 us)
+Starting stage: Completion
+Completed stage: Completion (655 us)
+yolo26n_old_w8a8.tflite htp mode 2 governor performance
+load 1177 ms, first invoke 4.2 ms
+invoke mean 3.70 p50 3.70 p90 3.73 ms
+with tensor copies 4.08 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_join_w8a8.tflite cpu mode default governor performance
+load 21 ms, first invoke 21.6 ms
+invoke mean 13.74 p50 13.53 p90 14.36 ms
+with tensor copies 14.16 ms
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (240 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (495500 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24449 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98646 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30372 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12287 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13234 us)
+Starting stage: Completion
+Completed stage: Completion (719 us)
+yolo26n_join_w8a8.tflite htp mode default governor performance
+load 1183 ms, first invoke 7.0 ms
+invoke mean 5.91 p50 5.93 p90 6.21 ms
+with tensor copies 6.34 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (251 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (488182 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (25423 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98527 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30080 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12076 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13253 us)
+Starting stage: Completion
+Completed stage: Completion (712 us)
+yolo26n_join_w8a8.tflite htp mode 1 governor performance
+load 1176 ms, first invoke 4.1 ms
+invoke mean 3.68 p50 3.68 p90 3.70 ms
+with tensor copies 4.08 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (234 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (472482 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23626 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (96500 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30029 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12044 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (12683 us)
+Starting stage: Completion
+Completed stage: Completion (656 us)
+yolo26n_join_w8a8.tflite htp mode 2 governor performance
+load 1149 ms, first invoke 3.9 ms
+invoke mean 3.35 p50 3.34 p90 3.39 ms
+with tensor copies 3.73 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_sigmoid_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 17.1 ms
+invoke mean 13.89 p50 13.75 p90 15.13 ms
+with tensor copies 14.32 ms
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (257 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (489968 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24539 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98688 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30332 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11969 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13079 us)
+Starting stage: Completion
+Completed stage: Completion (706 us)
+yolo26n_sigmoid_w8a8.tflite htp mode default governor performance
+load 1182 ms, first invoke 6.9 ms
+invoke mean 6.08 p50 6.10 p90 6.25 ms
+with tensor copies 6.50 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (305 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (494380 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24918 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99908 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30781 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12147 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13036 us)
+Starting stage: Completion
+Completed stage: Completion (716 us)
+yolo26n_sigmoid_w8a8.tflite htp mode 1 governor performance
+load 1191 ms, first invoke 4.3 ms
+invoke mean 3.73 p50 3.73 p90 3.77 ms
+with tensor copies 4.13 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (238 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (480040 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23926 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (97066 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30227 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11880 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (12643 us)
+Starting stage: Completion
+Completed stage: Completion (697 us)
+yolo26n_sigmoid_w8a8.tflite htp mode 2 governor performance
+load 1163 ms, first invoke 4.0 ms
+invoke mean 3.36 p50 3.35 p90 3.39 ms
+with tensor copies 3.74 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+## round 2, hottest zone 53000 millidegrees C, 26 Dec 2026 17:22
+$ python3 time_model.py yolox_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolox_w8a8.tflite cpu mode default governor performance
+load 32 ms, first invoke 48.9 ms
+invoke mean 34.68 p50 34.47 p90 35.28 ms
+with tensor copies 34.81 ms
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (249 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (460236 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22654 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (94416 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41540 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11276 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14229 us)
+Starting stage: Completion
+Completed stage: Completion (562 us)
+yolox_w8a8.tflite htp mode default governor performance
+load 1143 ms, first invoke 7.1 ms
+invoke mean 5.56 p50 5.64 p90 5.94 ms
+with tensor copies 5.67 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (228 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (460445 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22738 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (95199 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41969 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11604 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (13930 us)
+Starting stage: Completion
+Completed stage: Completion (612 us)
+yolox_w8a8.tflite htp mode 1 governor performance
+load 1153 ms, first invoke 4.0 ms
+invoke mean 3.36 p50 3.34 p90 3.41 ms
+with tensor copies 3.47 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (275 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (439503 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22216 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (92431 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41544 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11074 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (13631 us)
+Starting stage: Completion
+Completed stage: Completion (581 us)
+yolox_w8a8.tflite htp mode 2 governor performance
+load 1112 ms, first invoke 3.5 ms
+invoke mean 3.02 p50 3.02 p90 3.06 ms
+with tensor copies 3.13 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_float.tflite cpu mode default governor performance
+load 33 ms, first invoke 51.1 ms
+invoke mean 35.01 p50 34.64 p90 36.42 ms
+with tensor copies 35.42 ms
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (303 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (389287 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17418 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (878107 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45680 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10668 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10796 us)
+Starting stage: Completion
+Completed stage: Completion (370 us)
+yolo26n_float.tflite htp mode default governor performance
+load 1779 ms, first invoke 11.9 ms
+invoke mean 11.07 p50 11.06 p90 11.19 ms
+with tensor copies 11.50 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (299 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (390883 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17673 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (880857 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (46232 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10502 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10830 us)
+Starting stage: Completion
+Completed stage: Completion (379 us)
+yolo26n_float.tflite htp mode 1 governor performance
+load 1787 ms, first invoke 8.0 ms
+invoke mean 7.78 p50 7.76 p90 7.79 ms
+with tensor copies 8.18 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (272 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (382310 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17090 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (880376 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (46238 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10534 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (11534 us)
+Starting stage: Completion
+Completed stage: Completion (509 us)
+yolo26n_float.tflite htp mode 2 governor performance
+load 1776 ms, first invoke 7.4 ms
+invoke mean 6.84 p50 6.84 p90 6.87 ms
+with tensor copies 7.23 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_old_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 22.2 ms
+invoke mean 15.11 p50 13.75 p90 19.50 ms
+with tensor copies 15.55 ms
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (252 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (495269 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24413 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (100520 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51350 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13486 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13551 us)
+Starting stage: Completion
+Completed stage: Completion (710 us)
+yolo26n_old_w8a8.tflite htp mode default governor performance
+load 1205 ms, first invoke 7.5 ms
+invoke mean 6.55 p50 6.62 p90 6.81 ms
+with tensor copies 6.97 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (230 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (488886 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24423 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99217 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51116 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13469 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13451 us)
+Starting stage: Completion
+Completed stage: Completion (673 us)
+yolo26n_old_w8a8.tflite htp mode 1 governor performance
+load 1195 ms, first invoke 4.5 ms
+invoke mean 4.11 p50 4.10 p90 4.14 ms
+with tensor copies 4.51 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (240 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (482880 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23934 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98733 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51143 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13526 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (12950 us)
+Starting stage: Completion
+Completed stage: Completion (665 us)
+yolo26n_old_w8a8.tflite htp mode 2 governor performance
+load 1184 ms, first invoke 4.2 ms
+invoke mean 3.69 p50 3.69 p90 3.73 ms
+with tensor copies 4.08 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_join_w8a8.tflite cpu mode default governor performance
+load 21 ms, first invoke 25.0 ms
+invoke mean 15.43 p50 13.80 p90 19.33 ms
+with tensor copies 15.85 ms
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (250 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (497426 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24915 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98860 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30403 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12274 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13476 us)
+Starting stage: Completion
+Completed stage: Completion (711 us)
+yolo26n_join_w8a8.tflite htp mode default governor performance
+load 1194 ms, first invoke 6.5 ms
+invoke mean 6.01 p50 6.09 p90 6.22 ms
+with tensor copies 6.43 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (249 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (494445 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24689 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (101878 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30717 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12505 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13783 us)
+Starting stage: Completion
+Completed stage: Completion (766 us)
+yolo26n_join_w8a8.tflite htp mode 1 governor performance
+load 1195 ms, first invoke 4.2 ms
+invoke mean 3.65 p50 3.65 p90 3.71 ms
+with tensor copies 4.07 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (250 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (476784 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23599 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (96727 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30031 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12037 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (12786 us)
+Starting stage: Completion
+Completed stage: Completion (693 us)
+yolo26n_join_w8a8.tflite htp mode 2 governor performance
+load 1155 ms, first invoke 3.8 ms
+invoke mean 3.35 p50 3.35 p90 3.38 ms
+with tensor copies 3.73 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_sigmoid_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 18.4 ms
+invoke mean 13.94 p50 13.79 p90 14.64 ms
+with tensor copies 14.37 ms
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (237 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (496463 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24744 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99526 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30524 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12047 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13186 us)
+Starting stage: Completion
+Completed stage: Completion (677 us)
+yolo26n_sigmoid_w8a8.tflite htp mode default governor performance
+load 1189 ms, first invoke 6.9 ms
+invoke mean 6.03 p50 6.15 p90 6.24 ms
+with tensor copies 6.47 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (266 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (489699 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24723 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98346 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30149 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12009 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13147 us)
+Starting stage: Completion
+Completed stage: Completion (669 us)
+yolo26n_sigmoid_w8a8.tflite htp mode 1 governor performance
+load 1177 ms, first invoke 4.2 ms
+invoke mean 3.70 p50 3.70 p90 3.73 ms
+with tensor copies 4.11 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (239 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (486282 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23806 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (97738 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30502 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11980 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (12922 us)
+Starting stage: Completion
+Completed stage: Completion (672 us)
+yolo26n_sigmoid_w8a8.tflite htp mode 2 governor performance
+load 1163 ms, first invoke 3.9 ms
+invoke mean 3.36 p50 3.35 p90 3.40 ms
+with tensor copies 3.75 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+## round 3, hottest zone 54100 millidegrees C, 26 Dec 2026 17:22
+$ python3 time_model.py yolox_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolox_w8a8.tflite cpu mode default governor performance
+load 33 ms, first invoke 57.9 ms
+invoke mean 34.62 p50 34.51 p90 35.23 ms
+with tensor copies 34.76 ms
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (285 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (460929 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23249 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (94536 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41802 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11353 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14227 us)
+Starting stage: Completion
+Completed stage: Completion (641 us)
+yolox_w8a8.tflite htp mode default governor performance
+load 1144 ms, first invoke 7.4 ms
+invoke mean 5.75 p50 5.67 p90 6.38 ms
+with tensor copies 5.87 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (243 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (458353 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23065 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (94243 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41731 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11229 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (14145 us)
+Starting stage: Completion
+Completed stage: Completion (574 us)
+yolox_w8a8.tflite htp mode 1 governor performance
+load 1141 ms, first invoke 3.9 ms
+invoke mean 3.34 p50 3.34 p90 3.36 ms
+with tensor copies 3.45 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolox_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (263 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (446252 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (22356 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (91946 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (41716 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11167 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=55296
+read_total_bytes=10518528
+
+Completed stage: Finalizing Graph Sequence (13638 us)
+Starting stage: Completion
+Completed stage: Completion (560 us)
+yolox_w8a8.tflite htp mode 2 governor performance
+load 1116 ms, first invoke 3.5 ms
+invoke mean 3.02 p50 3.01 p90 3.04 ms
+with tensor copies 3.12 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_float.tflite cpu mode default governor performance
+load 34 ms, first invoke 63.1 ms
+invoke mean 34.57 p50 34.51 p90 34.97 ms
+with tensor copies 34.98 ms
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (293 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (385725 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17276 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (878333 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45195 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10339 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10743 us)
+Starting stage: Completion
+Completed stage: Completion (364 us)
+yolo26n_float.tflite htp mode default governor performance
+load 1776 ms, first invoke 11.9 ms
+invoke mean 11.53 p50 11.53 p90 11.70 ms
+with tensor copies 11.96 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (313 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (387157 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (17101 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (877298 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (45460 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10356 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10755 us)
+Starting stage: Completion
+Completed stage: Completion (367 us)
+yolo26n_float.tflite htp mode 1 governor performance
+load 1775 ms, first invoke 8.0 ms
+invoke mean 7.74 p50 7.73 p90 7.78 ms
+with tensor copies 8.15 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_float.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (317 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (379895 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (16753 us)
+Starting stage: Graph Sequencing for Target
+ [                                                  ]   0% [################################################  ]  96% [################################################# ]  98% [##################################################] 100%
+Completed stage: Graph Sequencing for Target (873411 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (44943 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (10288 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=14120960
+fill_bytes=18968576
+write_total_bytes=14239744
+read_total_bytes=29724672
+
+Completed stage: Finalizing Graph Sequence (10518 us)
+Starting stage: Completion
+Completed stage: Completion (352 us)
+yolo26n_float.tflite htp mode 2 governor performance
+load 1756 ms, first invoke 7.4 ms
+invoke mean 6.85 p50 6.85 p90 6.88 ms
+with tensor copies 7.23 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_old_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 20.8 ms
+invoke mean 13.80 p50 13.52 p90 14.45 ms
+with tensor copies 14.23 ms
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (238 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (494702 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24860 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (100430 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51592 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13553 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13744 us)
+Starting stage: Completion
+Completed stage: Completion (721 us)
+yolo26n_old_w8a8.tflite htp mode default governor performance
+load 1211 ms, first invoke 8.1 ms
+invoke mean 7.13 p50 7.21 p90 7.92 ms
+with tensor copies 7.55 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (238 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (496157 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24413 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (100281 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51340 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13477 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (13685 us)
+Starting stage: Completion
+Completed stage: Completion (702 us)
+yolo26n_old_w8a8.tflite htp mode 1 governor performance
+load 1206 ms, first invoke 4.6 ms
+invoke mean 4.11 p50 4.11 p90 4.15 ms
+with tensor copies 4.50 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_old_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (235 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (479849 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23539 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98124 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (51145 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (13333 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7888896
+
+Completed stage: Finalizing Graph Sequence (12652 us)
+Starting stage: Completion
+Completed stage: Completion (641 us)
+yolo26n_old_w8a8.tflite htp mode 2 governor performance
+load 1184 ms, first invoke 4.3 ms
+invoke mean 3.70 p50 3.70 p90 3.73 ms
+with tensor copies 4.09 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_join_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 22.2 ms
+invoke mean 16.76 p50 15.72 p90 20.57 ms
+with tensor copies 17.19 ms
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (246 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (499842 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (25276 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (100269 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30917 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12285 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13376 us)
+Starting stage: Completion
+Completed stage: Completion (876 us)
+yolo26n_join_w8a8.tflite htp mode default governor performance
+load 1193 ms, first invoke 6.7 ms
+invoke mean 5.67 p50 5.65 p90 5.79 ms
+with tensor copies 6.11 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (240 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (492395 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24683 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98928 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30331 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12263 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13215 us)
+Starting stage: Completion
+Completed stage: Completion (723 us)
+yolo26n_join_w8a8.tflite htp mode 1 governor performance
+load 1186 ms, first invoke 4.2 ms
+invoke mean 3.69 p50 3.69 p90 3.72 ms
+with tensor copies 4.10 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_join_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (240 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (488242 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24322 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (98408 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30342 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12392 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (12977 us)
+Starting stage: Completion
+Completed stage: Completion (679 us)
+yolo26n_join_w8a8.tflite htp mode 2 governor performance
+load 1174 ms, first invoke 3.9 ms
+invoke mean 3.34 p50 3.35 p90 3.38 ms
+with tensor copies 3.73 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite cpu
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+yolo26n_sigmoid_w8a8.tflite cpu mode default governor performance
+load 22 ms, first invoke 20.6 ms
+invoke mean 14.88 p50 14.23 p90 19.44 ms
+with tensor copies 15.31 ms
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (237 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (496118 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24759 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (99206 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30402 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12051 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13164 us)
+Starting stage: Completion
+Completed stage: Completion (757 us)
+yolo26n_sigmoid_w8a8.tflite htp mode default governor performance
+load 1188 ms, first invoke 7.8 ms
+invoke mean 5.62 p50 5.53 p90 5.91 ms
+with tensor copies 6.05 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp 1
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (287 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (497536 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (24706 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (100007 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30483 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (12108 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (13323 us)
+Starting stage: Completion
+Completed stage: Completion (720 us)
+yolo26n_sigmoid_w8a8.tflite htp mode 1 governor performance
+load 1186 ms, first invoke 4.3 ms
+invoke mean 3.70 p50 3.70 p90 3.73 ms
+with tensor copies 4.11 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 time_model.py yolo26n_sigmoid_w8a8.tflite htp 2
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (234 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (487680 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (23682 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (97242 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (30126 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (11869 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=190464
+read_total_bytes=7831552
+
+Completed stage: Finalizing Graph Sequence (12538 us)
+Starting stage: Completion
+Completed stage: Completion (692 us)
+yolo26n_sigmoid_w8a8.tflite htp mode 2 governor performance
+load 1166 ms, first invoke 3.9 ms
+invoke mean 3.35 p50 3.34 p90 3.39 ms
+with tensor copies 3.73 ms
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0

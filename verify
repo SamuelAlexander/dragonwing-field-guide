@@ -1,0 +1,165 @@
+#!/usr/bin/env python3
+"""./verify: the guide's own pass/fail check. It needs Python 3.9 or newer and nothing else.
+
+    ./verify           the big table, the printed scripts, the links inside the repo, the source lists, private leftovers
+    ./verify --links   also opens every web link, signed out, and checks that the linked lines exist (about two minutes)
+
+Nothing here runs on the board. If Samuel's check-claims and check-prose are installed, they run too.
+"""
+import re
+import shutil
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.dont_write_bytecode = True
+ROOT = Path(__file__).resolve().parent
+sys.path.insert(0, str(ROOT / "scripts"))
+PAGES = [ROOT / "README.md", *sorted((ROOT / "docs").glob("*.md"))]
+LINK = re.compile(r"\]\(([^)\s]+)\)")
+LINES = re.compile(r"L(\d+)(?:-L(\d+))?$")
+PRIVATE = re.compile(r"/(?:Users|home)/samuel|/Volumes/|gh[pousr]_\w{20,}|github_pat_\w+|hf_\w{20,}|AKIA[A-Z0-9]{16}|-----BEGIN [A-Z ]*PRIVATE KEY"
+                     r"|\b(?:192\.168|10\.\d+|172\.(?:1[6-9]|2\d|3[01]))\.\d+\.\d+\b|[\w.+-]+@(?:gmail|outlook|yahoo|icloud)\.\w+")
+
+
+def text_of(page):
+    """A page without its code, where brackets aren't links."""
+    text = re.sub(r"^([ \t]*)```.*?^[ \t]*```[ \t]*$", "", page.read_text(), flags=re.S | re.M)
+    return re.sub(r"(?<!`)`[^`\n]*`(?!`)", lambda m: m[0] if "](" not in m[0] else "", text)
+
+
+def anchors(page):
+    """The names GitHub gives the headings of a page, and the names the page gives itself."""
+    seen, out = Counter(), set(re.findall(r'<a id="([^"]+)"', page.read_text()))
+    for title in re.findall(r"^#{1,6} +(.+?) *$", re.sub(r"^([ \t]*)```.*?^[ \t]*```[ \t]*$", "", page.read_text(), flags=re.S | re.M), re.M):
+        title = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", title)
+        name = re.sub(r"[^\w\- ]", "", title.lower()).replace(" ", "-")
+        out.add(f"{name}-{seen[name]}" if seen[name] else name)
+        seen[name] += 1
+    return out
+
+
+def inside(base, target):
+    """What is wrong with a link to a file of this repo, or None."""
+    path, _, spot = target.partition("#")
+    file = (base / path.split("?")[0]).resolve() if path else None
+    if file and (ROOT != file and ROOT not in file.parents or not file.exists()):
+        return "no such file"
+    if spot and (m := LINES.match(spot)):
+        if int(m[2] or m[1]) > len(file.read_text().splitlines()):
+            return "the file is shorter"
+    elif spot and file.suffix == ".md" and spot not in anchors(file):
+        return "no such heading"
+
+
+def table():
+    import model_table
+    out = subprocess.run([sys.executable, "-B", model_table.__file__, "--check"], capture_output=True, text=True)
+    return [out.stderr.strip()] if out.returncode else []
+
+
+def printed_scripts():
+    import printed
+    for name in printed.BLOCKS:
+        compile(printed.printed(name), name, "exec")
+    return []
+
+
+def links():
+    bad = []
+    for page in PAGES:
+        for target in LINK.findall(text_of(page)):
+            if not target.startswith("http"):
+                wrong = inside(page.parent, (page.name if target.startswith("#") else "") + target)
+                bad += [f"{page.relative_to(ROOT)}: {target}: {wrong}"] if wrong else []
+    return bad
+
+
+def sources():
+    bad = []
+    for file in sorted((ROOT / "sources").glob("*.tsv")):
+        for n, line in enumerate(file.read_text().splitlines(), 1):
+            cells = line.split("\t")
+            if len(cells) != 4 or not (cells[0] and cells[2] and cells[3]):      # a statement without a number leaves the second cell empty
+                bad.append(f"{file.name}:{n}: a cell is missing")
+                continue
+            for target in re.findall(r"(?<![\w/])(?:results|sources)/[\w./-]+(?:#L\d+(?:-L\d+)?)?", re.sub(r"https?://\S+", "", cells[2])):
+                wrong = inside(ROOT, target.rstrip("."))
+                bad += [f"{file.name}:{n}: {target}: {wrong}"] if wrong else []
+    return bad
+
+
+def private():
+    bad = []
+    for file in ROOT.rglob("*"):
+        if file.is_file() and ".git" not in file.relative_to(ROOT).parts and file.name != "verify":
+            for m in PRIVATE.finditer(file.read_bytes().decode("utf-8", "ignore") if file.suffix not in (".png", ".ttf") else ""):
+                bad.append(f"{file.relative_to(ROOT)}: {m[0][:12]}...")
+    return bad
+
+
+def fetch(url, tries=5):
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=30) as r:
+                return r.status, r.read(5_000_000)
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503) or n == tries - 1:
+                return e.code, b""
+            time.sleep(int(e.headers.get("Retry-After") or 10 * (n + 1)))
+        except OSError as e:
+            if n == tries - 1:
+                return str(e), b""
+            time.sleep(3)
+
+
+def web():
+    urls = {}
+    for file in [*PAGES, *sorted((ROOT / "sources").glob("*.tsv"))]:
+        text = text_of(file) if file.suffix == ".md" else file.read_text()
+        found = LINK.findall(text) if file.suffix == ".md" else re.findall(r"https://[^\s;,)`]+", text)
+        for url in found:
+            if url.startswith("http"):
+                urls.setdefault(url, file.relative_to(ROOT))
+    pages, blobs = sorted({u.split("#")[0] for u in urls}), {}
+    for url in urls:
+        if m := re.match(r"https://github\.com/([^/]+/[^/]+)/blob/([^?#]+)(?:\?plain=1)?#L\d+(?:-L(\d+))?$", url):
+            blobs.setdefault(f"https://raw.githubusercontent.com/{m[1]}/{m[2]}", []).append((int(m[3] or re.search(r"#L(\d+)", url)[1]), url))
+    with ThreadPoolExecutor(4) as pool:
+        opened, raw = dict(zip(pages, pool.map(fetch, pages))), dict(zip(blobs, pool.map(fetch, blobs)))
+    bad = [f"{code}: {p}, in {next(f for u, f in urls.items() if u.split('#')[0] == p)}" for p, (code, _) in opened.items() if code != 200]
+    bad += [f"the file is shorter: {url}" for r, wanted in blobs.items() for last, url in wanted if len(raw[r][1].splitlines()) < last]
+    print(f"      {len(pages) - sum(c != 200 for c, _ in opened.values())} of {len(pages)} pages open, {sum(map(len, blobs.values()))} line links")
+    return bad
+
+
+def tool(*command):
+    def run():
+        out = subprocess.run(command, cwd=ROOT, capture_output=True, text=True)
+        return (out.stdout + out.stderr).strip().splitlines()[-15:] if out.returncode else []
+    return run
+
+
+parts = {"table": table, "printed scripts": printed_scripts, "links inside": links, "sources": sources, "private": private}
+if "--links" in sys.argv:
+    parts["web links"] = web
+if shutil.which("check-claims"):
+    parts["claims"] = tool("check-claims", ".")
+if shutil.which("check-prose"):
+    parts["prose"] = tool("check-prose", "--publish", *map(str, PAGES))
+failed = False
+for name, part in parts.items():
+    try:
+        bad = part()
+    except Exception as e:
+        bad = [f"{type(e).__name__}: {e}"]
+    failed |= bool(bad)
+    print("FAIL " if bad else "ok   ", name)
+    for line in bad:
+        print("     ", line)
+sys.exit(failed)

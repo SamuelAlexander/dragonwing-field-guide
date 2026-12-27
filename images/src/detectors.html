@@ -1,0 +1,35 @@
+<!doctype html>
+<!-- The bars in docs/02-will-my-model-run.md, 1600 x 900. The numbers are in results/2026-12-27-coco/scores.log, the times are runs T.
+     Render: chrome headless, window 1600x900, screenshot to images/detectors.png, then the mark is pasted in the corner -->
+<html lang="en"><head><meta charset="utf-8"><title>What do 8 bits cost?</title>
+<style>
+  @font-face { font-family: "Montserrat"; src: url("../fonts/Montserrat-SemiBold.ttf"); font-weight: 600; }
+  @font-face { font-family: "Montserrat"; src: url("../fonts/Montserrat-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Montserrat"; src: url("../fonts/Montserrat-ExtraBold.ttf"); font-weight: 800; }
+  html, body { margin: 0; background: #0D1715; }
+  .frame { position: relative; width: 1600px; height: 900px; overflow: hidden; color: #F2F4EE; font: 600 26px Montserrat, Arial, sans-serif;
+           background: #0D1715 url(assets/ground-low-1600x1200.png) 0 -300px / 1600px 1200px no-repeat; }
+  h1 { position: absolute; left: 61px; top: 46px; margin: 0; font-weight: 800; font-size: 68px; letter-spacing: -.012em; line-height: 1.1; }
+  .key { color: #EC8A46; }
+  .lede { position: absolute; left: 64px; top: 134px; margin: 0; color: #ACBEB9; }
+  .row { position: absolute; left: 64px; width: 1472px; height: 128px; }
+  .name { position: absolute; left: 0; top: 14px; font-weight: 700; font-size: 34px; }
+  .what { position: absolute; left: 0; top: 60px; color: #ACBEB9; font-size: 25px; }
+  .bar { position: absolute; left: 500px; top: 34px; height: 30px; background: #6F908A; }
+  .mine .bar { background: #EC8A46; }
+  .v { position: absolute; top: 19px; font-weight: 800; font-size: 50px; line-height: 60px; }
+  .foot { position: absolute; left: 64px; bottom: 44px; margin: 0; color: #ACBEB9; font-size: 24px; }
+</style></head>
+<body><div class="frame">
+  <h1>What do <span class="key">8 bits</span> cost?</h1>
+  <p class="lede">COCO's score (mAP) on 1,000 varied pictures, on the Dragonwing IQ-9075. Higher is better.</p>
+  <div id="rows"></div>
+  <p class="foot">640x640. NPU times are for the model alone, in performance mode 1.</p>
+</div>
+<script>
+const rows = [["YOLOX, float", "CPU, 122 ms", 37.6, ""], ["YOLOX, 8 bits", "NPU, 3.36 ms", 34.3, "mine"],
+              ["YOLOX, 8 bits, fed BGR", "NPU, 3.36 ms", 38.3, "mine"], ["YOLO26n, float", "NPU, 7.75 ms, AGPL-3.0", 42.4, ""]];
+document.getElementById("rows").innerHTML = rows.map(([n, w, v, k], i) => `<div class="row ${k}" style="top:${226 + i * 142}px">
+  <div class="name">${n}</div><div class="what">${w}</div><div class="bar" style="width:${v * 18}px"></div>
+  <div class="v" style="left:${500 + v * 18 + 22}px">${v.toFixed(1)}</div></div>`).join("");
+</script></body></html>

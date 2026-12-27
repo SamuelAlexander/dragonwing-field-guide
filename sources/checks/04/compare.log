@@ -1,0 +1,12 @@
+# compare.py on a Mac's CPU, 27 Dec 2026, no NPU involved: yolo26n_det_qcs9075.tflite, the 20 tensors of pictures.py, ai-edge-litert 2.4.1 numpy 2.4.6
+# 1. CPU against CPU: must pass
+pass  boxes  CPU -21.403 to 837.959  NPU -21.403 to 837.959  off by over 5%: 0.00%  correlation 1.00000  worst input in/f32/bus.npy
+pass  scores  CPU 0.000 to 0.896  NPU 0.000 to 0.896  off by over 5%: 0.00%  correlation 1.00000  worst input in/f32/bus.npy
+pass  class_idx  0 of 305 class numbers differ, where the score is over 0.4
+# 2. planted fault, the second run's outputs multiplied by 0: must fail
+FAIL  boxes  CPU -21.403 to 837.959  NPU -0.000 to 0.000  off by over 5%: 91.47%  correlation 0.00000  worst input in/f32/highway412.npy
+FAIL  scores  CPU 0.000 to 0.896  NPU 0.000 to 0.000  off by over 5%: 0.43%  correlation 0.00000  worst input in/f32/bus.npy
+FAIL  class_idx  246 of 305 class numbers differ, where the score is over 0.4
+3 of 3 outputs failed
+# 3. nothing to compare: must fail
+0 of 0 outputs failed

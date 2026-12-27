@@ -1,0 +1,27 @@
+26 Dec 2026
+Dragonwing IQ-9075 EVK, Ubuntu 24.04.4 LTS, kernel 6.8.0-1093-qcom
+libqnn-dev 2.46.0-0ubuntu1~bpo24.04.1
+libqnn1 2.46.0-0ubuntu1~bpo24.04.1
+qairt-dsp-binaries 2.46.0-0ubuntu1~bpo24.04.1
+qairt-headers 2.46.0-0ubuntu1~bpo24.04.1
+qairt-libs 2.46.0-0ubuntu1~bpo24.04.1
+Python 3.12.3 ai-edge-litert 2.1.6 numpy 2.5.1
+governor found: schedutil
+hottest zone 49810 millidegrees C, 26 Dec 2026 17:28
+cad8a588c8ae4a64260478dcd45ea9696aa0753c3f0d95e7025f90a69d3b2c56  time_model.py
+78904af006522b3c2a21b67eaefa9ef6008a8749df8441905d457413c369d3b8  compare.py
+588fa51bb74700aff24b754b8088f359d7c1cb1f678837a6a2f57d08def94851  m/bytes.tflite
+aadee75c7d0b93e0896f96381b30fa40925e48894e9a5dc8b7537344131a331e  m/class_bytes.tflite
+b61ad1edff0e80b9cf9c7d0825d8ad9dfb6a1edfd8cbfa767640a24280b3936f  m/class_cast.tflite
+e4cd8709ceea5caf73cffc58c67c64f0d13cbff13f4afbb1aae68ef8713edcbb  m/class_int.tflite
+21565d55313ba3ce86df9e712e9f6c47ae69ac8ff20a5ae06b072cdb20c97b9d  m/face_attrib_net.tflite
+a261bc8a830b3dca9b4a11a6b35f0cc82f0195cd5be04d515315ec1a622c6366  m/heads_float.tflite
+6ec2d75dd6c2fe26e45ec24e93b2efdac2d0be38e1b8515ca901f5ea8b879263  m/picture_cast.tflite
+5fec178ea814ff0667fccfe5f7ea07c7ed0f6514d1a435f32ad278e2c6f899bd  m/picture_io.tflite
+e6a51a4964098d92fc8a4e60779a0826952e1cea49ff12a1915e717655e47923  m/yolo26n_float.tflite
+ea2f353998b5ca8842b93289a8008ffca88ad20b9e705dced09e9cc00f2fbcb2  m/yolo26n_join_w8a8.tflite
+7f3ab836f14a7483b664aa332ddb498d0d27ffea561dbecacb5bc885ad62607c  m/yolo26n_old_w8a8.tflite
+2deb446703fee6da482bb94f668eddbf6cf5102ee8e662207c85f79c2f29e50f  m/yolo26n_sigmoid_w8a8.tflite
+82137e5cbe58de0a9975349d9692aec61963bc7c89d1e329f29d2f5d9eb1df12  m/yolox_float.tflite
+395ad4a4fa96abfb8c58684c95ce1db42ad3f759929b55d0a2772f4f7c2d24fe  m/yolox_w8a8.tflite
+hottest zone 51200 millidegrees C, 26 Dec 2026 17:29

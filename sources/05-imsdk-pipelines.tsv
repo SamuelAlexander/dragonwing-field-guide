@@ -1,0 +1,130 @@
+statement	number	source	date
+QAIRT inside the 2.1.0 container	2.50.0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L21	2026-12-24
+QAIRT on the board itself	2.46.0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L22	2026-12-24
+Image size, qimsdk-python 2.1.0	3.99 GB	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/README.md?plain=1#L56	2026-12-09, again 2026-12-15
+Packages the PPA install pulled in	217	measured, not published yet	2026-11-05
+PPA build installed; no Python App Builder in it	0.1.3	measured, not published yet	2026-11-05
+Qualcomm's sample app in the container, 1080p, 3,056 frames, YOLOX w8a8	20.1, 18.3, 18.1 s	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/README.md?plain=1#L46	2026-12-09
+Qualcomm's sample app from the PPA packages, same clip, governor not pinned	18.2 s	measured, not published yet	2026-11-05
+Digest behind the tag 2.1.0, as pulled on the board	sha256:92fe270a...	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/results/imsdk/pinned-2.1.0.log#L7	2026-12-26
+Registry: 2.1.0 uploaded	2026-10-16, sha256:92fe270a...	https://artifacts.codelinaro.org/artifactory/api/storage/iot-solutions-microservices/qimsdk-python/2.1.0/manifest.json	read 2026-12-26
+Registry: latest last changed; same digest as 2.2.0	2026-12-23, sha256:bb4e9978...	https://artifacts.codelinaro.org/artifactory/api/storage/iot-solutions-microservices/qimsdk-python/latest/manifest.json	read 2026-12-26
+Image 2.2.0 holds IMSDK and QAIRT	2.1.1, 2.53	https://imsdkdocs.qualcomm.com/advanced/docker	read 2026-12-26, not measured
+Release notes of 2.1.1 mark breaking changes; rotated boxes; batch size above 1	-	https://imsdkdocs.qualcomm.com/relnotes	read 2026-12-26, not measured
+Two public start scripts still name latest	2	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/scripts/board/start_container.sh#L19 and https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/app/start_container.sh#L4	read 2026-12-26
+Device and environment files at commit fcc71f5f, wayland-1 and video32/33 in them; server answered 429, later 200	-	https://git.codelinaro.org/clo/le/sdk-tools/-/raw/fcc71f5f12791f77d8174cb5772eab6c785578d7/qimsdk-debian/cdi/qcs9075_ubuntu_desktop_qimsdk.json	read 2026-12-26
+Sample download with sudo lands in /root	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L177	2026-12
+Start script with the digest, cameras, libmosquitto, wayland-0	-	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/scripts/board/start_container.sh#L16-L54	2026-12-24
+IMSDK elements in the image	43	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/README.md?plain=1#L60	2026-12-09
+Container writes as root; chown	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L232-L237	2026-12
+tensorflow-lite-qcom-apps libqnn-dev libsnpe-dev in one command would move QAIRT on the board	2.46 to 2.49	measured, not published yet	2026-11-05
+Installation page: runtime step is now tensorflow-lite-qcom-apps qairt-tools; suite resolute for 2.1.1	-	https://imsdkdocs.qualcomm.com/installation	read 2026-12-26, not tried
+First USB webcam with IMSDK installed	/dev/video2	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L290	2026-12-10
+The same webcam later	/dev/video0	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/v4l2_parm.txt#L1	2026-12-15
+QT_QPA_PLATFORM=wayland set system-wide by the install	-	measured, not published yet	2026-11-05
+module=yolov8 takes boxes, scores, class indices	3 outputs	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L84	2026-12-09
+qtimetamux async mode pairs frame N with data buffer N	-	https://imsdkdocs.qualcomm.com/plugin-reference/qtimetamux	read 2026-12-26
+AppSink exception stops the pipeline without a message	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L348	2026-12
+async=false on appsink and sink	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L439-L444	2026-12
+Buffer.data() is already unmapped	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L250-L252	2026-12
+App Builder's default log level	tens of MB a run	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L610-L615	2026-12
+Pipeline.add() clears the linked flag	-	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/README.md?plain=1#L240	2026-12
+qtivoverlay with boxes from Python, App Builder pipeline, whole clip	73 s	measured, not published yet	2026-12-09
+qtivoverlay with boxes from Python, parse_launch pipeline: came and went	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/board/readme_runs/README.md?plain=1#L27-L37	2026-12-09
+qtivtransform rejects I420; webcam chain	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L396-L407	2026-12
+Live view, MX Brio 1080p MJPEG	29.0 FPS (74.7 s), 29.9 FPS (1,322.6 s)	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/README.md?plain=1#L44-L45	2026-12-09, 2026-12-07
+waylandsink sync on, sync off	7.8, 24.5 FPS	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L464-L468	2026-11
+Encoder output-io-mode: camera, file	4, 5	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L472-L475	2026-12
+NV12 webcam at 1280x720 without JPEG	-	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/scripts/crowd_app.py#L93-L94	2026-12-10
+"Camera is not supported in the container"	-	https://imsdkdocs.qualcomm.com/advanced/docker	read 2026-12-26
+Fall app pipeline text	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/scripts/fall_app.py#L83-L131	2026-12-09
+RTMDet into HRNet, 1080p, 4.6 crops a frame, debug MP4 written	50.4 FPS (50.4 to 50.8 on 2026-12-16)	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/README.md?plain=1#L36-L38	2026-12-09, 2026-12-16
+Fall app over all its 1080p runs	49.8 to 50.8 FPS	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/README.md?plain=1#L55-L59	2026-12-09 to 2026-12-16
+Boxes pushed from Python: pose buffers, real crops	202, 0	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/board/readme_runs/metamux.log#L1	2026-12-09
+Third branch before qtimetamux: crops empty after; after the mux	200 to 470 frames; 3,201 of 3,201, twice	measured, not published yet	2026-12-09
+App Builder ignores mode set as a number on qtimlvconverter	-	measured, not published yet	2026-12-09
+parent-id joins a pose to its box; keypoints relative to that box	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L101	2026-12-09
+hrnet_settings.json pose floor	51%, lowered to 10%	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L105	2026-12-09
+DM-Count output cells	8,160	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L68	2026-12-10
+Most boxes in a shelf frame	251	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/README.md?plain=1#L39	2026-12-24
+Raw reader's box limit	150	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/scripts/board/imsdk_source.py#L29	2026-12-25
+Card detector 1920x1088 w8a8, mode 1, untrained, governor schedutil: pipeline up to the network, with qtimlpostprocess	58.3, 58.0 FPS	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/npu_modes.log#L5-L7	2026-12-24
+Card detector with NumPy reader, trained, mode 1	56.2, 55.8, 56.0 FPS	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/speed_trained.log#L15-L18	2026-12-25
+module=tensor is a hand-landmark reshaper	-	measured, not published yet	2026-12-09
+Input buffer larger than the image at 416x416	519,168 of 532,480 bytes	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/README.md?plain=1#L210	2026-12
+MQTT messages received	3,056 of 3,056	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/board/readme_runs/README.md?plain=1#L22-L25	2026-12-09
+Fall app with MQTT	49.6 FPS	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/README.md?plain=1#L72-L75	2026-12-09
+qtimsgpub json=true drops labels	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L268	2026-12
+qtimlmetaparser writes only the timestamp for poses	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L103	2026-12-09
+appsrc into qtimsgpub published nothing beside a video branch	2 full runs	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board-app/README.md?plain=1#L34-L41	2026-12-10
+qtiredissink uses PUBLISH, nothing stored	-	https://imsdkdocs.qualcomm.com/plugin-reference/qtiredissink	read 2026-12-26
+Delegate string form; the cache folder must exist	-	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/scripts/board/imsdk_source.py#L91-L99	2026-12-24
+A word as performance mode crashes	stoi	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/README.md?plain=1#L24	2026-12-24
+Graph cache over a batch of 100 clips, per clip	about 40 to about 6 s	measured, not published yet	2026-12-09
+0x32ce: train app, mode 0 and mode 1	75.3, 106.2 FPS	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/app/speed.txt#L5-L20	2026-12-24
+0x32ce: card detector per frame, default and mode 1, governor schedutil	24.4, 17.0 ms	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/npu_modes.log#L4-L5	2026-12-24
+results: default and range	5, 0 to 50	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/board_facts.log#L4-L7	2026-12-10
+results=150 gives 5	5	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/README.md?plain=1#L141	2026-12-24
+Boxes on the full table, qtimlpostprocess and raw reader	50 and 110 of 110	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/README.md?plain=1#L137	2026-12-25
+Stadium exit, YOLOX on a computer with IMSDK's limit: frames at the cap; people annotated	297 of 602; up to 199	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L49	2026-12
+Labels n0, n1, ...: boxes that match the raw output (60 frames, untrained weights)	1,726 of 1,726	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/coordinates.log#L6	2026-12-24
+Three outputs: a box with a corner outside is dropped	-	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-mlpostprocess/modules/object-detection/ml-postprocess-yolov8.cc#L346-L351	read 2026-12-26, not measured
+One or two outputs: boxes are clamped	-	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-mlpostprocess/modules/object-detection/ml-postprocess-yolov8.cc#L186-L191 and https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-mlpostprocess/modules/object-detection/ml-postprocess-yolov8.cc#L269-L274	read 2026-12-26, not measured
+Export cuts boxes inside the edge	2 px	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/scripts/export_aihub.py#L6	2026-12-24
+Spaces in labels become dots	cell.phone	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/caviar_zoom/caviar_atchair_tracks.jsonl#L847	2026-11
+Threshold without settings	0.70	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-mlpostprocess/modules/object-detection/ml-postprocess-yolov8.cc#L10	read 2026-12-26, not measured
+Overlaps removed only within a label	-	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-mlpostprocess/modules/object-detection/ml-postprocess-yolov8.cc#L104-L112	read 2026-12-26, not measured
+Tensor limit	8	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-base/gst/ml/ml-type.h#L42	read 2026-12-26, not measured
+qtimltflite fills the output list without a length check	-	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-mltflite/ml-tflite-engine-c-api.cc#L849-L871	read 2026-12-26, not measured
+Model with 9 outputs: stack smashing detected; joined to 6	9, 6	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/README.md?plain=1#L131	2026-12-24
+Metadata record	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L95-L103	2026-12
+Boxes are fractions of 1080 lines, not 1088	0.0001 px off	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/coordinates.log#L6	2026-12-24
+Picture goes top left, padding is black	0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/README.md?plain=1#L141	2026-12
+Bare fakesink breaks the camera path	every frame	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L137	2026-12-09
+tee after qtivoverlay breaks the overlay	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage_app.py#L113-L118	2026-11
+NV12 appsink on the decoder's tee breaks the NPU branch	-	measured, not published yet	2026-12-24
+appsrc layer into qtivcomposer needs videoconvert	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L137	2026-12
+progressive-high: relabel as High; profiles the decoder takes	-	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/scripts/people_app.py#L502-L513	2026-12-09
+Audio track: link only the video pad	-	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/scripts/people_app.py#L496-L513	2026-12-09
+ffprobe prints High for progressive-high; trace_headers shows constraint_set4_flag	-	tested on a computer with a clip whose flag was set by hand	2026-12-26
+MPEG-4 Part 2 AVI needs converting	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L210-L221	2026-11
+JPEG-frame clips: limited range and BT.709	-	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/scripts/mot_eval.py#L73-L82	2026-12-10
+bt470bg: relabel as bt709 in the pipeline	-	https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/app/detect.py#L86	2026-12-24
+Files tagged bt709 fail there; encode as bt601	-	https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/README.md?plain=1#L178	2026-12-24
+sRGB transfer: re-encode	-	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/README.md?plain=1#L132-L133	2026-12-24
+10-bit, 4:2:2 and smpte240m refused	-	measured, not published yet	2026-12-09
+General conversion script	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/scripts/to_h264.sh	2026-12-09
+Track IDs that were both a person and a bag	25 of 52	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L131	2026-12
+Person on the floor, score; tracker starts only from confident boxes	0.25 to 0.45	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/scripts/fall_app.py#L20-L22	2026-12-09
+ByteTrack: score to start a track	0.6	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-objtracker/algorithm/bytetrack/bytetrack-objtracker.cc#L24-L29	read 2026-12-26, not measured
+ByteTrack parameters: all five or no tracker	5	https://github.com/qualcomm/qimsdk/blob/a7ecc9cd318808b06de8ca01e5c0b85805a1fe3e/gstreamer/gst-plugin-objtracker/algorithm/bytetrack/bytetrack-objtracker.cc#L30-L60	read 2026-12-26, not measured
+Backpack score, carried and flat; app thresholds	65%, 42%; 25%, 12%	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L131	2026-12
+Left bags caught; overhead camera	4 of 9; none	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L318	2026-12
+Last frame of 17 missed falls, median score: YOLOX, YOLOX float, RTMDet (on a computer)	0.04, 0.06, 0.39	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L53	2026-12-10
+YOLOX finds no small people in a wide frame	0	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L352	2026-12
+RTMDet and YOLOX inference, 640x640 w8a8, default mode, QAIRT 2.46 on the board itself	12.20, 5.15 ms	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/README.md?plain=1#L19-L20	2026-12-09
+Stream table, 6 to 12 streams	see table	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L12-L24	2026-12-25
+8 streams on a core: the 8th fails, 2 runs of 2	7 fit	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L95-L97	2026-12-09
+13 streams stopped early	0 to 1,154 of 2,067 frames	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L49	2026-12-15
+14 streams with IMSDK's overlay	7 stopped, 7 hung	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L88	2026-12-09
+Inferences a core shares out, default mode	about 220 a second	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L55-L56	2026-12-15
+Python overlay per frame, 1 and 12 streams	3.8 to 3.9 ms, 17.6 to 21.7 ms	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L26-L27	2026-12-25
+Start streams a second apart; decoder buffer error	3133440, 7077888	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L105-L108	2026-12-09
+Four 1080p files at camera speed, two processes, 960x544 w8a8 model, mode 1, governor schedutil (results/live_020/board.txt#L1)	30.0 FPS each, 0 not delivered	https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/results/live_020/core0.txt#L49-L50 and https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/results/live_020/core1.txt#L49-L50	2026-12-24
+Luggage app, 1080p	172.0 FPS, overlay 3.7 ms	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/six_streams/one_1080p/run_1.log#L42	2026-12-07
+People app, 1080p, three runs	144.3, 143.7, 144.3 FPS	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L26	2026-12-25
+Smoke app, 1080p: native overlay; Python overlay	158.8; 99.7, 99.9 FPS	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/bench/README.md?plain=1#L60-L64	2026-12-10
+Smoke app, boxes a frame	7.5	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/bench/README.md?plain=1#L71	2026-12-10
+Gate app, 720x720, 2,400 frames in 11.32 s, governor not noted	212 FPS	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/results/paint/take1/speed.log#L1	2026-12-26
+Train app, three YOLOX runs a frame; model runs a second	106.2, 75.3 FPS; 318.7, 225.8	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/app/speed.txt#L5-L18	2026-12-24
+Shelf app, 1440x1080, three runs	55.20, 55.23, 55.23 FPS	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/README.md?plain=1#L32-L36	2026-12-24
+Crowd app, 1080p: no drawing; heat map and MP4	47.75; 7.01 FPS	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board-app/README.md?plain=1#L4-L7	2026-12-24
+Card app, whole, mode 1	23.9 to 25.4 FPS	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/speed_trained.log#L4-L11	2026-12-25
+Face chain of four models, 1080p, MP4, three runs	129.5 FPS	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/README.md?plain=1#L40-L45	2026-12-09
+Clips scaled to 1920 wide at most	1920	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/scripts/to_h264.sh#L15	2026-12-09
+Track IDs hold with a person or two in view	-	measured, not published yet	2026-11
+How the luggage app checks that a box could be the same bag	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/scripts/luggage.py#L183-L200	2026-12
+Fall app publishes its frames through an appsrc	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/scripts/fall_app.py#L104-L114	2026-12-09
+sRGB transfer with no matrix: rewrite the tags	-	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/README.md?plain=1#L475-L490	2026-12
+Crowd app writes its MP4 with OpenCV	-	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/scripts/crowd_app.py#L292-L293	2026-12-24
+Folder for the sample's output; redis-server	-	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/README.md?plain=1#L154-L173	2026-12

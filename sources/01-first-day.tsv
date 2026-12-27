@@ -1,0 +1,81 @@
+statement	number	source	date
+System on the board: Ubuntu 24.04.4 LTS	24.04.4	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L3	2026-12-10
+Kernel, first log	6.8.0-1089-qcom	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L2	2026-12-10
+Kernel, later log	6.8.0-1093-qcom	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/board_env.log#L2	2026-12-24
+QAIRT on the board itself (libqnn1, qairt-libs, qairt-dsp-binaries)	2.46.0	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L4-L6	2026-12-10
+QAIRT on the board itself, read again	2.46.0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L22	2026-12-24
+QAIRT inside the IMSDK 2.1.0 container	2.50.0	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L21	2026-12-24
+That container's digest is the one of tag 2.1.0	sha256:92fe270a...	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/results/imsdk/pinned-2.1.0.log#L7	undated log
+Python on the board	3.12.3	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L10	2026-12-10
+LiteRT on the board, depth guide	2.1.6	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L7	2026-12-10
+LiteRT on the board, smoke and fire	2.4.1	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L8	2026-12-10
+LiteRT on the board, exploded face	2.5.0	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L6	file at commit of 2026-12-26
+OpenCV and NumPy that ran with LiteRT 2.1.6	5.0.0.93 and 2.5.1	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L7-L9	2026-12-10
+arm64 wheels for Python 3.12 exist for ai-edge-litert 2.1.6, opencv-python 5.0.0.93, numpy 2.5.1 (looked up, not installed)	3 of 3	https://pypi.org/project/ai-edge-litert/2.1.6/#files	2026-12-26
+The delegate file is in the package qairt-libs, installed by libqnn1		https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L210	2026-12-26
+How to add the archive and install the runtime		https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/README.md?plain=1#L104-L109	2026-12-26
+The archive offered 2.49 (that guide didn't test it)	2.49	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/README.md?plain=1#L109	2026-12-26
+READ: Qualcomm set-up page: kernel it expects; plug the display in before power	6.8.0-1057	https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/set-up-the-device	read 2026-12-26
+READ: Qualcomm set-up page: power input	12 V to 36 V	https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/set-up-the-device	read 2026-12-26
+READ: Qualcomm upgrade page: kernel it shows	6.8.0-1064	https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/update-software/upgrade-ubuntu	read 2026-12-26
+READ: archive already on the stock image, apt error on a second entry; two /dev/fastrpc-cdsp nodes; fastrpc group	2 nodes	https://dragonwingdocs.qualcomm.com/tutorials/pi05-vla-on-dragonwing-npu	read 2026-12-26
+READ: qcom-adreno1 only for Ubuntu Server; install script installs libqnn-dev, runs apt-get upgrade -y, adds the Kisak Mesa archive on Desktop, restarts		https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/Install_required_software_packages	read 2026-12-26
+READ: qcom-adreno1 conflicts with the desktop's GPU packages		https://docs.edgeimpulse.com/hardware/boards/qualcomm-iq9075-evk	read 2026-12-26
+READ: package versions and dependencies (qairt-*, libqnn*, libsnpe*, qcom-adreno*, qcom-ib2c, tensorflow-lite-qcom-apps); noble, arm64, index dated 2026-12-03	2.49.0; 1.855.6	https://ppa.launchpadcontent.net/ubuntu-qcom-iot/qcom-ppa/ubuntu/dists/noble/main/binary-arm64/Packages.gz	read 2026-12-26
+READ: qairt-libs 2.46 file still answers (HTTP 200, not downloaded)	93,184,540 bytes	https://launchpad.net/~ubuntu-qcom-iot/+archive/ubuntu/qcom-ppa/+files/qairt-libs_2.46.0-0ubuntu1~bpo24.04.1_arm64.deb	checked 2026-12-26
+READ: qairt-dsp-binaries 2.46 file still answers (HTTP 200, not downloaded)	33,106,802 bytes	https://launchpad.net/~ubuntu-qcom-iot/+archive/ubuntu/qcom-ppa/+files/qairt-dsp-binaries_2.46.0-0ubuntu1~bpo24.04.1_arm64.deb	checked 2026-12-26
+READ: the OpenCV pip packages share the cv2 folder, install only one of them		https://pypi.org/project/opencv-python/	read 2026-12-26
+No compiler on the board		https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L292-L296	2026-12-26
+qcom-adreno1 breaks the desktop login; removing it brought the desktop back		measured, not published yet	2026-07
+qcom-adreno-cl1 + qcom-adreno-common1 keep the desktop, checked across a restart		measured, not published yet	2026-11-05
+Package lock held for minutes after a start; Lock::Timeout=900	900 s	measured, not published yet	2026
+YOLOv11n 640x640 w8a8 on the NPU after the removal, 10 runs, default mode; same labels and scores as line 6 (the log holds no box positions); QAIRT, LiteRT and governor not in the log	6.92 ms	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv#L7	2026-07-14
+Webcam node (MX Brio)	video2	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/live/icon_session_2026-12-07.log#L2	2026-12-07
+Webcam node (MX Brio); date from results/bench/README.md line 40	video2	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/live/mxbrio_1080p.log#L1	2026-12-09
+Webcam node (MX Brio)	video2	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board-webcam/README.md?plain=1#L1	2026-12-10
+Webcam node (MX Brio)	video2	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L49	2026-12-10
+Webcam node (MX Brio)	video0	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/v4l2_parm.txt#L1	2026-12-15
+Webcam node (MX Brio)	video0	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-rerun-2026-12-24/README.md?plain=1#L3	2026-12-24
+A webcam shows as two nodes with the same name	video0, video1	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/results/imsdk/pinned-2.1.0.log#L2-L3	undated log
+Other video nodes to skip: cam-req-mgr, cam_sync, video32, video33		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/scripts/start_container.sh#L25-L36	2026-12-26
+find_camera(): run on a made-up folder on a computer, not on the board		run on a computer while writing the chapter	2026-12-26
+Webcam drops off the USB bus; ports share a hub, 480 Mbit/s for USB 2	480 Mbit/s	measured, not published yet	2026
+Raw video near 10 frames a second at 720p (Logitech C922)	about 10 FPS	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L524	2026-07
+MX Brio, MJPG 1920x1080, capture only, 300 frames	30.00 FPS	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/v4l2_parm.txt#L21-L29	2026-12-15
+MX Brio ran at 1280x720, raw NV12, in the crowd app	1280x720	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board-webcam/README.md?plain=1#L1	2026-12-10
+QAIRT 2.49 from unpacked files, not installed: YOLO26n float and YOLOv11n w8a8 ran, default mode still slower than mode 1; a written note, no raw log	2.49	measured, not published yet	2026-11-03
+The webcam in the YOLOv11 guide is a Logitech C922	C922	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L79	2026-07
+The .mutter-Xwaylandauth suffix changes on every start		measured, not published yet	2026
+MX Brio refused 1280x720 in the train app	1280x720	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/README.md?plain=1#L261	2026-12-25
+Window on the monitor over SSH: the three variables		https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L315	2026-12-25
+QT_QPA_PLATFORM=wayland set system-wide by qcom-adreno-common1; not set in single SSH commands		measured, not published yet	2026-12
+opencv-python-headless can't open a window		https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L187	2026-07
+gnome-screenshot without a monitor crashes the desktop		measured, not published yet	2026-12-24
+opencv-python 5.0.0.93 crashes on avc1; mp4v works	5.0.0.93	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L56-L57	2026-12-10
+SSH stops answering while a large model loads; use setsid	16.8 GB	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L376	2026-08
+pkill -f matches your own SSH command		https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/scripts/stop_live.sh#L4-L5	2026-12-26
+kill -9 leaves the NPU's memory taken until a restart		https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/README.md?plain=1#L158	2026-12-26
+App that skipped the delegate's teardown: memory left mapped; clean after the fix, also on Ctrl+C and kill	10.9 GB, 206 objects	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L138-L149	2026-12-10
+Signal handlers that close the app properly		https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/scripts/wm_live.py#L364-L366	2026-12-26
+Light clone of the YOLOv11 guide, tried on a computer; whole guide	25 MB; 223 MB	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/tree/e6e76b3656edc9877ce79f1a579d13ab71b3ead1	2026-12-26
+YOLOv11n 640x640 w8a8, CPU, 8 threads, mean of 50 after 5; 4 people, 1 bus; LiteRT and governor not in the log	16.29 ms	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv#L5	2026-07-13
+YOLOv11n 640x640 w8a8, NPU, default mode, mean of 50 after 5; 4 people, 1 bus; QAIRT, LiteRT and governor not in the log	6.00 ms	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv#L6	2026-07-13
+What bench.py times: set_tensor plus invoke, 5 warm-up and 50 timed runs	5 and 50	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/scripts/bench.py#L42-L63	2026-12-26
+One-time preparation of YOLOv11n	about 7 s float, under 1 s w8a8	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L522	2026-07
+The rpcmem_init line is harmless		https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L341	2026-07
+The same line names the QAIRT version	qairt-2.46.0	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board_run.log#L1	2026-12-10
+READ: 8 cores up to 2.36 GHz, Adreno 663, two tensor processors, 36 GB	8; 2.36 GHz; 36 GB	https://dragonwingdocs.qualcomm.com/Ubuntu/devices/iq9075-evk/device-overview	read 2026-12-26
+CPU compiler target	Cortex-A78C	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L308	2026-08
+NPU version in a log	v73	https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/s8/run_8.log#L27	2026-12-09
+Every stream lands on the delegate's default core		https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L92-L97	2026-12-09
+Both NPU cores in use at once	core 0 and core 1	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L87-L91	2026-12-10
+Memory on the board	34 GB	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L327	2026-08
+Disk for the system; free	112 GB; 53 GB	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/results/readme_walkthrough.log#L2-L3	2026-08-11
+No power sensor Linux can read		measured, not published yet	2026
+Hottest sensor idle and after the YOLOX-s benchmark, governor performance	48.7 and 55.4 C	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/board_env.log#L3-L4	2026-12-24
+IMSDK 2.1 container on disk	3.99 GB	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/disk.log#L4	2026-12-15
+Qualcomm's samples on disk	691 MB	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/disk.log#L7	2026-12-15
+V-JEPA on disk	3.4 + 1.7 + 0.3 GB	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/README.md?plain=1#L122	2026-12-26
+Muse Glimmer 30B on disk	16.8 + 1.4 GB	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L318	2026-08
+Picture: board, webcam and monitor, YOLOv11n w8a8, inference alone	97.2 FPS on screen	https://raw.githubusercontent.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/images/live-webcam.gif	2026-07
+Two float detectors wrong on QAIRT 2.46, right on 2.50	YOLOX, YOLOX-s heads	results/2026-12-27-board/compare.raw.log#L60-L124 ; results/2026-12-27-board/container_compare.raw.log#L5-L31	2026-12-27

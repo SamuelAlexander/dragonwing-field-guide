@@ -1,0 +1,16 @@
+hottest zone 54120 millidegrees C, 27 Dec 2026 05:13:26 UTC
+Dragonwing IQ-9075 EVK, Ubuntu 24.04.4 LTS, kernel 6.8.0-1093-qcom, governor schedutil
+libqnn-dev 2.46.0-0ubuntu1~bpo24.04.1
+libqnn1 2.46.0-0ubuntu1~bpo24.04.1
+qairt-dsp-binaries 2.46.0-0ubuntu1~bpo24.04.1
+qairt-headers 2.46.0-0ubuntu1~bpo24.04.1
+qairt-libs 2.46.0-0ubuntu1~bpo24.04.1
+Python 3.12.3 ai-edge-litert 2.1.6 numpy 2.5.1
+ccc271a4bf57e747bc4fcfed0b26d725c2a74c7c305a0eaace255d443b39a6e3  detect.py
+47e40f06ca9ea88936382261d1b63373708fdd8771cbcef084fe1a6725396604  prepare.py
+051dc609377b54b65c41bc7de78a41914287de2ab9285a603a713e04634cbd29  images.txt
+e6a51a4964098d92fc8a4e60779a0826952e1cea49ff12a1915e717655e47923  m/yolo26n_float.tflite
+2deb446703fee6da482bb94f668eddbf6cf5102ee8e662207c85f79c2f29e50f  m/yolo26n_sigmoid_w8a8.tflite
+82137e5cbe58de0a9975349d9692aec61963bc7c89d1e329f29d2f5d9eb1df12  m/yolox_float.tflite
+395ad4a4fa96abfb8c58684c95ce1db42ad3f759929b55d0a2772f4f7c2d24fe  m/yolox_w8a8.tflite
+hottest zone 55220 millidegrees C, 27 Dec 2026 05:20:50 UTC

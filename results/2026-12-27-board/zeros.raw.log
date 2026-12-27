@@ -1,0 +1,177 @@
+$ python3 compare.py bytes.tflite in/ramp.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (247 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1741 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (361 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (644 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (61 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (30 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=49152
+read_total_bytes=12288
+
+Completed stage: Finalizing Graph Sequence (89 us)
+Starting stage: Completion
+Completed stage: Completion (7 us)
+FAIL  output_0  CPU 0.000 to 255.000  NPU 0.000 to 1.000  off by over 5%: 94.53%  correlation 0.10804  worst input in/ramp.npy
+1 of 1 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py picture_cast.tflite in/ramp.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (231 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (4563 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (449 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (1224 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (146 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (42 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=65536
+read_total_bytes=18432
+
+Completed stage: Finalizing Graph Sequence (126 us)
+Starting stage: Completion
+Completed stage: Completion (20 us)
+FAIL  output_0  CPU 0.058 to 1.566  NPU 0.000 to 0.008  off by over 5%: 99.99%  correlation 0.27138  worst input in/ramp.npy
+1 of 1 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py picture_io.tflite in/ramp.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (268 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (3220 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (354 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (878 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (105 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (33 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=32768
+read_total_bytes=18432
+
+Completed stage: Finalizing Graph Sequence (129 us)
+Starting stage: Completion
+Completed stage: Completion (22 us)
+pass  output_0  CPU 0.058 to 1.566  NPU 0.058 to 1.566  off by over 5%: 0.00%  correlation 0.99999  worst input in/ramp.npy
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 compare.py class_cast.tflite in/scores.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (256 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1377 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (293 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (508 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (42 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (25 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=16384
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (76 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+FAIL  output_0  CPU 1.000 to 79.000  NPU 1.000 to 1.000  off by over 5%: 93.75%  correlation 0.00000  worst input in/scores.npy
+1 of 1 outputs failed
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py class_int.tflite in/scores.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (208 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1267 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (272 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (447 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (37 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (25 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (76 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+pass  output_0  CPU 1.000 to 79.000  NPU 1.000 to 79.000  off by over 5%: 0.00%  correlation 1.00000  worst input in/scores.npy
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 compare.py class_bytes.tflite in/scores.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+Starting stage: Graph Preparation Initializing
+Completed stage: Graph Preparation Initializing (228 us)
+Starting stage: Graph Optimizations
+Completed stage: Graph Optimizations (1244 us)
+Starting stage: Post Graph Optimization
+Completed stage: Post Graph Optimization (271 us)
+Starting stage: Graph Sequencing for Target
+Completed stage: Graph Sequencing for Target (447 us)
+Starting stage: VTCM Allocation
+Completed stage: VTCM Allocation (37 us)
+Starting stage: Parallelization Optimization
+Completed stage: Parallelization Optimization (25 us)
+Starting stage: Finalizing Graph Sequence
+
+====== DDR bandwidth summary ======
+spill_bytes=0
+fill_bytes=0
+write_total_bytes=2048
+read_total_bytes=81920
+
+Completed stage: Finalizing Graph Sequence (74 us)
+Starting stage: Completion
+Completed stage: Completion (6 us)
+pass  output_0  0 of 256 class numbers differ
+/prj/qct/webtech_scratch20/mlg_user_admin/qaisw_source_repo/rel/qairt-2.46.0/release/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0

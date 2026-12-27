@@ -1,0 +1,385 @@
+statement	number	source	date
+RTMDet-m w8a8: nodes on the NPU	458 out of 459	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/pipeline_1080p.log#L13	2026-12-09
+HRNet pose w8a8: nodes on the NPU	518 out of 518	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/pipeline_1080p.log#L12	2026-12-09
+YOLOX sample w8a8: nodes on the NPU	329 out of 329	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/sample_app/run_1.log#L49	2026-12-09
+YOLOv11n float 640x640: the same five objects on bus.jpg on NPU and CPU	5 of 5	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L4	2026-07-13
+YOLOv11n float 640x640: nodes in the .tflite file (placement on the NPU not logged)	361	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLOv11n float 640x640: NPU, default mode, ms	9.27	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L4	2026-07-13
+YOLOv11n float 640x640: NPU, mode 1, ms	6.054	measured, not published yet	2026-11-03
+YOLOv11n float 640x640: CPU, 8 threads, ms	39.71	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L2	2026-07-13
+YOLOv11n float 640x640: load, s	7.747	measured, not published yet	2026-11-03
+YOLOv11n w8a8 640x640: the same five objects on bus.jpg on NPU and CPU	5 of 5	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L6	2026-07-13
+YOLOv11n w8a8 640x640: nodes in the .tflite file (placement on the NPU not logged)	384	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLOv11n w8a8 640x640: NPU, default mode, ms	6.00	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L6	2026-07-13
+YOLOv11n w8a8 640x640: NPU, mode 1, ms	3.829	measured, not published yet	2026-11-03
+YOLOv11n w8a8 640x640: CPU, 8 threads, ms	16.29	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/results/bench_log.csv?plain=1#L5	2026-07-13
+YOLOv11n w8a8 640x640: load, s	1.161	measured, not published yet	2026-11-03
+YOLO26n float 640x640: the same five objects on bus.jpg on NPU and CPU	5 of 5	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/results/bench_log.csv?plain=1#L4	2026-07-31
+YOLO26n float 640x640: nodes in the .tflite file (placement on the NPU not logged)	398	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26n float 640x640: NPU, default mode, ms	12.43	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/results/bench_log.csv?plain=1#L4	2026-07-31
+YOLO26n float 640x640: NPU, mode 1, ms	8.097	measured, not published yet	2026-11-03
+YOLO26n float 640x640: CPU, 8 threads, ms	35.45	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/results/bench_log.csv?plain=1#L3	2026-07-31
+YOLO26n float 640x640: load, s	1.754	measured, not published yet	2026-11-03
+YOLO26n w8a8 640x640: the same five objects on bus.jpg on NPU and CPU	5 of 5	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/results/bench_log.csv?plain=1#L5	2026-07-31
+YOLO26n w8a8 640x640: nodes in the .tflite file (placement on the NPU not logged)	427	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26n w8a8 640x640: NPU, default mode, ms	6.51	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/results/bench_log.csv?plain=1#L5	2026-07-31
+YOLO26n w8a8 640x640: NPU, mode 1, ms	4.495	measured, not published yet	2026-11-03
+YOLO26n w8a8 640x640: CPU, 8 threads, ms	15.12	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/results/bench_log.csv?plain=1#L6	2026-07-31
+YOLO26n w8a8 640x640: load, s	1.203	measured, not published yet	2026-11-03
+YOLO26s detect float: NPU, default mode, ms	17.62	measured, not published yet	2026-07-22
+YOLO26s detect float: CPU, 8 threads, ms	104.41	measured, not published yet	2026-07-22
+YOLO26m detect float: NPU, default mode, ms	35.39	measured, not published yet	2026-07-22
+YOLO26m detect float: CPU, 8 threads, ms	320.14	measured, not published yet	2026-07-22
+YOLOX, Qualcomm's IMSDK sample w8a8 640x640: NPU, default mode, ms	5.15	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L5	2026-12-09
+YOLOX, Qualcomm's IMSDK sample w8a8 640x640: NPU, mode 1, ms	3.23	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L6	2026-12-09
+YOLOX, Qualcomm's IMSDK sample w8a8 640x640: CPU, 8 threads, ms	34.92	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L7	2026-12-09
+YOLOX, Qualcomm's IMSDK sample w8a8 640x640: first run with load, ms	1139	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L5	2026-12-09
+RTMDet-m person w8a8 640x640: NPU, default mode, ms	12.20	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L2	2026-12-09
+RTMDet-m person w8a8 640x640: NPU, mode 1, ms	7.93	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L3	2026-12-09
+RTMDet-m person w8a8 640x640: CPU, 8 threads, ms	87.68	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L4	2026-12-09
+RTMDet-m person w8a8 640x640: first run with load, ms	4057	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L2	2026-12-09
+YOLOX-s smoke and fire w8a8 640x640: nodes in the .tflite file (placement on the NPU not logged)	317	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLOX-s smoke and fire w8a8 640x640: NPU, default mode, ms	5.59	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/bench_log.csv?plain=1#L5	2026-12-10
+YOLOX-s smoke and fire w8a8 640x640: NPU, mode 1, ms	3.29	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/bench_log.csv?plain=1#L6	2026-12-10
+YOLOX-s smoke and fire w8a8 640x640: CPU, 8 threads, ms	35.32	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/bench_log.csv?plain=1#L7	2026-12-10
+YOLOX-s smoke and fire w8a8 640x640: first run with load, ms	1210	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/bench_log.csv?plain=1#L5	2026-12-10
+YOLOX-s smoke and fire w8a8 640x640: CPU boxes matched on the NPU, of 34	34	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/npu_vs_cpu/summary.json#L8	2026-12-10
+YOLOX-s shelf w8a8: nodes in the .tflite file (placement on the NPU not logged)	328	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLOX-s shelf w8a8: NPU, default mode, ms	17.42	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench_log.csv?plain=1#L7	2026-12-24
+YOLOX-s shelf w8a8: NPU, mode 1, ms	11.96	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench_log.csv?plain=1#L3	2026-12-24
+YOLOX-s shelf w8a8: CPU, 8 threads, ms	35.50	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench_log.csv?plain=1#L16	2026-12-24
+YOLOX-s shelf w8a8: load, ms	1123	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench_log.csv?plain=1#L7	2026-12-24
+YOLOX-s shelf: share of the float model's boxes the NPU finds	0.9883	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/npu/cloud_diff.json#L9	2026-12-24
+YOLOX-s shelf float: CPU, 8 threads, ms	121.84	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench_log.csv?plain=1#L5	2026-12-24
+YOLOX zoo v0.70.0 w8a8: nodes on the NPU	317 out of 317	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/app/delegate.txt#L2	2026-12-24
+YOLOX-s forklifts and people w8a8: nodes on the NPU	311 out of 311	https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/results/gate3_final/performance_1/core0.txt#L4	2026-12-24
+YOLOX-s forklifts and people: AP50 for people on the board (float weights on a computer: 0.8007)	0.803	https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/results/dev/ap_second_board.json#L7	2026-12-24
+YOLOX-s cards and chips w8a8 1920x1088: NPU element, default mode, median ms	24.4	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/npu_modes.log#L4	2026-12-24
+YOLOX-s cards and chips w8a8 1920x1088: NPU element, mode 1, median ms	17.0	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/npu_modes.log#L5	2026-12-24
+YOLOX-s cards and chips: float boxes matched by the board	0.9992	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/gates2/gate2_second_detector.json#L8	2026-12-25
+YOLOX-s heads w8a8: nodes on the NPU	293 out of 293	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/results/paint/take1/live/errors.log#L4	2026-12-26
+YOLOX-s heads float: garbage boxes on the NPU	The float version returned garbage on the NPU	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/README.md?plain=1#L133	2026-12-26
+YOLOX-s cards and chips w8a8 1920x1088: nodes on the NPU, untrained build	312 of 312	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/board/speed.log#L5	2026-12-24
+YOLOX-s cards and chips w8a8 1920x1088: nodes on the NPU, trained build	322 of 322	https://github.com/SamuelAlexander/dragonwing-table-twin/blob/658a21bfd8f3ad4ba95903da27c8ab8736d4bf2b/results/gates2/gate2_second_detector.json#L17	2026-12-25
+YOLO26s and YOLO26m detect float: same five objects on bus.jpg on NPU and CPU	5 of 5	measured, not published yet	2026-07-22
+HRNet pose, 17 points, Qualcomm's IMSDK sample w8a8 192x256: NPU, default mode, ms	2.08	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L8	2026-12-09
+HRNet pose, 17 points, Qualcomm's IMSDK sample w8a8 192x256: NPU, mode 1, ms	1.34	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L9	2026-12-09
+HRNet pose, 17 points, Qualcomm's IMSDK sample w8a8 192x256: CPU, 8 threads, ms	21.54	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L10	2026-12-09
+HRNet pose, 17 points, Qualcomm's IMSDK sample w8a8 192x256: first run with load, ms	2069	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/bench_log.csv?plain=1#L8	2026-12-09
+YOLO26n pose float: NPU, default mode, ms	16.10	measured, not published yet	2026-07-22
+YOLO26s pose float 640x640: nodes in the .tflite file (placement on the NPU not logged)	431	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26s pose float 640x640: NPU, default mode, ms	20.43	measured, not published yet	2026-12-25
+YOLO26s pose float 640x640: NPU, mode 1, ms	14.97	measured, not published yet	2026-12-25
+YOLO26s pose float 640x640: CPU, 8 threads, ms	116.38	measured, not published yet	2026-12-25
+YOLO26s pose float 640x640: load and first run, s	3.82	measured, not published yet	2026-12-25
+YOLO26n segment float: NPU, default mode, ms	14.18	measured, not published yet	2026-07-22
+YOLO26s segment float: nodes on the NPU	446 out of 446	measured, not published yet	2026-12-26
+YOLO26s segment float: NPU, default mode, ms	22.73	measured, not published yet	2026-07-23
+YOLO26s segment float: CPU, 8 threads, ms	160.19	measured, not published yet	2026-07-22
+RTMPose-m, 26 points float 192x256: nodes in the .tflite file (placement on the NPU not logged)	250	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+RTMPose-m, 26 points float 192x256: NPU, default mode, ms	3.4	measured, not published yet	2026-12-25
+RTMPose-m, 26 points float 192x256: NPU, mode 1, ms	2.25	measured, not published yet	2026-12-25
+RTMPose-m, 26 points float 192x256: CPU, 8 threads, ms	20.78	measured, not published yet	2026-12-25
+RTMPose-m, 26 points float 192x256: load and first run, s	0.68	measured, not published yet	2026-12-25
+RTMW-m, 133 points float 192x256: nodes in the .tflite file (placement on the NPU not logged)	400	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+RTMW-m, 133 points float 192x256: NPU, default mode, ms	7.02	measured, not published yet	2026-12-25
+RTMW-m, 133 points float 192x256: NPU, mode 1, ms	4.61	measured, not published yet	2026-12-25
+RTMW-m, 133 points float 192x256: CPU, 8 threads, ms	46.84	measured, not published yet	2026-12-25
+RTMW-m, 133 points float 192x256: load and first run, s	1.51	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, lite float 256x256: nodes in the .tflite file (placement on the NPU not logged)	305	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MediaPipe pose landmarks, lite float 256x256: NPU, default mode, ms	3.43	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, lite float 256x256: NPU, mode 1, ms	2.04	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, lite float 256x256: CPU, 8 threads, ms	4.09	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, lite float 256x256: load and first run, s	0.64	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, full float 256x256: nodes in the .tflite file (placement on the NPU not logged)	332	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MediaPipe pose landmarks, full float 256x256: NPU, default mode, ms	4.31	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, full float 256x256: NPU, mode 1, ms	2.39	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, full float 256x256: CPU, 8 threads, ms	5.68	measured, not published yet	2026-12-25
+MediaPipe pose landmarks, full float 256x256: load and first run, s	0.87	measured, not published yet	2026-12-25
+MediaPipe pose, its person detector float 224x224: nodes in the .tflite file (placement on the NPU not logged)	291	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MediaPipe pose, its person detector float 224x224: NPU, default mode, ms	10.98	measured, not published yet	2026-12-25
+MediaPipe pose, its person detector float 224x224: NPU, mode 1, ms	7.52	measured, not published yet	2026-12-25
+MediaPipe pose, its person detector float 224x224: CPU, 8 threads, ms	7.78	measured, not published yet	2026-12-25
+MediaPipe pose, its person detector float 224x224: load and first run, s	6.3	measured, not published yet	2026-12-25
+MediaPipe hand detector float: layers on the NPU, farm profile	149	measured, not published yet	2026-12-24
+MediaPipe hand detector float 256x256: NPU, mode 1, median ms	1.26	measured, not published yet	2026-12-24
+MediaPipe hand detector float 256x256: CPU, 8 threads, median ms	13.8	measured, not published yet	2026-12-24
+MediaPipe hand landmarks float: layers on the NPU, farm profile	158	measured, not published yet	2026-12-24
+MediaPipe hand landmarks float 256x256: NPU, mode 1, median ms	1.94	measured, not published yet	2026-12-24
+MediaPipe hand landmarks float 256x256: CPU, 8 threads, median ms	10.32	measured, not published yet	2026-12-24
+Hand-touch U-Net float: layers on the NPU, farm profile	278	measured, not published yet	2026-12-24
+Hand-touch U-Net, as first exported float 448x448: NPU, mode 1, median ms	23.89	measured, not published yet	2026-12-24
+Hand-touch U-Net, as first exported float 448x448: CPU, 8 threads, median ms	230.99	measured, not published yet	2026-12-24
+Hand-touch U-Net, group norm rewritten, float 448x448: nodes in the .tflite file (placement on the NPU not logged)	317	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+Hand-touch U-Net, group norm rewritten float 448x448: NPU, mode 1, median ms	34.22	measured, not published yet	2026-12-24
+Hand-touch U-Net, group norm rewritten float 448x448: CPU, 8 threads, median ms	230.92	measured, not published yet	2026-12-24
+Hand-touch classifier float 448x448: every layer on the NPU, one block; layers in the file	yes: one block	measured, not published yet	2026-12-25
+Hand-touch classifier float: NPU, mode 1, mean ms	16.90	measured, not published yet	2026-12-25
+Hand-touch classifier float: CPU, 8 threads, mean ms	168.94	measured, not published yet	2026-12-25
+Hand-touch classifier float: load and first run, s	31.21	measured, not published yet	2026-12-25
+face_det_lite float 640x480: CPU against NPU on the same input	0.4 px	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L446	August 2026, not dated in the file
+face_det_lite float 640x480: nodes in the .tflite file (placement on the NPU not logged)	86	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+face_det_lite float 640x480: NPU, default mode, median ms	7.309	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/results/bench_log.csv?plain=1#L4	August 2026, not dated in the file
+face_det_lite float 640x480: CPU, 8 threads, median ms	11.676	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/results/bench_log.csv?plain=1#L3	August 2026, not dated in the file
+face_det_lite float 640x480 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	4.244	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L113	2026-12-26
+face_det_lite float 640x480 (v0.70.0 files): largest difference to the CPU on `heatmap` (range of the output 8.17175)	0.10371	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L120	2026-12-26
+face_det_lite float 640x480 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	86	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+face_det_lite w8a8 640x480: NPU, default mode, ms	1.769	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L3	2026-12-09
+face_det_lite w8a8 640x480: NPU, mode 1, ms	0.597	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L4	2026-12-09
+face_det_lite w8a8 640x480: CPU, 8 threads, ms	6.128	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L2	2026-12-09
+facemap_3dmm float 128x128: CPU against NPU on the same input	0.011 deg	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L445	August 2026, not dated in the file
+facemap_3dmm float 128x128: nodes in the .tflite file (placement on the NPU not logged)	38	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+facemap_3dmm float 128x128: NPU, default mode, median ms	1.01	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/results/bench_log.csv?plain=1#L7	August 2026, not dated in the file
+facemap_3dmm float 128x128: CPU, 8 threads, median ms	2.374	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/results/bench_log.csv?plain=1#L6	August 2026, not dated in the file
+facemap_3dmm float 128x128 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	0.502	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L71	2026-12-26
+facemap_3dmm float 128x128 (v0.70.0 files): largest difference to the CPU on `parameters_3dmm` (range of the output 7.31062)	0.00373	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L78	2026-12-26
+facemap_3dmm float 128x128 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	38	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+facemap_3dmm w8a8 128x128: NPU, default mode, ms	0.598	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L6	2026-12-09
+facemap_3dmm w8a8 128x128: NPU, mode 1, ms	0.26	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L7	2026-12-09
+facemap_3dmm w8a8 128x128: CPU, 8 threads, ms	1.055	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L5	2026-12-09
+EyeGaze float 160x96: NPU, mode 1, in + invoke, ms	2.645	measured, not published yet	2026-11-03
+EyeGaze float 160x96: load, s	1.185	measured, not published yet	2026-11-03
+EyeGaze float 160x96: CPU against NPU on the same input	0.028 deg	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L444	August 2026, not dated in the file
+EyeGaze float 160x96: nodes in the .tflite file (placement on the NPU not logged)	373	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+EyeGaze float 160x96: NPU, default mode, median ms	4.779	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/results/bench_log.csv?plain=1#L10	August 2026, not dated in the file
+EyeGaze float 160x96: CPU, 8 threads, median ms	15.83	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/results/bench_log.csv?plain=1#L9	August 2026, not dated in the file
+EyeGaze float 160x96 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	2.423	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L86	2026-12-26
+EyeGaze float 160x96 (v0.70.0 files): largest difference to the CPU on `heatmaps` (range of the output 1.07371)	0.00849	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L93	2026-12-26
+EyeGaze float 160x96 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	370	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+6DRepNet head pose float 224x224 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	5.282	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L26	2026-12-26
+6DRepNet head pose float 224x224 (v0.70.0 files): largest difference to the CPU on `rotation_matrix` (range of the output 1.48386)	0.00087	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L33	2026-12-26
+6DRepNet head pose float 224x224 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	85	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+HRNetFace, 29 points float 256x256 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	5.796	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L41	2026-12-26
+HRNetFace, 29 points float 256x256 (v0.70.0 files): largest difference to the CPU on `heatmaps` (range of the output 0.95574)	0.00194	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L48	2026-12-26
+HRNetFace, 29 points float 256x256 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	554	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MediaPipe face landmarks, AI Hub, 468 points float 192x192 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	0.401	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L182	2026-12-26
+MediaPipe face landmarks, AI Hub, 468 points float 192x192 (v0.70.0 files): largest difference to the CPU on `scores` (range of the output 0.0)	0.0	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L189	2026-12-26
+MediaPipe face landmarks, AI Hub, 468 points float 192x192 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	99	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+Google face landmarks, 478 points float 256x256 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	0.753	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L155	2026-12-26
+Google face landmarks, 478 points float 256x256 (v0.70.0 files): largest difference to the CPU on `Identity` (range of the output 248.78764)	0.0997	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L162	2026-12-26
+Google face landmarks, 478 points float 256x256 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	471	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+Google blendshapes, 52 values float 146 points (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	0.67	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L203	2026-12-26
+Google blendshapes, 52 values float 146 points (v0.70.0 files): largest difference to the CPU on `StatefulPartitionedCall:0` (range of the output 0.94628)	0.02329	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L210	2026-12-26
+Google blendshapes, 52 values float 146 points (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	182	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MediaPipe selfie mask float 256x256 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	1.062	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L218	2026-12-26
+MediaPipe selfie mask float 256x256 (v0.70.0 files): largest difference to the CPU on `mask` (range of the output 1.0)	0.23821	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L225	2026-12-26
+MediaPipe selfie mask float 256x256 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	114	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MobileFaceNet, two faces a run float 112x112 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	1.595	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L140	2026-12-26
+MobileFaceNet, two faces a run float 112x112 (v0.70.0 files): largest difference to the CPU on `embeddings` (range of the output 19.10057)	0.03606	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L147	2026-12-26
+MobileFaceNet, two faces a run float 112x112 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	84	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+MobileFaceNet, one face a run float 112x112: nodes on the NPU	76 out of 76	measured, not published yet	2026-12-25
+MobileFaceNet, one face a run float 112x112: NPU element, default mode, mean ms	4.723	measured, not published yet	2026-12-25
+MobileFaceNet, one face a run float 112x112: NPU element, mode 1, mean ms	3.253	measured, not published yet	2026-12-25
+CavaFace float 112x112: nodes on the NPU	605 out of 605	measured, not published yet	2026-12-25
+CavaFace float 112x112: NPU element, default mode, mean ms	14.683	measured, not published yet	2026-12-25
+CavaFace float 112x112: NPU element, mode 1, mean ms	10.537	measured, not published yet	2026-12-25
+AdaFace IR-101 float: nodes on the NPU	361 out of 361	measured, not published yet	2026-12-26
+SCRFD float: nodes on the NPU	105 out of 105	measured, not published yet	2026-12-26
+Face Attributes float 128x128 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	1.393	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L56	2026-12-26
+Face Attributes float 128x128 (v0.70.0 files): largest difference to the CPU on `probability` (range of the output 0.99994)	0.99998	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L63	2026-12-26
+Face Attributes float 128x128 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	160	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+Face Attributes, IMSDK sample w8a8 128x128: NPU, default mode, ms	1.646	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L9	2026-12-09
+Face Attributes, IMSDK sample w8a8 128x128: NPU, mode 1, ms	0.57	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L10	2026-12-09
+Face Attributes, IMSDK sample w8a8 128x128: CPU, 8 threads, ms	39.38	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/bench/bench_log.csv?plain=1#L8	2026-12-09
+Depth Anything V2-S w8a8 518x392: mean difference CPU against NPU, share of the range	0.0251	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/quant_fidelity.log#L37	2026-12-24
+Depth Anything V2-S, AI Hub zoo v0.70.0 float 518x518 (v0.70.0 files): NPU, mode 1, tensors in and out included, ms	65.997	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L11	2026-12-26
+Depth Anything V2-S, AI Hub zoo v0.70.0 float 518x518 (v0.70.0 files): largest difference to the CPU on `depth_estimates` (range of the output 5.94921)	0.25649	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L18	2026-12-26
+Depth Anything V2-S, AI Hub zoo v0.70.0 float 518x518 (v0.70.0 files): nodes in the .tflite file (placement on the NPU not logged)	598	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+dav2s_518x392_float: NPU against CPU, worst of 5 frames	p99 0.0051  0.00% of pixels >5%  corr 0.999975  nearness 0.0019	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/verify_npu.log#L34	2026-12-24
+Depth Anything V2-S float 518x392: NPU, mode 1, in + invoke, ms	44.718	measured, not published yet	2026-11-03
+Depth Anything V2-S float 518x392: load, s	9.432	measured, not published yet	2026-11-03
+Depth Anything V2-S float 518x392: nodes in the .tflite file (placement on the NPU not logged)	599	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+Depth Anything V2-S float 518x392: NPU, default mode, ms	61.84	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L2	2026-12-24
+Depth Anything V2-S w8a8 518x392: load, s	6.78	measured, not published yet	2026-11-03
+Depth Anything V2-S w8a8 518x392: layers on the NPU, farm profile	656 of 656	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L6	2026-07-30
+Depth Anything V2-S w8a8 518x392: NPU, default mode, ms	41.85	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L3	2026-12-24
+Depth Anything V2-S w8a8 518x392: NPU, mode 1, ms	29.13	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L18	2026-12-24
+Depth Anything V2-S w8a8 518x392: CPU, 8 threads, ms	333.17	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L6	2026-12-24
+Depth Anything V2-S float 518x518: layers on the NPU, farm profile	600 of 600	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L7	2026-07-30
+Depth Anything V2-S float 518x518: NPU, default mode, ms	85.99	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L4	2026-12-24
+Depth Anything V2-S w8a8 518x518: layers on the NPU, farm profile	655 of 655	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L8	2026-07-30
+Depth Anything V2-S w8a8 518x518: NPU, default mode, ms	73.71	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L5	2026-12-24
+Depth Anything V3-S float 518x518: layers on the NPU, farm profile	1053 of 1053	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L9	2026-07-30
+Depth Anything V3-S float 518x518: NPU, default mode, ms	133.36	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L8	2026-12-24
+Depth Anything V3-S w8a8 518x518: layers on the NPU, farm profile	1258 of 1258	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L10	2026-07-30
+Depth Anything V3-S w8a8 518x518: NPU, default mode, ms	120.66	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L9	2026-12-24
+Depth Anything V3-S w8a8 518x518: CPU, 8 threads, ms	558.63	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L10	2026-12-24
+yolo26n-depth_576x768_float: NPU against CPU, worst of 5 frames	p99 0.0146  0.00% of pixels >5%  corr 0.999963  nearness 0.0030	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/verify_npu.log#L52	2026-12-24
+YOLO26n-depth float 768x576: nodes in the .tflite file (placement on the NPU not logged)	351	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26n-depth float 768x576: NPU, default mode, ms	25.83	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L11	2026-12-24
+yolo26n-depth_576x768_w8a8: NPU against CPU, worst of 5 frames	p99 0.5000  85.66% of pixels >5%  corr 0.880506  nearness 0.1399	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/verify_npu.log#L16	2026-12-24
+YOLO26n-depth w8a8 768x576: layers on the NPU, farm profile	380 of 380	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L11	2026-07-30
+YOLO26n-depth w8a8 768x576: NPU, default mode, ms	9.32	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L12	2026-12-24
+YOLO26n-depth w8a8 768x576: NPU, mode 1, ms	5.84	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L19	2026-12-24
+YOLO26n-depth w8a8 768x576: CPU, 8 threads, ms	41.86	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L13	2026-12-24
+yolo26m-depth_576x768_float: NPU against CPU, worst of 5 frames	p99 0.0171  0.00% of pixels >5%  corr 0.999982  nearness 0.0009	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/verify_npu.log#L70	2026-12-24
+YOLO26m-depth float 768x576: layers on the NPU, farm profile	385 of 385	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L12	2026-07-30
+YOLO26m-depth float 768x576: NPU, default mode, ms	50.11	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L15	2026-12-24
+YOLO26m-depth w8a8 768x576: layers on the NPU, farm profile	415 of 415	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/aihub_compare.log#L13	2026-07-30
+YOLO26m-depth w8a8 768x576: NPU, default mode, ms	14.51	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L16	2026-12-24
+YOLO26m-depth w8a8 768x576: NPU, mode 1, ms	9.83	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L20	2026-12-24
+YOLO26m-depth w8a8 768x576: CPU, 8 threads, ms	112.84	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/bench_log.csv?plain=1#L17	2026-12-24
+DM-Count crowd density 960x544 float: layers on the NPU, farm profile of an earlier channels-first build	28 of 28	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L158	2026-12-10
+DM-Count crowd density 960x544 float: NPU, default mode, ms	143.87	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L2	2026-12-10
+DM-Count crowd density 960x544 float: NPU, mode 1, ms	102.42	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L3	2026-12-10
+DM-Count crowd density 960x544 float: CPU, 8 threads, ms	2263.66	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L8	2026-12-10
+DM-Count crowd density 960x544 float: load and first run, ms	1503	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L2	2026-12-10
+DM-Count crowd density 960x544 float: lowest correlation of the NPU's map with PyTorch's, 50 frames	1.0	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/float_htp.json#L8	2026-12-10
+DM-Count crowd density 960x544 w8a8: layers on the NPU, farm profile of an earlier channels-first build	30 of 30	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L158	2026-12-10
+DM-Count crowd density 960x544 w8a8: NPU, default mode, ms	21.34	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L4	2026-12-10
+DM-Count crowd density 960x544 w8a8: NPU, mode 1, ms	15.52	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L5	2026-12-10
+DM-Count crowd density 960x544 w8a8: CPU, 8 threads, ms	482.39	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L9	2026-12-10
+DM-Count crowd density 960x544 w8a8: load and first run, ms	1615	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L4	2026-12-10
+DM-Count crowd density 960x544 w8a8: lowest correlation of the NPU's map with PyTorch's, 50 frames	0.9913	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/w8a8_htp.json#L8	2026-12-10
+DM-Count crowd density 960x544 w8a8, 8-bit in and out: nodes on the NPU	27 out of 27	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board-app/stdout.log#L5	2026-12-10
+DM-Count crowd density 960x544 w8a8, 8-bit in and out: NPU, default mode, ms	19.95	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L6	2026-12-10
+DM-Count crowd density 960x544 w8a8, 8-bit in and out: NPU, mode 1, ms	14.60	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L7	2026-12-10
+DM-Count crowd density 960x544 w8a8, 8-bit in and out: load and first run, ms	1630	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/bench_log.csv?plain=1#L6	2026-12-10
+DM-Count crowd density 960x544 w8a8, 8-bit in and out: lowest correlation of the NPU's map with PyTorch's, 50 frames	0.9913	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/npu_vs_ref/w8a8_qio_htp.json#L8	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 512x384: layers on the NPU, farm profile	600	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/export/summary-512x384.json#L9	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 512x384: NPU, default mode, ms	87.84	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L3	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 512x384: NPU, mode 1, ms	62.86	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L4	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 512x384: CPU, 8 threads, ms	765.14	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L2	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 512x384: load and first run, ms	22888.0	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L3	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 512x384: cosine with PyTorch, mean	0.99973	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L3	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 384x288: layers on the NPU, farm profile	600	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/export/summary-384x288.json#L9	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 384x288: NPU, default mode, ms	38.98	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L5	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 384x288: NPU, mode 1, ms	28.49	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L6	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 384x288: load and first run, ms	36518.0	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L5	2026-12-10
+V-JEPA 2.1 ViT-B image encoder float 384x288: cosine with PyTorch, mean	0.99974	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench_log.csv?plain=1#L5	2026-12-10
+V-JEPA 2 ViT-L target encoder float: cosine with PyTorch on the board, mean and lowest	0.99212, 0.78507	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L70	2026-12-10
+V-JEPA 2 ViT-L target encoder float: layers on the NPU, farm profile	1205	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/export/surprise-nf8c3s2-target-summary.json#L13	2026-12-10
+V-JEPA 2 ViT-L target encoder float: NPU, mode 1, core 1, ms	270.6	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench-surprise-nf8c3s2.log#L77	2026-12-10
+V-JEPA 2 ViT-L target encoder float: load, s	59.7	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench-surprise-nf8c3s2.log#L77	2026-12-10
+V-JEPA 2 ViT-L context encoder and predictor float: cosine with PyTorch on the board, mean and lowest	0.99945, 0.99790	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L71	2026-12-10
+V-JEPA 2 ViT-L context encoder and predictor float: layers on the NPU, farm profile	1798	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/export/surprise-nf8c3s2-ctxpred-summary.json#L13	2026-12-10
+V-JEPA 2 ViT-L context encoder and predictor float: NPU, mode 1, core 1, ms	238.0	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench-surprise-nf8c3s2.log#L154	2026-12-10
+V-JEPA 2 ViT-L context encoder and predictor float: load, s	71.3	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/bench-surprise-nf8c3s2.log#L154	2026-12-10
+DINOv2-S patch features float 448x448: layers on the NPU, farm profile	534	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/export/dinov2_vits14_448x448_float.json#L8	2026-12-24
+DINOv2-S patch features float 448x448: NPU, mode 1, ms	42.83	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_448x448_float.json#L13	2026-12-24
+DINOv2-S patch features float 448x448: CPU, 8 threads, ms	312.9	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_448x448_float.json#L26	2026-12-24
+DINOv2-S patch features float 448x448: first result, s	28.12	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_448x448_float.json#L10	2026-12-24
+DINOv2-S patch features float 448x448: cosine NPU against CPU, median	0.99	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_448x448_float.json#L6	2026-12-24
+DINOv2-S patch features float 672x672: layers on the NPU, farm profile	534	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/export/dinov2_vits14_672x672_float.json#L8	2026-12-24
+DINOv2-S patch features float 672x672: NPU, mode 1, ms	147.65	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_672x672_float.json#L31	2026-12-24
+DINOv2-S patch features float 672x672: CPU, 8 threads, ms	1056.78	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_672x672_float.json#L44	2026-12-24
+DINOv2-S patch features float 672x672: first result, s	13.63	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_672x672_float.json#L28	2026-12-24
+DINOv2-S patch features float 672x672: cosine NPU against CPU, median	0.99	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_672x672_float.json#L6	2026-12-24
+Mask2Former: layers on the NPU, farm profile; the board run had the CPU fallback off	1534	measured, not published yet	2026-12-24
+Mask2Former: NPU, `default`, mean ms	430.4	measured, not published yet	2026-12-24
+Mask2Former: NPU, `burst`, mean ms	275.45	measured, not published yet	2026-12-24
+Mask2Former: load, s	0.53	measured, not published yet	2026-12-24
+SEA-RAFT with grid_sample: NPU, `default`, median ms	722.5	measured, not published yet	2026-12-25
+SEA-RAFT with grid_sample: NPU, `burst`, median ms	450.4	measured, not published yet	2026-12-25
+SEA-RAFT with grid_sample: load, s	1.67	measured, not published yet	2026-12-25
+SEA-RAFT with matmul: layers on the NPU, farm profile; the board run had the CPU fallback off	715	measured, not published yet	2026-12-25
+SEA-RAFT with matmul: NPU, `default`, median ms	220.3	measured, not published yet	2026-12-25
+SEA-RAFT with matmul: NPU, `burst`, median ms	138.9	measured, not published yet	2026-12-25
+SEA-RAFT with matmul: load, s	0.69	measured, not published yet	2026-12-25
+YOLO26s pose float: people and visible points on bus.jpg, NPU against CPU	4 people, 16, 7, 16 and 4 points on both	measured, not published yet	2026-07-22
+YOLO26s segment float: five masks on bus.jpg, NPU against CPU, pixels	22,094 and 22,107 for the first	measured, not published yet	2026-07-22
+MediaPipe pose landmarks: NPU against CPU, median of 120 frames, pixels of 256	0.26	measured, not published yet	2026-12-25
+MediaPipe pose person detector on the NPU: people found in 300 frames	0	measured, not published yet	2026-12-25
+RTMW-m: NPU against CPU, 95th percentile and largest, pixels	3.5 and 284	measured, not published yet	2026-12-26
+MobileFaceNet, one face a run, and CavaFace: NPU against a computer's CPU, lowest cosine	0.999995 and 0.99986	measured, not published yet	2026-12-25
+Hand-touch U-Net as first exported: empty background, CPU against NPU	0.154 against 0.308	measured, not published yet	2026-12-24
+Hand-touch U-Net, group norm rewritten: largest difference in chance, NPU against CPU	0.008	measured, not published yet	2026-12-24
+Hand-touch classifier: largest difference in chance, NPU against a computer, 200 hands	0.009	measured, not published yet	2026-12-25
+Mask2Former: overlap of the board's masks with the computer's, mean of the weakest class	0.991	measured, not published yet	2026-12-24
+SEA-RAFT with matmul: NPU against a computer, median pixels at 1280 wide	0.025	measured, not published yet	2026-12-25
+SEA-RAFT with grid_sample: NPU against a computer, median pixels at 1280 wide	0.203	measured, not published yet	2026-12-25
+YOLO26n-depth w8a8: the NPU is closer to the float model than the CPU	1.38x	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L387	2026-12-24
+RTMDet-m: a single node left on the CPU, 3 partitions	458 of 459	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/bench/pipeline_1080p.log#L13	2026-12-09
+RTMDet-m: the reason, GatherNd data types	-	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/results/board/m5/fall_app.log#L12	2026-12-09
+Smallest and largest graph sent to the NPU: DM-Count 8-bit in and out, nodes, V-JEPA 2 ViT-L file size	27 nodes, 1.5 GB	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/board-app/stdout.log#L5; https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/README.md?plain=1#L184	2026-12-10
+Point-tracker step, TFLite, farm: ms, load s, layers, median pixel error against a computer	96.507, 362.2, 1119, 5.18	measured, not published yet	2026-12-24
+Point-tracker step, QNN DLC, farm: ms, load s, layers, median pixel error against a computer	88.242, 273.1, 515, 0.21	measured, not published yet	2026-12-24
+Segmentation U-Net, TFLite, farm: ms, load s, layers	43.014, 6.336, 97	measured, not published yet	2026-12-24
+Segmentation U-Net, precompiled QNN ONNX, farm: ms, load s, layers	43.364, 0.328, 152	measured, not published yet	2026-12-24
+Run D: LiteRT version	2.4.1	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L8	2026-12-10
+Run E: kernel	6.8.0-1093-qcom	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/board_env.log#L2	2026-12-24
+Run H: QAIRT and LiteRT	2.46.0, 2.5.0	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/results/npu-models.json#L5	2026-12-26
+Run J: QAIRT, LiteRT	2.46.0, 2.1.6 (written down 2026-12-10, the timed runs are of 2026-12-24)	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/board_env.log#L4-L7	2026-12-10
+Run Q: QAIRT and LiteRT	2.46, 2.1.6	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L1	2026-12-10
+Run R: LiteRT in the install step	2.5.0	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/README.md?plain=1#L62	2026-12-24
+Host delegate QAIRT version of the published IQ-9075 numbers	2.46	https://github.com/SamuelAlexander/dragonwing-fall-detection/blob/8033340ec4646cebeff950838658bb14b3317e33/README.md?plain=1#L326	2026-12-09
+Container QAIRT version	2.50	https://github.com/SamuelAlexander/dragonwing-smoke-fire/blob/623afdf2a6cb5068922d4e99b27cec9187f0accf/results/board_env.log#L21	2026-12-24
+DINOv2 operations; the interpreter still lists all nodes next to the DELEGATE block	534, the sum of the list	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/gate1/dinov2_vits14_672x672_float.json#L10	2026-12-24
+DINOv2: layers on the NPU, farm	534	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/results/export/dinov2_vits14_672x672_float.json#L8	2026-12-24
+V-JEPA: 3D patch embedding and RoPE rewritten before compiling	-	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/README.md?plain=1#L160	2026-12-10
+Face Attributes: the 8-bit file is used on the NPU, the float file answers wrongly	-	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/models/SOURCES.md?plain=1#L17	2026-12-26
+Google's landmark and blendshape files run as they are	-	https://github.com/SamuelAlexander/dragonwing-exploded-face/blob/91e0d7b173bd8d7c8ca0fd67d5890a4e0c08c894/models/SOURCES.md?plain=1#L22	2026-12-26
+Ready-made YOLOX download	v0.70.0	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/README.md?plain=1#L143	2026-12-24
+Zoo export command, YOLO26	qai-hub-models 0.59.0, installed in line 107	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L129	2026-12-26
+YOLO26 detection: the zoo quantizes to w8a16 only, no .tflite	-	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L407	2026-07-31
+Calibration images, DM-Count	33	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/aihub/README.md?plain=1#L16	2026-12-11
+Calibration images, depth models	24	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/scripts/aihub_quantize.py#L72	2026-12-10
+Calibration images, YOLO26n	26	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L366	2026-07-31
+Quantize job wants hub.QuantizeDtype	-	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L408	2026-12-10
+w8a16 to TFLite fails on uint16	-	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/yolo26_w8a16.log#L5	2026-12-10
+Same TFLite bytes for two devices	-	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L397	2026-12-10
+Input shapes and types in the layout table	-	read from the .tflite files with LiteRT 2.5.0 on a computer	2026-12-26
+w8a8 YOLO input came back channels-first	1x3x640x640	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L434	2026-07-31
+DM-Count 8-bit input: scale and zero point	0.00, -128	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/results/aihub/w8a8_qio_io.json#L13	2026-12-10
+Inputs and outputs are not quantized by default; TfLite and ONNX Runtime always include CPU fallback	-	https://workbench.aihub.qualcomm.com/docs/hub/api.html	read 2026-12-26
+ai-edge-litert Mac wheels: arm64 only	2.1.6 to 2.5.0	https://pypi.org/project/ai-edge-litert/#files	read 2026-12-26
+qai-hub-models 0.70.0 Python range	<3.14,>=3.10	https://pypi.org/project/qai-hub-models/	read 2026-12-26
+pip under an Intel Python walks back to an old qai-hub-models, then QAIRT 2.38 is refused	0.39.1	from my notes, no public log; the arm64 rule is public: https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L110	2026-07-22
+Newer qai-hub-models ignore the bracket name	0.70.0	https://github.com/SamuelAlexander/dragonwing-yolo26-cpu-to-npu/blob/5e5e97683da734af726fbf133030788f1d35206f/README.md?plain=1#L110	2026-12-26
+qai-hub-models install <model>	0.68.0	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L185	2026-12-10
+python -m export removed	0.64.0	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L133	2026-12-26
+qai-hub-models 0.59.0 pins ultralytics without the depth weights	8.4.45	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L173	2026-12-10
+Hidden export error	-	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L149	August 2026, not dated in the file
+QAIRT 2.38 message after a finished compile; fetch by job ID	-	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/README.md?plain=1#L153	2026-07-13
+PROVISIONING_DEVICE	-	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/README.md?plain=1#L490	2026-12-10
+Model file has not yet been uploaded: 12 tries, 10 s apart	12 x 10 s	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/scripts/aihub_compile.py#L117	2026-12-10
+Quantize job that sat still	almost 2 hours	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/README.md?plain=1#L201	2026-12-24
+Zoo models without release-assets.yaml	48 of 216	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/zoo_assets_check.log#L2	2026-12-10
+Errno 22: the loader asks to clone	-	https://github.com/SamuelAlexander/dragonwing-gaze-attention/blob/99ae6a15fc8f1fce0a908399e40b22bd52180dd7/README.md?plain=1#L155	August 2026, not dated in the file
+Loader	-	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/scripts/ghost/features.py#L19	2026-12-24
+Delegate options are parsed with stoi	exit status 134	https://github.com/SamuelAlexander/dragonwing-monocular-depth/blob/0c387ed4706008a8557a308d398989df17b465bc/results/delegate_stoi.log#L1	2026-12-10
+Option values log_level 1, htp_precision 1	-	https://github.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/blob/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/scripts/delegate_probe.py#L17	2026-12-26
+Whole network on the NPU, log line	317 out of 317	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/app/delegate.txt#L2	2026-12-24
+whole_graph check, single-output form, on the board	one block	measured, not published yet	2026-12-25
+whole_graph as printed: run on six files with LiteRT 2.5.0 and its CPU delegate on a computer	-	run on a computer while writing the chapter	2026-12-26
+Mask2Former TFLite: farm profile hit the time limit	-	measured, not published yet	2026-12-24
+Mask2Former compiled size	128 MB	measured, not published yet	2026-12-24
+SEA-RAFT as exported, TFLite and DLC, and matmul DLC: farm time limit	-	measured, not published yet	2026-12-25
+onnxruntime and onnxruntime-qnn versions	1.32.0, 2.9.0	measured, not published yet; see also https://pypi.org/project/onnxruntime-qnn/	2026-12-24
+Buffers left on the NPU after os._exit runs	206 objects, 10.9 GB	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L141	2026-12-10
+Buffers after the fix	15	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/results/board-run-2026-12-10.md?plain=1#L146	2026-12-10
+Traced TorchScript will be dropped	0.53.0	https://github.com/SamuelAlexander/dragonwing-crowd-density/blob/aa096f2dda4f1f69d5ee851dfcc82ca9aeec7b9e/README.md?plain=1#L156	2026-12-24
+Float head detector: 16-bit overflow suspected, not proven	-	https://github.com/SamuelAlexander/dragonwing-fare-gate/blob/a1779566c87ea5404fbcdf227331df6bd8995dc4/README.md?plain=1#L133	2026-12-26
+YOLO26s detect float 640x640: nodes in the .tflite file (placement on the NPU not logged)	398	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26m detect float 640x640: nodes in the .tflite file (placement on the NPU not logged)	432	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLOX-s heads float 640x640: nodes in the .tflite file (placement on the NPU not logged)	280	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26n pose float 640x640: nodes in the .tflite file (placement on the NPU not logged)	431	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+YOLO26n segment float 640x640: nodes in the .tflite file (placement on the NPU not logged)	446	counted in the file with LiteRT 2.5.0 on a computer, `len(Interpreter._get_ops_details())`	2026-12-26
+face_det_lite, IMSDK sample w8a8: nodes on the NPU, matched to the model by its node count	90 out of 90	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/setup/readme-walk.log#L21	2026-12-26
+facemap_3dmm, IMSDK sample w8a8: nodes on the NPU, matched to the model by its node count	41 out of 41	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/setup/readme-walk.log#L15	2026-12-26
+Face Attributes, IMSDK sample w8a8: nodes on the NPU, matched to the model by its node count	171 out of 171	https://github.com/SamuelAlexander/dragonwing-driver-monitoring/blob/bb1f935bf37dec6284f2afe31848d580581a0b63/results/setup/readme-walk.log#L14	2026-12-26
+YOLOX-s forklifts and people: AP50 for people, float weights on a computer	0.8007	https://github.com/SamuelAlexander/dragonwing-near-miss-twin/blob/809bff587f57b06a15ffed724060e18161e3e159/results/dev/ap_second_detector.json#L7	2026-12-24
+Mask2Former and both SEA-RAFT builds: board sessions open with session.disable_cpu_ep_fallback = 1	-	measured, not published yet	2026-12-25
+face_det_lite float: nodes on the NPU in an IMSDK pipeline, file not proven to be the timed one	86 out of 86	measured, not published yet	2026-12-25
+YOLOX w8a8 640x640 (trains): same box and score on NPU and CPU	9 and 9 scores over 0.3	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/npu_probe.txt#L3-L4	2026-12-24
+YOLOX float 640x640 (trains): scores over 0.3, CPU and NPU	9 and 339	https://github.com/SamuelAlexander/dragonwing-train-countdown/blob/3e951bc31cd67b64c705534c741d69ff08fabfa1/results/npu_probe.txt#L1-L2	2026-12-24
+DINOv2-S: QAIRT on the board	2.46	https://github.com/SamuelAlexander/dragonwing-tap-the-gap/blob/5c697c85dd7369b7cb84247667535043acffaed4/README.md?plain=1#L100	2026-12-25
+Run T: YOLOX w8a8, mode not set, mode 1, CPU 8 threads	5.56, 3.36, 34.7 ms	results/2026-12-27-board/time_model.raw.log#L510-L571	2026-12-27
+Run T: YOLO26n float, mode not set, mode 1, CPU 8 threads	11.4, 7.75, 35.0 ms	results/2026-12-27-board/time_model.raw.log#L137 ; results/2026-12-27-board/time_model.raw.log#L169 ; results/2026-12-27-board/time_model.raw.log#L610	2026-12-27
+Run T: YOLO26n w8a8, sigmoid before the join, mode not set, mode 1, CPU 8 threads	6.03, 3.70, 13.9 ms	results/2026-12-27-board/time_model.raw.log#L943 ; results/2026-12-27-board/time_model.raw.log#L974 ; results/2026-12-27-board/time_model.raw.log#L913	2026-12-27
+Run U: YOLOX float in the 2.1.0 container, mode not set, mode 1; load	16.3, 12.1 ms; 2.3 s	results/2026-12-27-board/container_time.raw.log#L119 ; results/2026-12-27-board/container_time.raw.log#L42-L43	2026-12-27
+whole_graph as printed, six detector files with three outputs	True	results/2026-12-27-board/look.raw.log#L421-L427	2026-12-27
+The printed raw compile, with the size and output names of YOLO26n	two w8a8 files	sources/checks/04/export_yolo26n.py	2026-12-27
+YOLOX w8a8 on the NPU against the float file on the CPU, 1,000 COCO pictures: boxes from 0.4 found with the same class	4,029 of 4,230 (95.2 %)	results/2026-12-27-coco/scores.log#L35	2026-12-27
+YOLOX, COCO mAP on the same pictures: float on the CPU, w8a8 on the NPU, difference and its 95% interval	37.6; 34.3; 3.26 (2.79 to 3.74)	results/2026-12-27-coco/scores.log#L46	2026-12-27
+YOLOX w8a8 on the NPU, BGR input instead of RGB, mAP and difference	38.3; 3.95 (3.21 to 5.10)	results/2026-12-27-coco/scores.log#L49	2026-12-27
+YOLO26n float on the NPU, the same pictures: mAP; boxes of the CPU found	42.4; 3,408 of 3,427 (99.4 %)	results/2026-12-27-coco/scores.log#L14 ; results/2026-12-27-coco/scores.log#L40	2026-12-27
+YOLOX w8a8: every mark of the test on 1,000 pictures	passed	results/2026-12-27-coco/scores.log#L59-L66	2026-12-27
+YOLOX w8a8, NPU against the same file on the CPU: boxes found; mAP on the CPU	4,030 of 4,181 (96.4 %); 34.4	results/2026-12-27-coco/scores.log#L36 ; results/2026-12-27-coco/scores.log#L5	2026-12-27
+YOLOX w8a8, QAIRT 2.50 against 2.46: boxes found	4,189 of 4,189	results/2026-12-27-coco/scores.log#L39	2026-12-27
+YOLOX, mAP on small objects: float on the CPU, w8a8 on the NPU	20.4; 15.9	results/2026-12-27-coco/scores.log#L4 ; results/2026-12-27-coco/scores.log#L6	2026-12-27
+YOLOX w8a8, mAP with the picture stretched, and with black padding	31.5; 34.3	results/2026-12-27-coco/scores.log#L10 ; results/2026-12-27-coco/scores.log#L9	2026-12-27
+YOLO26n w8a8 with the sigmoid first, on the NPU: mAP; boxes of the float file and of its own CPU run found	30.7; 82.6 %; 82.9 %	results/2026-12-27-coco/scores.log#L16 ; results/2026-12-27-coco/scores.log#L42-L43	2026-12-27
+YOLOX float on the CPU, 8 threads, clock not pinned, ms	122	results/2026-12-27-coco/runs.log#L20	2026-12-27
+Qualcomm's published mAP for this release, TFLite on a Galaxy S25, 300 samples: float, w8a8	38.3; 35.9	https://github.com/quic/ai-hub-models/blob/v0.70.0/src/qai_hub_models/models/yolox/numerics.yaml	read 2026-12-27
+YOLOX reads its pictures with OpenCV (BGR); Qualcomm's build passes the channels on	-	https://github.com/Megvii-BaseDetection/YOLOX/blob/6ddff4824372906469a7fae2dc3206c7aa4bbaee/yolox/data/datasets/coco.py#L148 ; https://github.com/quic/ai-hub-models/blob/v0.70.0/src/qai_hub_models/models/yolox/model.py#L202	read 2026-12-27

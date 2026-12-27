@@ -1,0 +1,25 @@
+container qimsdk-python 2.1.0, QAIRT v2.50.0.260828221209
+$ python3 detect.py m/yolox_w8a8.tflite htp t/gray.npy out/yolox_w8a8_htp250.npz
+m/yolox_w8a8.tflite htp t/gray.npy : 1000 pictures, 189833 candidates over 0.01, input uint8, 4.02 ms a picture in invoke (CPU clock not pinned, not a benchmark), 5 s in all
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 detect.py m/yolox_float.tflite htp t/gray.npy out/yolox_float_htp250.npz
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ <E> Failed to set RPC polling time. error code 512
+
+ <E> Failed to set rpc polling time 13006
+ <E> Failed to set RPC polling time
+ <E> Failed to set rpc polling latency 13006
+ <E> Failed to set powerConfig with error 0x32ce
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+m/yolox_float.tflite htp t/gray.npy : 1000 pictures, 184602 candidates over 0.01, input float32, 11.42 ms a picture in invoke (CPU clock not pinned, not a benchmark), 19 s in all
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0

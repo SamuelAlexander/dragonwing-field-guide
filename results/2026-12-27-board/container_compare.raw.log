@@ -1,0 +1,43 @@
+$ python3 compare.py yolox_float.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy in/f32/highway364.npy in/f32/highway372.npy in/f32/highway380.npy in/f32/highway388.npy in/f32/highway396.npy in/f32/highway404.npy in/f32/highway412.npy in/f32/highway420.npy in/f32/highway428.npy in/f32/highway436.npy in/f32/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+pass  boxes  CPU -151.715 to 804.491  NPU -151.000 to 803.500  off by over 5%: 0.00%  correlation 0.99999  worst input in/f32/highway444.npy
+pass  scores  CPU 0.000 to 0.942  NPU 0.000 to 0.948  off by over 5%: 0.00%  correlation 0.99979  worst input in/f32/bus.npy
+pass  class_idx  0 of 287 class numbers differ, where the score is over 0.4
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 compare.py yolox_w8a8.tflite in/u8/bus.npy in/u8/highway300.npy in/u8/highway308.npy in/u8/highway316.npy in/u8/highway324.npy in/u8/highway332.npy in/u8/highway340.npy in/u8/highway348.npy in/u8/highway356.npy in/u8/highway364.npy in/u8/highway372.npy in/u8/highway380.npy in/u8/highway388.npy in/u8/highway396.npy in/u8/highway404.npy in/u8/highway412.npy in/u8/highway420.npy in/u8/highway428.npy in/u8/highway436.npy in/u8/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+pass  boxes  CPU -145.717 to 799.235  NPU -141.301 to 790.404  off by over 5%: 0.13%  correlation 0.99951  worst input in/u8/highway444.npy
+FAIL  scores  CPU 0.000 to 0.934  NPU 0.000 to 0.942  off by over 5%: 0.11%  correlation 0.99245  worst input in/u8/highway332.npy
+pass  class_idx  2 of 278 class numbers differ, where the score is over 0.4
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+1 of 3 outputs failed
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1
+$ python3 compare.py yolo26n_float.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy in/f32/highway364.npy in/f32/highway372.npy in/f32/highway380.npy in/f32/highway388.npy in/f32/highway396.npy in/f32/highway404.npy in/f32/highway412.npy in/f32/highway420.npy in/f32/highway428.npy in/f32/highway436.npy in/f32/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+pass  boxes  CPU -21.403 to 837.959  NPU -22.031 to 839.000  off by over 5%: 0.00%  correlation 0.99999  worst input in/f32/highway444.npy
+pass  scores  CPU 0.000 to 0.896  NPU 0.000 to 0.892  off by over 5%: 0.01%  correlation 0.99927  worst input in/f32/bus.npy
+pass  class_idx  0 of 305 class numbers differ, where the score is over 0.4
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 compare.py heads_float.tflite in/heads/bus.npy in/heads/highway300.npy in/heads/highway348.npy in/heads/highway396.npy in/heads/highway444.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+pass  output_0  CPU -1.903 to 3.731  NPU -1.883 to 3.727  off by over 5%: 0.03%  correlation 0.99963  worst input in/heads/highway444.npy
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 0
+$ python3 compare.py face_attrib_net.tflite in/faces/portrait-10001467.npy in/faces/portrait-20193054.npy in/faces/portrait-3827677.npy in/faces/portrait-6248029.npy in/faces/portrait-6471976.npy
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+FAIL  probability  CPU 0.000 to 1.000  NPU 0.000 to 0.999  off by over 5%: 56.00%  correlation 0.08708  worst input in/faces/portrait-20193054.npy
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:38:dummy call to rpcmem_init, rpcmem APIs will be used from libxdsprpc
+ # LIBNATIVE: No alternate configuration present in libnative_tls.conf or from LIBNATIVE_CONFIG environment variable - using default thread-local behavior.
+1 of 1 outputs failed
+/local/mnt/workspace/mlg_user_admin/QAIRT/SRC/SNPE_SRC/avante-tools/prebuilt/dsp/hexagon-sdk-5.5.5/ipc/fastrpc/rpcmem/src/rpcmem_android.c:42:dummy call to rpcmem_deinit, rpcmem APIs will be used from libxdsprpc
+exit 1

@@ -1,0 +1,13 @@
+# ranges.py, run on 26 Dec 2026 on a Mac's CPU, the same environment. No NPU involved. face-closeup and desk-worker: test-data of dragonwing-gaze-attention
+# largest yolox.tflite sha256 82137e5cbe58de0a pictures ['bus.jpg', 'car-highway.mp4@100', 'desk-worker.mp4@60']
+  301 operations, 3 pictures: largest value 836.1 (ADD [1, 8400, 2]), 0 of 299 tensors over 65504, 0 not finite
+# largest heads_float.tflite sha256 a261bc8a830b3dca pictures ['bus.jpg', 'car-highway.mp4@100', 'desk-worker.mp4@60']
+  280 operations, 3 pictures: largest value 255.0 (STRIDED_SLICE [1, 320, 320, 3]), 0 of 280 tensors over 65504, 0 not finite
+# largest face_attrib_net.tflite sha256 21565d55313ba3ce pictures ['face-closeup.mp4@30', 'face-closeup.mp4@90', 'face-closeup.mp4@150']
+  160 operations, 3 pictures: largest value 10.2 (CONV_2D [1, 128, 128, 64]), 0 of 161 tensors over 65504, 0 not finite
+# largest yolov11n_det_qcs9075.tflite sha256 0ab56f608d17df86 pictures ['bus.jpg', 'car-highway.mp4@100', 'desk-worker.mp4@60']
+  361 operations, 3 pictures: largest value 670.7 (ADD [1, 8400]), 0 of 359 tensors over 65504, 0 not finite
+# largest yolo26n_det_qcs9075.tflite sha256 e6a51a4964098d92 pictures ['bus.jpg', 'car-highway.mp4@100', 'desk-worker.mp4@60']
+  398 operations, 3 pictures: largest value 815.2 (ADD [1, 8400, 2]), 0 of 396 tensors over 65504, 0 not finite
+# largest facemap_3dmm.tflite sha256 478e2a402c1b9b0c pictures ['face-closeup.mp4@30', 'face-closeup.mp4@90', 'face-closeup.mp4@150']
+  38 operations, 3 pictures: largest value 49.9 (CONV_2D [1, 32, 32, 32]), 0 of 38 tensors over 65504, 0 not finite

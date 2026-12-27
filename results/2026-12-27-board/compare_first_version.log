@@ -1,0 +1,346 @@
+# The first board run, with the version of compare.py that judged every picture alone and compared all class numbers (commit 35794c7 has it).
+# Only the result lines, long commands cut. The delegate's preparation log is left out.
+$ python3 compare.py bytes.tflite in/ramp.npy
+FAIL  in/ramp.npy output_0  CPU 0.000 to 255.000  NPU 0.000 to 1.000  off by over 5%: 94.53%  correlation 0.10804
+1 of 1 outputs failed
+exit 1
+$ python3 compare.py picture_cast.tflite in/ramp.npy
+FAIL  in/ramp.npy output_0  CPU 0.058 to 1.566  NPU 0.000 to 0.008  off by over 5%: 99.99%  correlation 0.27138
+1 of 1 outputs failed
+exit 1
+$ python3 compare.py picture_io.tflite in/ramp.npy
+pass  in/ramp.npy output_0  CPU 0.058 to 1.566  NPU 0.058 to 1.566  off by over 5%: 0.00%  correlation 0.99999
+exit 0
+$ python3 compare.py class_cast.tflite in/scores.npy
+FAIL  in/scores.npy output_0  CPU 1.000 to 79.000  NPU 1.000 to 1.000  off by over 5%: 93.75%  correlation 0.00000
+1 of 1 outputs failed
+exit 1
+$ python3 compare.py class_int.tflite in/scores.npy
+pass  in/scores.npy output_0  CPU 1.000 to 79.000  NPU 1.000 to 79.000  off by over 5%: 0.00%  correlation 1.00000
+exit 0
+$ python3 compare.py class_bytes.tflite in/scores.npy
+pass  in/scores.npy output_0  CPU 1.000 to 79.000  NPU 1.000 to 79.000  off by over 5%: 0.00%  correlation 1.00000
+exit 0
+
+$ python3 compare.py yolox_w8a8.tflite in/u8/bus.npy in/u8/highway300.npy in/u8/highway308.npy in/u8/highway316.npy in/u8/highway324.npy in/u8/highway332.npy in/u8/highway340.npy in/u8/highway348.npy in/u8/highway356.npy in/u8/hig
+pass  in/u8/bus.npy boxes  CPU -114.807 to 710.922  NPU -97.145 to 706.506  off by over 5%: 0.06%  correlation 0.99973
+FAIL  in/u8/bus.npy scores  CPU 0.000 to 0.934  NPU 0.000 to 0.942  off by over 5%: 0.15%  correlation 0.99677
+FAIL  in/u8/bus.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 7.12%  correlation 0.88407
+pass  in/u8/highway300.npy boxes  CPU -48.572 to 702.090  NPU -52.988 to 688.843  off by over 5%: 0.24%  correlation 0.99945
+FAIL  in/u8/highway300.npy scores  CPU 0.000 to 0.633  NPU 0.000 to 0.606  off by over 5%: 0.17%  correlation 0.99306
+FAIL  in/u8/highway300.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 8.46%  correlation 0.77866
+pass  in/u8/highway308.npy boxes  CPU -44.157 to 781.572  NPU -39.741 to 772.741  off by over 5%: 0.18%  correlation 0.99954
+FAIL  in/u8/highway308.npy scores  CPU 0.000 to 0.755  NPU 0.000 to 0.805  off by over 5%: 0.19%  correlation 0.99688
+FAIL  in/u8/highway308.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 77.000  off by over 5%: 7.80%  correlation 0.80612
+pass  in/u8/highway316.npy boxes  CPU -52.988 to 675.596  NPU -48.572 to 688.843  off by over 5%: 0.10%  correlation 0.99965
+FAIL  in/u8/highway316.npy scores  CPU 0.000 to 0.904  NPU 0.000 to 0.904  off by over 5%: 0.12%  correlation 0.99464
+FAIL  in/u8/highway316.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 79.000  off by over 5%: 8.40%  correlation 0.80415
+pass  in/u8/highway324.npy boxes  CPU -123.639 to 768.325  NPU -114.807 to 737.416  off by over 5%: 0.04%  correlation 0.99969
+FAIL  in/u8/highway324.npy scores  CPU 0.000 to 0.862  NPU 0.000 to 0.877  off by over 5%: 0.19%  correlation 0.99115
+FAIL  in/u8/highway324.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 6.11%  correlation 0.86418
+pass  in/u8/highway332.npy boxes  CPU -30.910 to 680.012  NPU -30.910 to 680.012  off by over 5%: 0.11%  correlation 0.99967
+FAIL  in/u8/highway332.npy scores  CPU 0.000 to 0.789  NPU 0.000 to 0.797  off by over 5%: 0.32%  correlation 0.99095
+FAIL  in/u8/highway332.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 7.23%  correlation 0.85849
+pass  in/u8/highway340.npy boxes  CPU -22.078 to 688.843  NPU -30.910 to 697.675  off by over 5%: 0.26%  correlation 0.99951
+FAIL  in/u8/highway340.npy scores  CPU 0.000 to 0.568  NPU 0.000 to 0.595  off by over 5%: 0.39%  correlation 0.97445
+FAIL  in/u8/highway340.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 5.42%  correlation 0.83837
+pass  in/u8/highway348.npy boxes  CPU -44.157 to 706.506  NPU -48.572 to 719.753  off by over 5%: 0.22%  correlation 0.99952
+FAIL  in/u8/highway348.npy scores  CPU 0.000 to 0.747  NPU 0.000 to 0.747  off by over 5%: 0.26%  correlation 0.98721
+FAIL  in/u8/highway348.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 75.000  off by over 5%: 6.74%  correlation 0.83822
+pass  in/u8/highway356.npy boxes  CPU -44.157 to 693.259  NPU -44.157 to 680.012  off by over 5%: 0.27%  correlation 0.99948
+FAIL  in/u8/highway356.npy scores  CPU 0.000 to 0.724  NPU 0.000 to 0.740  off by over 5%: 0.32%  correlation 0.98807
+FAIL  in/u8/highway356.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 79.000  off by over 5%: 6.64%  correlation 0.82892
+pass  in/u8/highway364.npy boxes  CPU -30.910 to 688.843  NPU -35.325 to 688.843  off by over 5%: 0.16%  correlation 0.99961
+FAIL  in/u8/highway364.npy scores  CPU 0.000 to 0.774  NPU 0.000 to 0.759  off by over 5%: 0.06%  correlation 0.99860
+FAIL  in/u8/highway364.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 6.50%  correlation 0.86667
+pass  in/u8/highway372.npy boxes  CPU -83.898 to 662.349  NPU -70.651 to 671.181  off by over 5%: 0.24%  correlation 0.99953
+FAIL  in/u8/highway372.npy scores  CPU 0.000 to 0.858  NPU 0.000 to 0.850  off by over 5%: 0.19%  correlation 0.99313
+FAIL  in/u8/highway372.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 74.000  off by over 5%: 6.05%  correlation 0.86364
+pass  in/u8/highway380.npy boxes  CPU -128.054 to 768.325  NPU -132.470 to 746.247  off by over 5%: 0.10%  correlation 0.99956
+FAIL  in/u8/highway380.npy scores  CPU 0.000 to 0.877  NPU 0.000 to 0.862  off by over 5%: 0.24%  correlation 0.98767
+FAIL  in/u8/highway380.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 77.000  off by over 5%: 7.24%  correlation 0.84627
+pass  in/u8/highway388.npy boxes  CPU -145.717 to 799.235  NPU -119.223 to 790.404  off by over 5%: 0.07%  correlation 0.99957
+FAIL  in/u8/highway388.npy scores  CPU 0.000 to 0.839  NPU 0.000 to 0.843  off by over 5%: 0.05%  correlation 0.99819
+FAIL  in/u8/highway388.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 75.000  off by over 5%: 6.65%  correlation 0.85169
+pass  in/u8/highway396.npy boxes  CPU -61.819 to 680.012  NPU -61.819 to 697.675  off by over 5%: 0.27%  correlation 0.99949
+FAIL  in/u8/highway396.npy scores  CPU 0.000 to 0.827  NPU 0.000 to 0.827  off by over 5%: 0.04%  correlation 0.99706
+FAIL  in/u8/highway396.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 76.000  off by over 5%: 6.42%  correlation 0.83980
+pass  in/u8/highway404.npy boxes  CPU -22.078 to 688.843  NPU -26.494 to 688.843  off by over 5%: 0.24%  correlation 0.99946
+FAIL  in/u8/highway404.npy scores  CPU 0.000 to 0.419  NPU 0.000 to 0.442  off by over 5%: 0.19%  correlation 0.99485
+FAIL  in/u8/highway404.npy class_idx  CPU 0.000 to 76.000  NPU 0.000 to 79.000  off by over 5%: 6.00%  correlation 0.84837
+pass  in/u8/highway412.npy boxes  CPU -141.301 to 728.584  NPU -92.729 to 724.169  off by over 5%: 0.49%  correlation 0.99917
+FAIL  in/u8/highway412.npy scores  CPU 0.000 to 0.419  NPU 0.000 to 0.393  off by over 5%: 0.13%  correlation 0.99032
+FAIL  in/u8/highway412.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 6.52%  correlation 0.77203
+pass  in/u8/highway420.npy boxes  CPU -145.717 to 737.416  NPU -141.301 to 741.831  off by over 5%: 0.11%  correlation 0.99952
+FAIL  in/u8/highway420.npy scores  CPU 0.000 to 0.797  NPU 0.000 to 0.793  off by over 5%: 0.14%  correlation 0.99088
+FAIL  in/u8/highway420.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 7.21%  correlation 0.79452
+pass  in/u8/highway428.npy boxes  CPU -114.807 to 728.584  NPU -110.392 to 733.000  off by over 5%: 0.31%  correlation 0.99938
+FAIL  in/u8/highway428.npy scores  CPU 0.000 to 0.904  NPU 0.000 to 0.896  off by over 5%: 0.04%  correlation 0.99858
+FAIL  in/u8/highway428.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 75.000  off by over 5%: 5.96%  correlation 0.83193
+pass  in/u8/highway436.npy boxes  CPU -61.819 to 733.000  NPU -88.313 to 737.416  off by over 5%: 0.14%  correlation 0.99949
+FAIL  in/u8/highway436.npy scores  CPU 0.000 to 0.686  NPU 0.000 to 0.698  off by over 5%: 0.12%  correlation 0.98737
+FAIL  in/u8/highway436.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 6.80%  correlation 0.85665
+pass  in/u8/highway444.npy boxes  CPU -105.976 to 728.584  NPU -114.807 to 728.584  off by over 5%: 0.31%  correlation 0.99919
+FAIL  in/u8/highway444.npy scores  CPU 0.000 to 0.011  NPU 0.000 to 0.011  off by over 5%: 0.12%  correlation 0.91820
+FAIL  in/u8/highway444.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 78.000  off by over 5%: 8.39%  correlation 0.73568
+40 of 60 outputs failed
+exit 1
+$ python3 compare.py yolox_float.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.npy
+FAIL  in/f32/bus.npy boxes  CPU -101.889 to 697.712  NPU -258.000 to 904.500  off by over 5%: 22.18%  correlation 0.96868
+FAIL  in/f32/bus.npy scores  CPU 0.000 to 0.942  NPU 0.000 to 1.000  off by over 5%: 10.62%  correlation 0.01672
+FAIL  in/f32/bus.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 76.000  off by over 5%: 58.18%  correlation 0.08692
+FAIL  in/f32/highway300.npy boxes  CPU -53.592 to 695.772  NPU -214.000 to 1008.000  off by over 5%: 26.94%  correlation 0.96201
+FAIL  in/f32/highway300.npy scores  CPU 0.000 to 0.612  NPU 0.000 to 1.000  off by over 5%: 11.38%  correlation 0.01331
+FAIL  in/f32/highway300.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 52.35%  correlation 0.06002
+FAIL  in/f32/highway308.npy boxes  CPU -31.046 to 693.303  NPU -199.875 to 927.000  off by over 5%: 27.93%  correlation 0.96562
+FAIL  in/f32/highway308.npy scores  CPU 0.000 to 0.807  NPU 0.000 to 1.000  off by over 5%: 9.77%  correlation 0.07157
+FAIL  in/f32/highway308.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 49.49%  correlation 0.06460
+FAIL  in/f32/highway316.npy boxes  CPU -60.094 to 684.095  NPU -251.000 to 915.500  off by over 5%: 27.90%  correlation 0.96486
+FAIL  in/f32/highway316.npy scores  CPU 0.000 to 0.904  NPU 0.000 to 1.000  off by over 5%: 10.55%  correlation 0.02859
+FAIL  in/f32/highway316.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 54.25%  correlation 0.02395
+FAIL  in/f32/highway324.npy boxes  CPU -133.369 to 737.178  NPU -242.625 to 847.000  off by over 5%: 22.98%  correlation 0.96415
+FAIL  in/f32/highway324.npy scores  CPU 0.000 to 0.855  NPU 0.000 to 1.000  off by over 5%: 11.20%  correlation -0.00595
+FAIL  in/f32/highway324.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 75.000  off by over 5%: 55.68%  correlation 0.01418
+FAIL  in/f32/highway332.npy boxes  CPU -27.941 to 681.209  NPU -297.750 to 827.500  off by over 5%: 30.20%  correlation 0.96314
+FAIL  in/f32/highway332.npy scores  CPU 0.000 to 0.891  NPU 0.000 to 1.000  off by over 5%: 10.94%  correlation -0.00876
+FAIL  in/f32/highway332.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 58.77%  correlation -0.02614
+FAIL  in/f32/highway340.npy boxes  CPU -20.866 to 687.705  NPU -265.500 to 828.000  off by over 5%: 29.65%  correlation 0.96061
+FAIL  in/f32/highway340.npy scores  CPU 0.000 to 0.649  NPU 0.000 to 1.000  off by over 5%: 11.95%  correlation 0.00740
+FAIL  in/f32/highway340.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 53.37%  correlation -0.01317
+FAIL  in/f32/highway348.npy boxes  CPU -33.170 to 699.777  NPU -130.750 to 759.500  off by over 5%: 26.73%  correlation 0.96533
+FAIL  in/f32/highway348.npy scores  CPU 0.000 to 0.814  NPU 0.000 to 1.000  off by over 5%: 10.74%  correlation 0.01184
+FAIL  in/f32/highway348.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 75.000  off by over 5%: 49.76%  correlation 0.09291
+FAIL  in/f32/highway356.npy boxes  CPU -52.340 to 733.954  NPU -223.375 to 865.500  off by over 5%: 23.36%  correlation 0.96763
+FAIL  in/f32/highway356.npy scores  CPU 0.000 to 0.772  NPU 0.000 to 1.000  off by over 5%: 11.60%  correlation 0.05011
+FAIL  in/f32/highway356.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 76.000  off by over 5%: 54.82%  correlation 0.00996
+FAIL  in/f32/highway364.npy boxes  CPU -39.518 to 683.415  NPU -160.000 to 900.500  off by over 5%: 27.51%  correlation 0.96614
+FAIL  in/f32/highway364.npy scores  CPU 0.000 to 0.827  NPU 0.000 to 1.000  off by over 5%: 9.99%  correlation -0.00649
+FAIL  in/f32/highway364.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 79.000  off by over 5%: 49.96%  correlation 0.07284
+FAIL  in/f32/highway372.npy boxes  CPU -73.187 to 680.566  NPU -218.250 to 889.500  off by over 5%: 28.39%  correlation 0.95968
+FAIL  in/f32/highway372.npy scores  CPU 0.000 to 0.858  NPU 0.000 to 1.000  off by over 5%: 11.64%  correlation -0.00789
+FAIL  in/f32/highway372.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 79.000  off by over 5%: 52.98%  correlation 0.01317
+FAIL  in/f32/highway380.npy boxes  CPU -151.715 to 758.867  NPU -250.875 to 879.000  off by over 5%: 19.52%  correlation 0.96432
+FAIL  in/f32/highway380.npy scores  CPU 0.000 to 0.896  NPU 0.000 to 1.000  off by over 5%: 10.94%  correlation 0.07991
+FAIL  in/f32/highway380.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 79.000  off by over 5%: 57.44%  correlation 0.00181
+FAIL  in/f32/highway388.npy boxes  CPU -119.971 to 804.491  NPU -222.125 to 844.500  off by over 5%: 20.36%  correlation 0.96202
+FAIL  in/f32/highway388.npy scores  CPU 0.000 to 0.829  NPU 0.000 to 1.000  off by over 5%: 9.35%  correlation -0.00511
+FAIL  in/f32/highway388.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 77.000  off by over 5%: 56.06%  correlation 0.00227
+FAIL  in/f32/highway396.npy boxes  CPU -73.847 to 700.922  NPU -238.125 to 855.500  off by over 5%: 25.05%  correlation 0.96388
+FAIL  in/f32/highway396.npy scores  CPU 0.000 to 0.810  NPU 0.000 to 1.000  off by over 5%: 8.36%  correlation -0.00172
+FAIL  in/f32/highway396.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 77.000  off by over 5%: 54.93%  correlation -0.01267
+FAIL  in/f32/highway404.npy boxes  CPU -44.534 to 697.027  NPU -165.625 to 891.000  off by over 5%: 27.13%  correlation 0.95836
+FAIL  in/f32/highway404.npy scores  CPU 0.000 to 0.451  NPU 0.000 to 1.000  off by over 5%: 11.76%  correlation 0.00570
+FAIL  in/f32/highway404.npy class_idx  CPU 0.000 to 76.000  NPU 0.000 to 75.000  off by over 5%: 60.14%  correlation -0.03496
+FAIL  in/f32/highway412.npy boxes  CPU -135.127 to 720.611  NPU -139.750 to 891.500  off by over 5%: 22.47%  correlation 0.96147
+FAIL  in/f32/highway412.npy scores  CPU 0.000 to 0.535  NPU 0.000 to 1.000  off by over 5%: 13.51%  correlation -0.00171
+FAIL  in/f32/highway412.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 57.71%  correlation 0.04156
+FAIL  in/f32/highway420.npy boxes  CPU -129.364 to 776.361  NPU -153.875 to 849.500  off by over 5%: 20.93%  correlation 0.96356
+FAIL  in/f32/highway420.npy scores  CPU 0.000 to 0.852  NPU 0.000 to 1.000  off by over 5%: 11.37%  correlation 0.02418
+FAIL  in/f32/highway420.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 79.000  off by over 5%: 56.64%  correlation 0.03200
+FAIL  in/f32/highway428.npy boxes  CPU -90.445 to 744.104  NPU -248.000 to 842.000  off by over 5%: 22.11%  correlation 0.96312
+FAIL  in/f32/highway428.npy scores  CPU 0.000 to 0.907  NPU 0.000 to 1.000  off by over 5%: 10.87%  correlation -0.00538
+FAIL  in/f32/highway428.npy class_idx  CPU 0.000 to 75.000  NPU 0.000 to 75.000  off by over 5%: 54.26%  correlation 0.01833
+FAIL  in/f32/highway436.npy boxes  CPU -74.913 to 739.974  NPU -232.250 to 847.000  off by over 5%: 25.07%  correlation 0.96108
+FAIL  in/f32/highway436.npy scores  CPU 0.000 to 0.709  NPU 0.000 to 1.000  off by over 5%: 8.70%  correlation 0.02936
+FAIL  in/f32/highway436.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 75.000  off by over 5%: 50.86%  correlation -0.00607
+FAIL  in/f32/highway444.npy boxes  CPU -92.097 to 729.083  NPU -210.500 to 854.000  off by over 5%: 23.44%  correlation 0.96447
+FAIL  in/f32/highway444.npy scores  CPU 0.000 to 0.013  NPU 0.000 to 1.000  off by over 5%: 23.57%  correlation -0.00974
+FAIL  in/f32/highway444.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 77.000  off by over 5%: 50.14%  correlation 0.00814
+60 of 60 outputs failed
+exit 1
+$ python3 compare.py yolo26n_float.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway356.n
+pass  in/f32/bus.npy boxes  CPU -17.827 to 834.019  NPU -17.656 to 834.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/bus.npy scores  CPU 0.000 to 0.896  NPU 0.000 to 0.892  off by over 5%: 0.02%  correlation 0.99980
+FAIL  in/f32/bus.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 58.000  off by over 5%: 58.26%  correlation 0.10646
+pass  in/f32/highway300.npy boxes  CPU -17.602 to 804.359  NPU -17.313 to 804.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway300.npy scores  CPU 0.000 to 0.422  NPU 0.000 to 0.431  off by over 5%: 0.00%  correlation 0.99949
+FAIL  in/f32/highway300.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 17.56%  correlation -0.00708
+pass  in/f32/highway308.npy boxes  CPU -19.005 to 805.233  NPU -18.750 to 805.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway308.npy scores  CPU 0.000 to 0.660  NPU 0.000 to 0.659  off by over 5%: 0.00%  correlation 0.99981
+FAIL  in/f32/highway308.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 25.11%  correlation -0.01282
+pass  in/f32/highway316.npy boxes  CPU -17.643 to 805.329  NPU -17.250 to 805.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway316.npy scores  CPU 0.000 to 0.762  NPU 0.000 to 0.757  off by over 5%: 0.00%  correlation 0.99985
+FAIL  in/f32/highway316.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 9.000  off by over 5%: 33.93%  correlation -0.02341
+pass  in/f32/highway324.npy boxes  CPU -20.032 to 837.959  NPU -19.844 to 839.000  off by over 5%: 0.00%  correlation 0.99999
+FAIL  in/f32/highway324.npy scores  CPU 0.000 to 0.737  NPU 0.000 to 0.719  off by over 5%: 0.02%  correlation 0.99900
+FAIL  in/f32/highway324.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 7.000  off by over 5%: 24.83%  correlation -0.01884
+pass  in/f32/highway332.npy boxes  CPU -15.079 to 806.092  NPU -14.875 to 806.000  off by over 5%: 0.00%  correlation 0.99999
+FAIL  in/f32/highway332.npy scores  CPU 0.000 to 0.849  NPU 0.000 to 0.850  off by over 5%: 0.04%  correlation 0.99852
+FAIL  in/f32/highway332.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 9.000  off by over 5%: 17.69%  correlation -0.00751
+pass  in/f32/highway340.npy boxes  CPU -15.143 to 804.725  NPU -14.906 to 805.000  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway340.npy scores  CPU 0.000 to 0.785  NPU 0.000 to 0.782  off by over 5%: 0.01%  correlation 0.99943
+FAIL  in/f32/highway340.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 72.000  off by over 5%: 27.73%  correlation 0.09549
+pass  in/f32/highway348.npy boxes  CPU -18.881 to 804.693  NPU -18.688 to 805.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway348.npy scores  CPU 0.000 to 0.822  NPU 0.000 to 0.815  off by over 5%: 0.00%  correlation 0.99988
+FAIL  in/f32/highway348.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 31.44%  correlation -0.03493
+pass  in/f32/highway356.npy boxes  CPU -19.371 to 804.980  NPU -19.125 to 805.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway356.npy scores  CPU 0.000 to 0.752  NPU 0.000 to 0.754  off by over 5%: 0.00%  correlation 0.99979
+FAIL  in/f32/highway356.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 28.54%  correlation -0.01721
+pass  in/f32/highway364.npy boxes  CPU -19.853 to 810.509  NPU -19.594 to 809.000  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway364.npy scores  CPU 0.000 to 0.802  NPU 0.000 to 0.803  off by over 5%: 0.00%  correlation 0.99995
+FAIL  in/f32/highway364.npy class_idx  CPU 0.000 to 76.000  NPU 0.000 to 7.000  off by over 5%: 32.74%  correlation -0.02653
+pass  in/f32/highway372.npy boxes  CPU -16.252 to 803.960  NPU -15.875 to 804.000  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway372.npy scores  CPU 0.000 to 0.592  NPU 0.000 to 0.592  off by over 5%: 0.00%  correlation 0.99980
+FAIL  in/f32/highway372.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 28.000  off by over 5%: 33.35%  correlation 0.00600
+pass  in/f32/highway380.npy boxes  CPU -19.678 to 805.011  NPU -19.531 to 805.000  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway380.npy scores  CPU 0.000 to 0.694  NPU 0.000 to 0.679  off by over 5%: 0.00%  correlation 0.99978
+FAIL  in/f32/highway380.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 7.000  off by over 5%: 30.07%  correlation -0.01412
+pass  in/f32/highway388.npy boxes  CPU -18.697 to 805.081  NPU -18.406 to 805.500  off by over 5%: 0.00%  correlation 0.99998
+FAIL  in/f32/highway388.npy scores  CPU 0.000 to 0.473  NPU 0.000 to 0.465  off by over 5%: 0.06%  correlation 0.98531
+FAIL  in/f32/highway388.npy class_idx  CPU 0.000 to 77.000  NPU 0.000 to 32.000  off by over 5%: 21.27%  correlation 0.01368
+pass  in/f32/highway396.npy boxes  CPU -21.403 to 804.771  NPU -22.000 to 805.000  off by over 5%: 0.00%  correlation 0.99998
+pass  in/f32/highway396.npy scores  CPU 0.000 to 0.705  NPU 0.000 to 0.688  off by over 5%: 0.02%  correlation 0.99959
+FAIL  in/f32/highway396.npy class_idx  CPU 0.000 to 76.000  NPU 0.000 to 25.000  off by over 5%: 20.80%  correlation 0.00511
+pass  in/f32/highway404.npy boxes  CPU -20.186 to 806.242  NPU -20.500 to 807.000  off by over 5%: 0.00%  correlation 0.99999
+FAIL  in/f32/highway404.npy scores  CPU 0.000 to 0.428  NPU 0.000 to 0.430  off by over 5%: 0.06%  correlation 0.99882
+FAIL  in/f32/highway404.npy class_idx  CPU 0.000 to 76.000  NPU 0.000 to 76.000  off by over 5%: 33.81%  correlation 0.04484
+pass  in/f32/highway412.npy boxes  CPU -17.834 to 804.073  NPU -17.656 to 804.500  off by over 5%: 0.00%  correlation 0.99999
+FAIL  in/f32/highway412.npy scores  CPU 0.000 to 0.324  NPU 0.000 to 0.340  off by over 5%: 0.01%  correlation 0.99846
+FAIL  in/f32/highway412.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 37.000  off by over 5%: 20.92%  correlation 0.10516
+pass  in/f32/highway420.npy boxes  CPU -19.313 to 804.193  NPU -19.156 to 804.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway420.npy scores  CPU 0.000 to 0.632  NPU 0.000 to 0.639  off by over 5%: 0.00%  correlation 0.99990
+FAIL  in/f32/highway420.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 37.000  off by over 5%: 30.88%  correlation 0.02169
+pass  in/f32/highway428.npy boxes  CPU -19.624 to 805.766  NPU -19.219 to 806.500  off by over 5%: 0.00%  correlation 0.99999
+pass  in/f32/highway428.npy scores  CPU 0.000 to 0.760  NPU 0.000 to 0.761  off by over 5%: 0.00%  correlation 0.99984
+FAIL  in/f32/highway428.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 31.000  off by over 5%: 31.73%  correlation 0.02472
+pass  in/f32/highway436.npy boxes  CPU -14.899 to 804.336  NPU -14.750 to 805.000  off by over 5%: 0.01%  correlation 0.99998
+pass  in/f32/highway436.npy scores  CPU 0.000 to 0.711  NPU 0.000 to 0.719  off by over 5%: 0.00%  correlation 0.99978
+FAIL  in/f32/highway436.npy class_idx  CPU 0.000 to 74.000  NPU 0.000 to 37.000  off by over 5%: 14.18%  correlation 0.04988
+pass  in/f32/highway444.npy boxes  CPU -14.575 to 804.679  NPU -14.398 to 805.000  off by over 5%: 0.01%  correlation 0.99998
+FAIL  in/f32/highway444.npy scores  CPU 0.000 to 0.144  NPU 0.000 to 0.178  off by over 5%: 0.14%  correlation 0.97752
+FAIL  in/f32/highway444.npy class_idx  CPU 0.000 to 79.000  NPU 0.000 to 37.000  off by over 5%: 17.32%  correlation 0.06234
+26 of 60 outputs failed
+exit 1
+
+$ python3 compare.py yolo26n_old_w8a8.tflite in/bus_nchw/bus.npy
+FAIL  in/bus_nchw/bus.npy output_0  CPU -19.866 to 811.198  NPU -13.244 to 821.131  off by over 5%: 2.24%  correlation 0.99469
+FAIL  in/bus_nchw/bus.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.24%  correlation 0.96321
+FAIL  in/bus_nchw/bus.npy output_2  CPU 0.000 to 73.000  NPU 0.000 to 58.000  off by over 5%: 2.45%  correlation 0.39503
+3 of 3 outputs failed
+exit 1
+$ python3 compare.py yolo26n_join_w8a8.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highway3
+FAIL  in/f32/bus.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.57%  correlation 0.99603
+FAIL  in/f32/bus.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.30%  correlation 0.95897
+FAIL  in/f32/bus.npy output_2  CPU 0.000 to 73.000  NPU 0.000 to 67.000  off by over 5%: 2.31%  correlation 0.43208
+FAIL  in/f32/highway300.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.93%  correlation 0.99675
+FAIL  in/f32/highway300.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.426  off by over 5%: 0.23%  correlation 0.96897
+FAIL  in/f32/highway300.npy output_2  CPU 0.000 to 7.000  NPU 0.000 to 7.000  off by over 5%: 0.12%  correlation 0.92125
+FAIL  in/f32/highway308.npy output_0  CPU -23.140 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.82%  correlation 0.99726
+FAIL  in/f32/highway308.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.25%  correlation 0.97231
+FAIL  in/f32/highway308.npy output_2  CPU 0.000 to 7.000  NPU 0.000 to 7.000  off by over 5%: 0.54%  correlation 0.77256
+FAIL  in/f32/highway316.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.31%  correlation 0.99587
+FAIL  in/f32/highway316.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.40%  correlation 0.88323
+FAIL  in/f32/highway316.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 0.48%  correlation 0.13451
+FAIL  in/f32/highway324.npy output_0  CPU -23.140 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.24%  correlation 0.99548
+FAIL  in/f32/highway324.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.46%  correlation 0.91944
+FAIL  in/f32/highway324.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 0.54%  correlation 0.08877
+FAIL  in/f32/highway332.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.94%  correlation 0.99633
+FAIL  in/f32/highway332.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.77%  correlation 0.87001
+FAIL  in/f32/highway332.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 7.000  off by over 5%: 1.08%  correlation 0.45952
+FAIL  in/f32/highway340.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.87%  correlation 0.99550
+FAIL  in/f32/highway340.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.24%  correlation 0.95888
+FAIL  in/f32/highway340.npy output_2  CPU 0.000 to 62.000  NPU 0.000 to 62.000  off by over 5%: 0.10%  correlation 0.90472
+FAIL  in/f32/highway348.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.95%  correlation 0.99600
+FAIL  in/f32/highway348.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.31%  correlation 0.97352
+FAIL  in/f32/highway348.npy output_2  CPU 0.000 to 9.000  NPU 0.000 to 9.000  off by over 5%: 0.31%  correlation 0.74648
+FAIL  in/f32/highway356.npy output_0  CPU -16.529 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.01%  correlation 0.99548
+FAIL  in/f32/highway356.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.35%  correlation 0.97537
+FAIL  in/f32/highway356.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 28.000  off by over 5%: 0.13%  correlation 0.26297
+FAIL  in/f32/highway364.npy output_0  CPU -13.223 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.28%  correlation 0.99507
+FAIL  in/f32/highway364.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.39%  correlation 0.93843
+FAIL  in/f32/highway364.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 28.000  off by over 5%: 0.29%  correlation 0.06937
+FAIL  in/f32/highway372.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.94%  correlation 0.99634
+FAIL  in/f32/highway372.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.39%  correlation 0.85183
+FAIL  in/f32/highway372.npy output_2  CPU 0.000 to 47.000  NPU 0.000 to 28.000  off by over 5%: 0.15%  correlation 0.63879
+FAIL  in/f32/highway380.npy output_0  CPU -13.223 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.05%  correlation 0.99545
+FAIL  in/f32/highway380.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.36%  correlation 0.88145
+FAIL  in/f32/highway380.npy output_2  CPU 0.000 to 7.000  NPU 0.000 to 7.000  off by over 5%: 0.32%  correlation 0.72944
+FAIL  in/f32/highway388.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.10%  correlation 0.99540
+FAIL  in/f32/highway388.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.13%  correlation 0.91031
+FAIL  in/f32/highway388.npy output_2  CPU 0.000 to 49.000  NPU 0.000 to 32.000  off by over 5%: 0.49%  correlation 0.44152
+FAIL  in/f32/highway396.npy output_0  CPU -19.835 to 806.609  NPU -29.752 to 806.609  off by over 5%: 1.24%  correlation 0.99566
+FAIL  in/f32/highway396.npy output_1  CPU 0.000 to 0.426  NPU 0.000 to 0.500  off by over 5%: 0.26%  correlation 0.93020
+FAIL  in/f32/highway396.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 28.000  off by over 5%: 0.96%  correlation 0.25766
+FAIL  in/f32/highway404.npy output_0  CPU -23.140 to 806.609  NPU -19.835 to 806.609  off by over 5%: 1.26%  correlation 0.99591
+FAIL  in/f32/highway404.npy output_1  CPU 0.000 to 0.285  NPU 0.000 to 0.500  off by over 5%: 0.36%  correlation 0.77357
+FAIL  in/f32/highway404.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 74.000  off by over 5%: 0.29%  correlation 0.49662
+FAIL  in/f32/highway412.npy output_0  CPU -19.835 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.04%  correlation 0.99687
+FAIL  in/f32/highway412.npy output_1  CPU 0.000 to 0.352  NPU 0.000 to 0.500  off by over 5%: 0.32%  correlation 0.69427
+FAIL  in/f32/highway412.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 60.000  off by over 5%: 0.30%  correlation 0.22844
+FAIL  in/f32/highway420.npy output_0  CPU -23.140 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.93%  correlation 0.99646
+FAIL  in/f32/highway420.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.12%  correlation 0.98732
+FAIL  in/f32/highway420.npy output_2  CPU 0.000 to 31.000  NPU 0.000 to 2.000  off by over 5%: 0.24%  correlation 0.07398
+FAIL  in/f32/highway428.npy output_0  CPU -13.223 to 806.609  NPU -23.140 to 806.609  off by over 5%: 0.81%  correlation 0.99564
+FAIL  in/f32/highway428.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.30%  correlation 0.93794
+FAIL  in/f32/highway428.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 31.000  off by over 5%: 0.27%  correlation 0.41651
+FAIL  in/f32/highway436.npy output_0  CPU -16.529 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.49%  correlation 0.99405
+FAIL  in/f32/highway436.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.20%  correlation 0.90541
+FAIL  in/f32/highway436.npy output_2  CPU 0.000 to 56.000  NPU 0.000 to 56.000  off by over 5%: 0.15%  correlation 0.00417
+FAIL  in/f32/highway444.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.72%  correlation 0.99369
+FAIL  in/f32/highway444.npy output_1  CPU 0.000 to 0.059  NPU 0.000 to 0.352  off by over 5%: 0.60%  correlation 0.10137
+FAIL  in/f32/highway444.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 34.000  off by over 5%: 0.15%  correlation 0.31968
+60 of 60 outputs failed
+exit 1
+$ python3 compare.py yolo26n_sigmoid_w8a8.tflite in/f32/bus.npy in/f32/highway300.npy in/f32/highway308.npy in/f32/highway316.npy in/f32/highway324.npy in/f32/highway332.npy in/f32/highway340.npy in/f32/highway348.npy in/f32/highw
+FAIL  in/f32/bus.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.57%  correlation 0.99603
+FAIL  in/f32/bus.npy output_1  CPU 0.000 to 0.910  NPU 0.000 to 0.910  off by over 5%: 0.37%  correlation 0.98106
+FAIL  in/f32/bus.npy output_2  CPU 0.000 to 73.000  NPU 0.000 to 67.000  off by over 5%: 2.32%  correlation 0.42443
+FAIL  in/f32/highway300.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.93%  correlation 0.99675
+FAIL  in/f32/highway300.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.418  off by over 5%: 0.21%  correlation 0.96776
+FAIL  in/f32/highway300.npy output_2  CPU 0.000 to 7.000  NPU 0.000 to 7.000  off by over 5%: 0.14%  correlation 0.92643
+FAIL  in/f32/highway308.npy output_0  CPU -23.140 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.82%  correlation 0.99726
+FAIL  in/f32/highway308.npy output_1  CPU 0.000 to 0.660  NPU 0.000 to 0.500  off by over 5%: 0.17%  correlation 0.95527
+FAIL  in/f32/highway308.npy output_2  CPU 0.000 to 7.000  NPU 0.000 to 7.000  off by over 5%: 0.51%  correlation 0.83815
+FAIL  in/f32/highway316.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.31%  correlation 0.99587
+FAIL  in/f32/highway316.npy output_1  CPU 0.000 to 0.727  NPU 0.000 to 0.789  off by over 5%: 0.35%  correlation 0.85704
+FAIL  in/f32/highway316.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 0.51%  correlation 0.13043
+FAIL  in/f32/highway324.npy output_0  CPU -23.140 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.24%  correlation 0.99548
+FAIL  in/f32/highway324.npy output_1  CPU 0.000 to 0.660  NPU 0.000 to 0.660  off by over 5%: 0.45%  correlation 0.88880
+FAIL  in/f32/highway324.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 7.000  off by over 5%: 0.55%  correlation 0.08751
+FAIL  in/f32/highway332.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.94%  correlation 0.99633
+FAIL  in/f32/highway332.npy output_1  CPU 0.000 to 0.879  NPU 0.000 to 0.836  off by over 5%: 0.61%  correlation 0.86185
+FAIL  in/f32/highway332.npy output_2  CPU 0.000 to 60.000  NPU 0.000 to 7.000  off by over 5%: 0.62%  correlation 0.30278
+FAIL  in/f32/highway340.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.87%  correlation 0.99550
+FAIL  in/f32/highway340.npy output_1  CPU 0.000 to 0.727  NPU 0.000 to 0.836  off by over 5%: 0.35%  correlation 0.94266
+FAIL  in/f32/highway340.npy output_2  CPU 0.000 to 72.000  NPU 0.000 to 62.000  off by over 5%: 0.12%  correlation 0.90498
+FAIL  in/f32/highway348.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.95%  correlation 0.99600
+FAIL  in/f32/highway348.npy output_1  CPU 0.000 to 0.727  NPU 0.000 to 0.879  off by over 5%: 0.30%  correlation 0.97731
+FAIL  in/f32/highway348.npy output_2  CPU 0.000 to 9.000  NPU 0.000 to 9.000  off by over 5%: 0.31%  correlation 0.77381
+FAIL  in/f32/highway356.npy output_0  CPU -16.529 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.01%  correlation 0.99548
+FAIL  in/f32/highway356.npy output_1  CPU 0.000 to 0.727  NPU 0.000 to 0.836  off by over 5%: 0.35%  correlation 0.97172
+FAIL  in/f32/highway356.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 28.000  off by over 5%: 0.14%  correlation 0.26617
+FAIL  in/f32/highway364.npy output_0  CPU -13.223 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.28%  correlation 0.99507
+FAIL  in/f32/highway364.npy output_1  CPU 0.000 to 0.789  NPU 0.000 to 0.879  off by over 5%: 0.49%  correlation 0.91349
+FAIL  in/f32/highway364.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 28.000  off by over 5%: 0.33%  correlation 0.06645
+FAIL  in/f32/highway372.npy output_0  CPU -16.529 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.94%  correlation 0.99634
+FAIL  in/f32/highway372.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.789  off by over 5%: 0.39%  correlation 0.79844
+FAIL  in/f32/highway372.npy output_2  CPU 0.000 to 47.000  NPU 0.000 to 28.000  off by over 5%: 0.20%  correlation 0.59726
+FAIL  in/f32/highway380.npy output_0  CPU -13.223 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.05%  correlation 0.99545
+FAIL  in/f32/highway380.npy output_1  CPU 0.000 to 0.727  NPU 0.000 to 0.789  off by over 5%: 0.33%  correlation 0.81025
+FAIL  in/f32/highway380.npy output_2  CPU 0.000 to 7.000  NPU 0.000 to 7.000  off by over 5%: 0.36%  correlation 0.69002
+FAIL  in/f32/highway388.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.10%  correlation 0.99540
+FAIL  in/f32/highway388.npy output_1  CPU 0.000 to 0.500  NPU 0.000 to 0.500  off by over 5%: 0.13%  correlation 0.91139
+FAIL  in/f32/highway388.npy output_2  CPU 0.000 to 49.000  NPU 0.000 to 32.000  off by over 5%: 0.51%  correlation 0.44009
+FAIL  in/f32/highway396.npy output_0  CPU -19.835 to 806.609  NPU -29.752 to 806.609  off by over 5%: 1.24%  correlation 0.99566
+FAIL  in/f32/highway396.npy output_1  CPU 0.000 to 0.418  NPU 0.000 to 0.500  off by over 5%: 0.26%  correlation 0.93813
+FAIL  in/f32/highway396.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 28.000  off by over 5%: 0.99%  correlation 0.25270
+FAIL  in/f32/highway404.npy output_0  CPU -23.140 to 806.609  NPU -19.835 to 806.609  off by over 5%: 1.26%  correlation 0.99591
+FAIL  in/f32/highway404.npy output_1  CPU 0.000 to 0.273  NPU 0.000 to 0.660  off by over 5%: 0.42%  correlation 0.74192
+FAIL  in/f32/highway404.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 74.000  off by over 5%: 0.32%  correlation 0.44833
+FAIL  in/f32/highway412.npy output_0  CPU -19.835 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.04%  correlation 0.99687
+FAIL  in/f32/highway412.npy output_1  CPU 0.000 to 0.340  NPU 0.000 to 0.727  off by over 5%: 0.31%  correlation 0.67506
+FAIL  in/f32/highway412.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 60.000  off by over 5%: 0.33%  correlation 0.19845
+FAIL  in/f32/highway420.npy output_0  CPU -23.140 to 806.609  NPU -13.223 to 806.609  off by over 5%: 0.93%  correlation 0.99646
+FAIL  in/f32/highway420.npy output_1  CPU 0.000 to 0.582  NPU 0.000 to 0.836  off by over 5%: 0.18%  correlation 0.95125
+FAIL  in/f32/highway420.npy output_2  CPU 0.000 to 31.000  NPU 0.000 to 2.000  off by over 5%: 0.29%  correlation 0.07328
+FAIL  in/f32/highway428.npy output_0  CPU -13.223 to 806.609  NPU -23.140 to 806.609  off by over 5%: 0.81%  correlation 0.99564
+FAIL  in/f32/highway428.npy output_1  CPU 0.000 to 0.582  NPU 0.000 to 0.836  off by over 5%: 0.32%  correlation 0.90733
+FAIL  in/f32/highway428.npy output_2  CPU 0.000 to 37.000  NPU 0.000 to 31.000  off by over 5%: 0.27%  correlation 0.51551
+FAIL  in/f32/highway436.npy output_0  CPU -16.529 to 806.609  NPU -16.529 to 806.609  off by over 5%: 1.49%  correlation 0.99405
+FAIL  in/f32/highway436.npy output_1  CPU 0.000 to 0.727  NPU 0.000 to 0.727  off by over 5%: 0.19%  correlation 0.87069
+FAIL  in/f32/highway436.npy output_2  CPU 0.000 to 56.000  NPU 0.000 to 56.000  off by over 5%: 0.19%  correlation 0.00436
+FAIL  in/f32/highway444.npy output_0  CPU -13.223 to 806.609  NPU -13.223 to 806.609  off by over 5%: 1.72%  correlation 0.99369
+FAIL  in/f32/highway444.npy output_1  CPU 0.000 to 0.051  NPU 0.000 to 0.340  off by over 5%: 0.64%  correlation 0.10797
+FAIL  in/f32/highway444.npy output_2  CPU 0.000 to 74.000  NPU 0.000 to 34.000  off by over 5%: 0.13%  correlation 0.41304
+60 of 60 outputs failed
+exit 1
