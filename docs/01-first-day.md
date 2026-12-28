@@ -379,7 +379,7 @@ The disk fills faster than you'd think:
 | What | Takes |
 |---|---|
 | The IMSDK 2.1 container | [3.99 GB](https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/disk.log#L4) |
-| Qualcomm's sample models and video | [691 MB](https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/disk.log#L7) |
+| Qualcomm's sample models and video | 0.78 GB, a fresh download on 27 Dec 2026 |
 | V-JEPA: models, prepared NPU graphs, Python environment | [3.4 + 1.7 + 0.3 GB](https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/README.md?plain=1#L122) |
 | A 30B language model with its vision part | [16.8 + 1.4 GB](https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L318) |
 

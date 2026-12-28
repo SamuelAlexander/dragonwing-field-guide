@@ -74,7 +74,7 @@ Disk for the system; free	112 GB; 53 GB	https://github.com/SamuelAlexander/drago
 No power sensor Linux can read		measured, not published yet	2026
 Hottest sensor idle and after the YOLOX-s benchmark, governor performance	48.7 and 55.4 C	https://github.com/SamuelAlexander/dragonwing-shelf-monitor/blob/9ad57f13bc6bdc181afcb0b452113c3dc30e809b/results/bench/board_env.log#L3-L4	2026-12-24
 IMSDK 2.1 container on disk	3.99 GB	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/disk.log#L4	2026-12-15
-Qualcomm's samples on disk	691 MB	https://github.com/SamuelAlexander/dragonwing-unattended-luggage/blob/33348aea42e9b15fc31a8fac0e2313460772b0b3/results/bench/disk.log#L7	2026-12-15
+Qualcomm's samples on disk, a fresh download of 778,294,265 bytes	0.78 GB	measured, not published yet	2026-12-27
 V-JEPA on disk	3.4 + 1.7 + 0.3 GB	https://github.com/SamuelAlexander/dragonwing-vjepa-world-model/blob/076868c0ed4af1e8b1ce95c9cb427c99ff4a1545/README.md?plain=1#L122	2026-12-26
 Muse Glimmer 30B on disk	16.8 + 1.4 GB	https://github.com/SamuelAlexander/dragonwing-muse-glimmer-30b/blob/7d3e0661940855cc10c4838f9e7554cf640af45f/README.md?plain=1#L318	2026-08
 Picture: board, webcam and monitor, YOLOv11n w8a8, inference alone	97.2 FPS on screen	https://raw.githubusercontent.com/SamuelAlexander/dragonwing-yolov11-cpu-to-npu/e6e76b3656edc9877ce79f1a579d13ab71b3ead1/images/live-webcam.gif	2026-07
