@@ -124,7 +124,7 @@ Ten, if each has to hold 30 FPS and you draw your own overlay. That's with both 
 |---|---|---|---|
 | 6 | default core | mine, in Python | 37.8 FPS |
 | 7 | default core | mine | 32.4 FPS |
-| 8 | default core | mine | [the 8th doesn't start](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L95-L97) |
+| 8 | default core | mine | [the 8th doesn't start](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L43) on kernel 6.8.0-1093; [on 6.8.0-1096 it does](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/262420a63a5e99687bf144ed3970a6fd7c012a78/README.md?plain=1#L328), below 30 FPS |
 | 6 | both | mine | 54.0 FPS |
 | 8 | both | mine | 39.0 FPS |
 | 9 | both | mine | 34.2 FPS |
@@ -135,12 +135,12 @@ Ten, if each has to hold 30 FPS and you draw your own overlay. That's with both 
 | 13 | both | mine | [all of them stopped early](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L49) |
 | 14 | both | IMSDK's | [7 stopped, 7 hung](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L88) |
 
-[Measured on 25 Dec 2026](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L12-L24), counting only the seconds when all streams were running. The rows for 8 on a single core, 13 and 14 are older runs. These are files read as fast as possible, not live cameras. Ten leaves 2% to spare, so for a product I'd plan on eight.
+[Measured on 25 Dec 2026](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L12-L24), counting only the seconds when all streams were running. The rows for 8 on a single core, 13 and 14 are from other days. These are files read as fast as possible, not live cameras. Ten leaves 2% to spare, so for a product I'd plan on eight.
 
 Three limits, in the order you meet them:
 
 1. **An NPU core shares out about [220 of these inferences a second](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L55-L56)** in the default mode. Seven streams at 30 FPS use that up.
-2. **Seven YOLOX sessions on a core, and no more.** The 8th process fails with `Failed to modify graph with delegate!` and then `Failed to create engine!`, every time I tried. Give half the streams `htp_device_id=(string)1`.
+2. **Seven YOLOX sessions on a core.** Up to kernel 6.8.0-1093 the 8th process fails with `Failed to modify graph with delegate!` and then `Failed to create engine!`, every time I tried. [Kernel 6.8.0-1096 loads an 8th](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/262420a63a5e99687bf144ed3970a6fd7c012a78/README.md?plain=1#L328), but then none of them holds 30 FPS. Give half the streams `htp_device_id=(string)1`.
 3. **Then the CPU, mostly your drawing.** My Python overlay takes 3.8 to 3.9 ms a frame with a single stream and [17.6 to 21.7 ms with twelve](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L26-L27). IMSDK's overlay is why twelve fit.
 
 **Gotcha: start them a second apart.** Eight or more in the same instant race each other. Delegates fail to load, or the decoder reports [`buffer size 3133440 is smaller then negotiated size 7077888`](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/results/bench/README.md?plain=1#L105-L108). [`streams.sh`](https://github.com/SamuelAlexander/dragonwing-people-analytics/blob/cf93055785104d68ccd1fe421b4f47e8d721cdd3/scripts/streams.sh) waits a second and alternates the cores:
