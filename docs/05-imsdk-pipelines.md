@@ -82,7 +82,7 @@ sudo docker images --digests | grep qimsdk
 1. Install Docker, the broker if you want MQTT, and the server if you want Redis. Do that first: the container borrows the broker's library when it starts.
 
    ```bash
-   sudo apt install docker.io mosquitto mosquitto-clients redis-server git curl
+   sudo apt update && sudo apt install docker.io qcom-fastrpc1 mosquitto mosquitto-clients redis-server git curl
    ```
 
 2. Fetch two files. The device file tells Docker which hardware the container may touch, the environment file sets the paths. These are the versions I ran with:
